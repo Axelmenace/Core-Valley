@@ -1,0 +1,3 @@
+{
+  "install": "missing=(); for cmd in python3 zip unzip; do if ! command -v \"$cmd\" >/dev/null 2>&1; then missing+=(\"$cmd\"); fi; done; if [ \"${#missing[@]}\" -gt 0 ]; then SUDO=\"\"; if [ \"$(id -u)\" -ne 0 ] && command -v sudo >/dev/null 2>&1; then SUDO=\"sudo\"; fi; $SUDO apt-get update -qq && $SUDO env DEBIAN_FRONTEND=noninteractive apt-get install -y -qq \"${missing[@]}\"; fi && python3 --version && bash ./tools/package-skills.sh"
+}
