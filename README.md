@@ -97,7 +97,7 @@ cp -r skills/operative-mode .claude/skills/          # this project only
 
 **claude.ai / Claude desktop.** Run `./tools/package-skills.sh`, then upload `dist/operative-mode.zip` under Settings → Capabilities → Skills. The same run builds `dist/worldbuilding-analysis.zip` from the worldbuilding section.
 
-Axiomatica installs on its own; see [`worldbuilding/README.md`](worldbuilding/README.md).
+Axiomatica installs on its own — download [`worldbuilding-analysis.zip`](https://github.com/Axelmenace/Core-Valley/releases/download/axiomatica-v5.0.0/worldbuilding-analysis.zip) from the [`axiomatica-v5.0.0` release](https://github.com/Axelmenace/Core-Valley/releases/tag/axiomatica-v5.0.0) or see [`worldbuilding/README.md`](worldbuilding/README.md).
 
 The scripts need only Python 3 and the standard library. They are optional: without code execution the skill falls back to User Rolls and lower Commitment Levels.
 

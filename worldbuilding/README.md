@@ -44,7 +44,7 @@ cp -r worldbuilding/skills/worldbuilding-analysis ~/.claude/skills/      # all p
 cp -r worldbuilding/skills/worldbuilding-analysis .claude/skills/        # this project only
 ```
 
-**claude.ai / Claude desktop.** Run `./tools/package-skills.sh` from the repository root, then upload `dist/worldbuilding-analysis.zip` under Settings → Capabilities → Skills. It carries the same skill name as the one already there, so it replaces it; if claude.ai refuses the duplicate name, delete the old skill first.
+**claude.ai / Claude desktop.** Download [`worldbuilding-analysis.zip`](https://github.com/Axelmenace/Core-Valley/releases/download/axiomatica-v5.0.0/worldbuilding-analysis.zip) from the [`axiomatica-v5.0.0` release](https://github.com/Axelmenace/Core-Valley/releases/tag/axiomatica-v5.0.0) (or build it from source by running `./tools/package-skills.sh` from the repository root), then upload it under Settings → Capabilities → Skills. If you are upgrading an earlier copy and claude.ai rejects the duplicate skill name, delete the old version first.
 
 ## The checker
 
@@ -60,5 +60,5 @@ python worldbuilding/skills/worldbuilding-analysis/scripts/conceit_graph.py chec
 
 | Revision | Where | Notes |
 |---|---|---|
-| 04 | `archive/` (formerly the claude.ai upload) | Two-phase pipeline, Conceit Graph, Verification Protocol, Structuralist Position; one file |
+| 04 | `archive/` | Two-phase pipeline, Conceit Graph, Verification Protocol, Structuralist Position; one file |
 | 05 | `worldbuilding/skills/worldbuilding-analysis/` | Modal Test, Licensure (Determined/Elected), Stance, Closure Test and Sparsity Register, Structural Profile, Type Q, Certification Ladder, medium-indexed transmission, the checker. See `references/10-revision-05-notes.md` |
