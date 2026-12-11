@@ -2,7 +2,7 @@
 
 **A Structuralist Worldbuilding Framework** (Revision 05) — structural engineering for fictional worlds.
 
-Axiomatica analyzes, verifies, and develops fictional settings as formal structures rather than lore encyclopaedias. It installs as its own plugin (`worldbuilding`), separate from Operative Mode.
+Axiomatica analyzes, verifies, and develops fictional settings as formal structures rather than lore encyclopaedias. It installs as its own plugin (`worldbuilding`).
 
 - **Separates law, history, and belief.** Distinguishes what *must* hold (**System**), what *happened* to emerge (**Lore**), and what characters merely *believe* (**Lens**), so unreliable in-world myths stop creating false contradictions with your rules.
 - **Respects intentional blank space.** Treats *undecided rules* as structural defects and *unpopulated space* as finished by design — never pressuring you to invent lore you want left open.
@@ -25,7 +25,7 @@ worldbuilding/
       scripts/                 conceit_graph.py (check, strike, order, seal, dot)
 ```
 
-Revision 04, the version Revision 05 replaces, is kept verbatim at [`../archive/worldbuilding-framework-revision-04.md`](../archive/worldbuilding-framework-revision-04.md), where the skill's own text says it lives, beside Operative Mode's Draft 0.3.
+Revision 04, the version Revision 05 replaces, is kept verbatim at [`../archive/worldbuilding-framework-revision-04.md`](../archive/worldbuilding-framework-revision-04.md), where the skill's own text says it lives.
 
 ## Installing
 
