@@ -1,6 +1,6 @@
 # Audit: Arania (Worldbuilding Project 49)
 
-An Audit under Axel's Worldbuilding Framework, Revision 05 (`worldbuilding/skills/worldbuilding-analysis`), with a first Verification round. The Structuralist Position governs throughout: Narrative is never the resident register, absence over decided space is the project as designed, and every recommendation is a rule, never content.
+An Audit under Axiomatica (A Structuralist Worldbuilding Framework, Revision 05, `worldbuilding/skills/worldbuilding-analysis`), with a first Verification round. The Structuralist Position governs throughout: Narrative is never the resident register, absence over decided space is the project as designed, and every recommendation is a rule, never content.
 
 **Record.** `graph-v49.json` in this folder, seal `sha256:e43e74c8a0e24f9e06ba7a56a60aab464c07e4cdd7d7d76e9fa40567365d6b28`. Re-run with `python worldbuilding/skills/worldbuilding-analysis/scripts/conceit_graph.py check worldbuilding/projects/arania/graph-v49.json`.
 
@@ -15,7 +15,7 @@ An Audit under Axel's Worldbuilding Framework, Revision 05 (`worldbuilding/skill
 | **Not used** | The v49 Character Dossier (Sir Huwe Merewode): Narrative tier, not a resident register. |
 | **In-world documents** | Lens by default. The codex itself is Authorial. Three Lenses are explicit: the One Faith's Doctrine of the Supremacy of the Elevated Soul, the Eastern Heresy, and the "believed, without evidence" Arcane cause of the Aldean fall. |
 | **Level** | Audit, plus Verification round 1 (19 witnesses). |
-| **Temperament** | Axel's project: Structuralist. |
+| **Temperament** | Structure-first: Structuralist. |
 | **Base setting** | High-medieval European feudalism ("entirely reminiscent of Medieval Europe"), xianxia cultivation (Foundation Establishment, Golden Core, Nascent Soul), an emanationist cosmology (the One Maxim's descending emanations; Eternal Days of 8.64 billion years), and a Jungian soul anatomy (Collective Unconscious, Ego, Persona, Superego). |
 | **Delta** | Soul bifurcation; Lychionia; Wyra and the Fae; Teria; Sye, Strings and Real Domains; Dominators; the Planar Palimpsest; the Law of Wyric Oaths; caste by Soul Depth; mediums; the Luminary Faith; and, by reference, Prana cultivation. |
 | **Medium** | Codex-borne: the Deductive regime (§6). |

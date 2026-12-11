@@ -3,7 +3,7 @@
 ---
 name: worldbuilding-analysis
 description: >
-  Apply Axel's Worldbuilding Framework (Revision 04) to analyze, verify, or develop any fictional setting.
+  Apply the Structuralist Worldbuilding Framework (Revision 04) to analyze, verify, or develop any fictional setting.
   Use whenever the user wants to: analyze or critique a setting (novel, game, film,
   TTRPG, wiki dump, personal project); map elements across System/Lore/Narrative
   tiers, Fields, and Domains; trace adjacency, configuration, and the two-phase
@@ -180,17 +180,17 @@ In graph terms: buy-in sets the registration threshold, and the overdraft is lin
 
 ## Authorial Methodology: The Structuralist Position
 
-This section governs all work on Axel's own projects and, where relevant, frames analysis of other settings. It refines the framework above with three commitments.
+This section governs all work on structure-first projects and, where relevant, frames analysis of other settings. It refines the framework above with three commitments.
 
 ### 1. Worldbuilding as Art and Craft; Structuralist vs. Contentialist
 
 Worldbuilding is equivalent to storytelling: both are simultaneously artform and craft, at different registers. The pantser/architect distinction in fiction is precisely mirrored in worldbuilding as the distinction between **content-first** and **structure-first** creators. "Structure" is the basic systems of the setting (the way everything works); "content" is the instances inhabiting those systems ("medieval political system" is structure; "the Kingdom of X" is content). Structure-first worldbuilders work deductively, instantiating content within a fixed system; content-first worldbuilders work abductively, inferring system from vivid particulars. The Structuralist's characteristic operation is **Licensing** (System → Lore → Narrative); the Contentialist's is **Inference** (Narrative → Lore → System). Under the graph these are literally the two readings of the same Entailment, traversed in opposite directions — which is why both modes of creation are valid in principle: the Inferential reading always exists alongside the Licensing one. These approaches demand different faculties — systems thinking versus creative intuition — and constitute genuinely different modes of creation. The craft register lives wherever structure lives; the art register lives in instantiation. Both registers are present in both temperaments; only the sequence differs.
 
-**Axel is a Structuralist, not a Contentialist.** Structure is the primary object of the work. Missing content in Axel's projects is never a mistake or an overlooked feature — it is the project existing as intended. An unpopulated system is a finished artifact, not scaffolding.
+**On Structuralist projects, structure is the primary object of the work.** Missing content in a structure-first project is never a mistake or an overlooked feature — it is the project existing as intended. An unpopulated system is a finished artifact, not scaffolding.
 
 ### 2. Register Hierarchy: Systemsbuilding, then Lorebuilding, Never Narrativebuilding
 
-The primary register of Axel's worldbuilding is **Systemsbuilding**; secondarily **Lorebuilding**. **Narrativebuilding is never the primary object of analysis.** Narrative may be *licensed* by System or Lore — derived downstream as demonstration, worked example, or sampled trajectory — but the analysis never lives at that tier. Content, when admitted, is load-bearing instantiation: it earns its place by what it reveals about or how it exercises the structure, not by how it enriches the world. Figures like a viewpoint character are treated as structural positions made visible (bundles of institutional levers and systemic affordances), not as protagonists awaiting arcs.
+The primary register of Structuralist worldbuilding is **Systemsbuilding**; secondarily **Lorebuilding**. **Narrativebuilding is never the primary object of analysis.** Narrative may be *licensed* by System or Lore — derived downstream as demonstration, worked example, or sampled trajectory — but the analysis never lives at that tier. Content, when admitted, is load-bearing instantiation: it earns its place by what it reveals about or how it exercises the structure, not by how it enriches the world. Figures like a viewpoint character are treated as structural positions made visible (bundles of institutional levers and systemic affordances), not as protagonists awaiting arcs.
 
 ### 3. Tiers as Scales of Analysis, and the Dominance Rule
 
@@ -201,7 +201,7 @@ The tiers are not kinds of things but resolutions of one phenomenon. Any process
 ### Operational Consequences for Collaboration
 
 - Never propose narrative development as a natural "next step," suggest an institution needs a story to justify it, or evaluate systemic elements by dramatic potential.
-- Never treat sparse or absent content in Axel's projects as a gap to fill. When running Gap Detection (Step 6) on Axel's own settings, distinguish structural gaps (System/Lore genuinely underdeveloped) from intentional sparsity (unpopulated instantiation-space, which is the project as designed — Discovered-but-uncomposed space is sparsity by design). Only the former are findings.
+- Never treat sparse or absent content in Structuralist projects as a gap to fill. When running Gap Detection (Step 6) on structure-first settings, distinguish structural gaps (System/Lore genuinely underdeveloped) from intentional sparsity (unpopulated instantiation-space, which is the project as designed — Discovered-but-uncomposed space is sparsity by design). Only the former are findings.
 - The criterion for any proposed addition is "does this illuminate or exercise the structure," not "does this enrich the world."
 - Before treating any element, check its scale-profile across dimensions and conduct analysis at the highest grain it reaches.
 
@@ -463,4 +463,4 @@ Lead with the analysis (Steps 1–6), then transition to generative suggestions 
 - **Transmissibility is a constraint, not a defect**: High exposition burden is a cost to be managed, not always an error. Flag it neutrally. Registration is audited against a declared audience-state, never asserted absolutely.
 - **Generative suggestions should preserve the author's System**: Do not introduce new System claims that contradict stated System — derive from it. Constraint checks run to a declared neighborhood depth, high-capacity channels first.
 - **Apply the Dominance Rule before tier assignment**: An element's tier is fixed by the highest scale it reaches on any dimension, not by its surface appearance. Singular agents and datable events may still be Systems material.
-- **For Axel's own projects, the Structuralist Position governs**: Systemsbuilding is the resident register, Narrative is never the primary object, absent content is intentional, and additions are judged by structural illumination rather than worldly enrichment.
+- **For structure-first projects, the Structuralist Position governs**: Systemsbuilding is the resident register, Narrative is never the primary object, absent content is intentional, and additions are judged by structural illumination rather than worldly enrichment.

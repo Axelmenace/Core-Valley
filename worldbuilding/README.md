@@ -1,6 +1,6 @@
 # Axiomatica
 
-**A Structuralist Worldbuilding Framework** (Revision 05, by Axel) — structural engineering for fictional worlds.
+**A Structuralist Worldbuilding Framework** (Revision 05) — structural engineering for fictional worlds.
 
 Axiomatica analyzes, verifies, and develops fictional settings as formal structures rather than lore encyclopaedias. It installs as its own plugin (`worldbuilding`), separate from Operative Mode.
 

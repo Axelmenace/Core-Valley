@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Conceit Graph checker for Axel's Worldbuilding Framework, Revision 05.
+"""Conceit Graph checker for Axiomatica (A Structuralist Worldbuilding Framework, Revision 05).
 
 Reads a Conceit Graph recorded as JSON (schema in references/03-conceit-graph.md,
 template in assets/conceit-graph.template.json) and runs every check the
