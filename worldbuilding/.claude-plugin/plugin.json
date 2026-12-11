@@ -1,0 +1,6 @@
+{
+  "name": "worldbuilding",
+  "version": "5.0.0",
+  "description": "Axiomatica: A Structuralist Worldbuilding Framework (Rev 05) — structural engineering for fictional worlds. Separate underlying rules from lore and in-world belief, respect intentional blank space, and mechanically check your setting's dependency graph for gaps, exploits, and runaway loops.",
+  "author": { "name": "axelmenace" }
+}
