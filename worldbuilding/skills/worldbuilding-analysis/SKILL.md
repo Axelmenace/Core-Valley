@@ -1,11 +1,11 @@
 ---
 name: worldbuilding-analysis
-description: "Axiomatica: A Structuralist Worldbuilding Framework (Revision 05, replacing Revision 04). Structural engineering for fictional worlds — analyze, verify or develop any fictional setting (novel, game, film, TTRPG, wiki dump, codex, Axel's own projects) from the Structuralist standpoint: System first, Lore as proof calculus, Narrative never the resident register. Use to tier Conceits by the Modal Test, Field and Domain; build or check a Conceit Graph with the bundled checker; run the Structural Profile (wholeness, closure, economy, grounding, self-regulation, consistency); separate authorial fact from in-world Lens belief; type conflicts L/S/P/Q, reconcile, and certify to C0-C4; audit transmission for narrative or codex media; or generate setting structure. Trigger on Axiomatica, worldbuilding, lore, setting analysis, a setting's magic, political or economic systems, world consistency, contradictions or coherence, even if the framework is not named."
+description: "Axiomatica: A Structuralist Worldbuilding Framework (Revision 05, replacing Revision 04). Structural engineering for fictional worlds — analyze, verify or develop any fictional setting (novel, game, film, TTRPG, wiki dump, codex, original settings) from the Structuralist standpoint: System first, Lore as proof calculus, Narrative never the resident register. Use to tier Conceits by the Modal Test, Field and Domain; build or check a Conceit Graph with the bundled checker; run the Structural Profile (wholeness, closure, economy, grounding, self-regulation, consistency); separate authorial fact from in-world Lens belief; type conflicts L/S/P/Q, reconcile, and certify to C0-C4; audit transmission for narrative or codex media; or generate setting structure. Trigger on Axiomatica, worldbuilding, lore, setting analysis, a setting's magic, political or economic systems, world consistency, contradictions or coherence, even if the framework is not named."
 ---
 
 # Axiomatica: A Structuralist Worldbuilding Framework (Revision 05)
 
-This skill implements **Axiomatica** (Axel's Worldbuilding Framework, Revision 05) to analyze, verify and develop fictional settings as structures. It is Revision 05 of `worldbuilding-analysis` and replaces Revision 04 (kept in the Core-Valley repository as `archive/worldbuilding-framework-revision-04.md`), which it audited under that revision's own Verification Protocol: eleven internal conflicts reconciled, eighteen framework gaps closed, nine packaging defects repaired. `references/10-revision-05-notes.md` is the full account, and it holds the migration map for Revision 04 analyses.
+This skill implements **Axiomatica** (A Structuralist Worldbuilding Framework, Revision 05) to analyze, verify and develop fictional settings as structures. It is Revision 05 of `worldbuilding-analysis` and replaces Revision 04 (kept in the Core-Valley repository as `archive/worldbuilding-framework-revision-04.md`), which it audited under that revision's own Verification Protocol: eleven internal conflicts reconciled, eighteen framework gaps closed, nine packaging defects repaired. `references/10-revision-05-notes.md` is the full account, and it holds the migration map for Revision 04 analyses.
 
 What changed, in one paragraph. Tiers are now assigned by modal force (the Modal Test), so Lore no longer collapses into System. The tier relation is Licensure, Determined or Elected, which lets the framework tell the System's work from the author's choices. Every statement has a Stance, so in-world belief stops masquerading as setting fact. The **Closure Test** gives the Structuralist doctrine on absence a criterion: a System must decide what *can* be, and need never say what *is*. A **Structural Profile** measures structure as structure, not just as consistency. Loops, quantities and in-world optimizers get their own tests. Certification has a ladder. And the mechanical checks are actually mechanical: `scripts/conceit_graph.py`.
 
@@ -17,9 +17,9 @@ Worldbuilding, like storytelling, is at once artform and craft. The pantser/arch
 
 **The analyst is always a Structuralist,** whatever the author's temperament. A content-first setting is reconstructed: its Systems are abduced from its instances, stated as hypotheses, and the analysis resides with them.
 
-### The Structuralist Position on Axel's projects
+### The Structuralist Position on structure-first projects
 
-**Axel is a Structuralist, not a Contentialist.** Structure is the primary object of the work. Missing content in Axel's projects is never a mistake or an overlooked feature: it is the project existing as intended. An unpopulated system is a finished artifact, not scaffolding.
+**On Structuralist projects, structure is the primary object of the work.** Missing content in a structure-first project is never a mistake or an overlooked feature: it is the project existing as intended. An unpopulated system is a finished artifact, not scaffolding.
 
 **Register hierarchy: Systemsbuilding, then Lorebuilding, never Narrativebuilding.** Narrative may be *licensed* by System or Lore, as demonstration, worked example or sampled trajectory, but analysis never lives at that tier. Content, when admitted, is load-bearing instantiation: it earns its place by what it reveals about the structure or how it exercises it, never by how it enriches the world. A viewpoint character is a **Position** made visible (a bundle of levers and affordances), not a protagonist awaiting an arc.
 
@@ -43,7 +43,7 @@ These keep all four of Revision 04's Core Rules (its rules on Marxist, Egalitari
 ### Operational consequences for collaboration
 
 - Never propose narrative development as a natural next step, suggest an institution needs a story to justify it, or judge a systemic element by what plot it could carry.
-- Never treat sparse or absent content in Axel's projects as a gap. Use the Closure Test: absence over decided modal space is the project as designed; only undecided structure is a finding.
+- Never treat sparse or absent content in a Structuralist project as a gap. Use the Closure Test: absence over decided modal space is the project as designed; only undecided structure is a finding.
 - The criterion for any proposed addition is "does this illuminate or exercise the structure", never "does this enrich the world".
 - Before treating any element, check its scale profile across dimensions and work at the highest grain it reaches.
 - Phrase every recommendation as a rule to add, a scope to state, a Force to declare, a loop to analyze or a quantity to check.
@@ -107,7 +107,7 @@ Full text: `references/06-verification-protocol.md`. Consistency is the hypothes
 
 ## Generative Mode
 
-Full text: `references/07-generative-mode.md`. On Axel's projects it **terminates at Lore**; Narrative only when asked, as `[NAR·illustration]`. Never contradict the author's stated System; derive from it. Four methods:
+Full text: `references/07-generative-mode.md`. On Structuralist projects it **terminates at Lore**; Narrative only when asked, as `[NAR·illustration]`. Never contradict the author's stated System; derive from it. Four methods:
 
 - **Axiomatic Extension:** System first, Domain by Domain through the pipeline's questions.
 - **Closure-Driven Generation:** take each undecided modal question and write the weakest System that decides it; repeat. The Structuralist's native engine.
@@ -191,6 +191,6 @@ Run it whenever a graph exists, and report its findings as findings, not as tool
 ## Neighbouring skills
 
 - **Magic and other regimes beyond a setting's mundane baseline, inside a roleplay Mode:** Operative Mode §25 (`operative-mode`, `references/13-magic-construction.md`) builds the Specification. Its Author Hardness Principle, Closure Test, Tendency Rules and Discretion Points are the same instruments this framework uses, so a §25 Specification drops into a Conceit Graph as a System with its Domain.
-- **Writing the codex prose itself:** `systematic-exposition-voice`. This skill decides the structure; that one writes it in Axel's register.
+- **Writing the codex prose itself:** `systematic-exposition-voice`. This skill decides the structure; that one writes it in the systematic exposition register.
 - **A novel's bible checked only for self-contradiction:** this skill's Certification level covers it, with typing; route there only if the user asks for that plugin's workflow by name.
-- **Plot, scenes, chapters and character arcs:** not this skill. On Axel's projects, do not volunteer them.
+- **Plot, scenes, chapters and character arcs:** not this skill. On Structuralist projects, do not volunteer them.

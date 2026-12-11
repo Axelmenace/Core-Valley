@@ -10,7 +10,7 @@
 
 Generative Mode runs when setting material is to be created or extended. It keeps generation aligned with the framework: derive downward from System where possible, infer upward from Narrative only where the input forces it, and label every output by tier, strength, status and Stance.
 
-**The termination rule.** On Axel's projects, Generative Mode terminates at Lore. System is the resident register and Lore the secondary one. Narrative is produced only when asked for, and then only as licensed illustration, tagged `[NAR·illustration]`: a demonstration of structure, never a step toward story. On other settings, Narrative suggestions may close the output when the request calls for them, and they are still licensed by named Lore.
+**The termination rule.** On Structuralist projects, Generative Mode terminates at Lore. System is the resident register and Lore the secondary one. Narrative is produced only when asked for, and then only as licensed illustration, tagged `[NAR·illustration]`: a demonstration of structure, never a step toward story. On other settings, Narrative suggestions may close the output when the request calls for them, and they are still licensed by named Lore.
 
 Generated content never contradicts the author's stated System. It derives from it. A generated System that collides with a stated one is a conflict, not an improvement, and goes through V1 to V3 like any other.
 

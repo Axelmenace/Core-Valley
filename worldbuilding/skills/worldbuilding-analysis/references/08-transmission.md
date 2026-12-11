@@ -8,7 +8,7 @@
 
 ## 8.1 Why the medium decides
 
-Revision 04 held that Narrative is "the only tier the audience ever directly contacts". That is true of novels, films and most games. It is false of a codex, a setting bible, a rules text or a wiki, where the reader is handed System statements directly. Axel's own medium is the codex. Revision 04's transmission machinery therefore measured the wrong cost for the framework's principal user: it treated every explicit System statement as an exposition overdraft, when in a codex explicit statement is the medium itself.
+Revision 04 held that Narrative is "the only tier the audience ever directly contacts". That is true of novels, films and most games. It is false of a codex, a setting bible, a rules text or a wiki, where the reader is handed System statements directly. For Structuralist worldbuilders, the native medium is often the codex. Revision 04's transmission machinery therefore measured the wrong cost for codex-borne settings: it treated every explicit System statement as an exposition overdraft, when in a codex explicit statement is the medium itself.
 
 Revision 05 runs transmission in two regimes, chosen at intake (`"medium"` in the graph):
 
@@ -45,7 +45,7 @@ In a codex the reader receives System statements and must run Licensing: derive 
 
 **Primitive count.** The terms deliberately left undefined (`primitives`). A codex should have few, should know which they are, and should gloss each on first use.
 
-**Derivational load.** For each Lore conclusion the codex expects the reader to reach, count the derivation steps from stated Systems and the number of Systems that must be held at once. Long chains and wide joins are where readers fail to follow. The codex lowers load with the devices of Axel's systematic exposition voice: a pin paragraph stating each conclusion the reader must keep, a scope sweep after each rule, deliberate restatement at increasing specificity, and licensed illustration (a worked example) at the points of greatest load. Licensed illustration is the Deductive regime's counterpart of patterning.
+**Derivational load.** For each Lore conclusion the codex expects the reader to reach, count the derivation steps from stated Systems and the number of Systems that must be held at once. Long chains and wide joins are where readers fail to follow. The codex lowers load with the devices of systematic exposition: a pin paragraph stating each conclusion the reader must keep, a scope sweep after each rule, deliberate restatement at increasing specificity, and licensed illustration (a worked example) at the points of greatest load. Licensed illustration is the Deductive regime's counterpart of patterning.
 
 **Registration of Licensing.** At a declared reader-state ("a reader who has read Parts I and II"), which derivations can a reader be expected to run unaided, and which must the codex state outright? A derivation the codex relies on but neither states nor makes runnable is the Deductive regime's overdraft.
 
@@ -62,4 +62,4 @@ Conducted relative to a **declared audience-state**, never absolutely, just as c
 
 ## 8.7 Transmission is a constraint, not a defect
 
-High exposition burden or high derivational load is a cost to manage, not an error of the structure. Flag it neutrally. On Axel's projects, transmission findings never become reasons to simplify a System: they become reasons to order, gloss, restate or illustrate it.
+High exposition burden or high derivational load is a cost to manage, not an error of the structure. Flag it neutrally. On Structuralist projects, transmission findings never become reasons to simplify a System: they become reasons to order, gloss, restate or illustrate it.

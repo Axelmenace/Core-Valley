@@ -120,7 +120,7 @@ Settings, like reality, are ordered into **Fields**: strata of emergence. Their 
 **Metaphysics → Physics → Biology → Ecology → Mind → Culture → Technology → Economy → Polity**
 
 - **Metaphysics:** what exists and what causation is: planes, the structure of time, magic substrates, the real divine. In a mundane setting it is the base setting's and carries no delta. In most fantasy it holds the deepest System.
-- **Mind:** the laws of cognition, motivation and agency. A theory of preference and commitment (Axel's Claims Framework, for example) is a System of this Field.
+- **Mind:** the laws of cognition, motivation and agency. A theory of preference and commitment (a claims-based framework, for example) is a System of this Field.
 - **Polity:** authority, coercion, law and war.
 
 **Institutions** are not a Field. They are forms (System-tier rules and Lore-tier histories) occurring in Culture, Economy and Polity Domains. **Individuals** are not a Field either (1.6).

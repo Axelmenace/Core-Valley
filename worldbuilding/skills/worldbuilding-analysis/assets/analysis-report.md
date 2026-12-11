@@ -11,7 +11,7 @@ Skeleton for an Audit (Analysis Steps 0 to 8). For a Survey keep sections 1, 2 (
 | Corpus | *Sources counted, and their priority order* |
 | In-world documents | *Lens by default, or as the corpus marks them* |
 | Purpose / Level | *Diagnosis, certification or development / Survey, Audit or Certification* |
-| Temperament | *Structure-first or content-first; Axel's project or not* |
+| Temperament | *Structure-first (Structuralist) or content-first (Contentialist)* |
 | Base setting | *Period or genre template* |
 | Delta | *The novel concepts, listed* |
 | Medium | *Codex-borne, narrative-borne or mixed* |
@@ -76,6 +76,6 @@ Consistency
 
 ## 8. Recommendations
 
-*Ordered by leverage. Each a rule to add, a scope to state, a Force to declare, a loop to analyze or a quantity to check. On Axel's projects: none proposes Narrative development.*
+*Ordered by leverage. Each a rule to add, a scope to state, a Force to declare, a loop to analyze or a quantity to check. On Structuralist projects: none proposes Narrative development.*
 
 1. 

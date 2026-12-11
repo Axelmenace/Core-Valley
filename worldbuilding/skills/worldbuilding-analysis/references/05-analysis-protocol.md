@@ -18,7 +18,7 @@ Declare, in two to five lines:
 - **Default Stance of in-world documents:** Lens, unless the corpus marks them Authorial (`01-ontology.md` §1.5).
 - **Purpose:** diagnosis, certification, or development.
 - **Level:** Glance, Survey, Audit or Certification.
-- **Temperament:** whether the author builds structure-first or content-first, and whether this is Axel's own project (then the Structuralist Position governs every step).
+- **Temperament:** whether the author builds structure-first or content-first (on Structuralist projects, the Structuralist Position governs every step).
 
 When the request leaves these open, infer them, say what was inferred in one line, and proceed.
 
@@ -92,7 +92,7 @@ Transmission findings are costs to manage, never defects of the structure. Flag 
 
 ## Step 7: Gap Detection
 
-Classify every gap by kind and locate it. The table is organized by location, not by tier, because a Structuralist report has nothing to say in a Narrative row of Axel's projects.
+Classify every gap by kind and locate it. The table is organized by location, not by tier, because a Structuralist report has nothing to say in a Narrative row of a structure-first project.
 
 | ID | Kind | Location (tier, Field/Domain, Nodes) | Finding | Structural consequence | Leverage |
 |---|---|---|---|---|---|
@@ -110,7 +110,7 @@ Report the **Sparsity Register** beside the table, under its own heading. It lis
 
 ## Step 8: Recommendations
 
-Ordered by leverage. Each is phrased as a rule to add, a scope to state, a force to declare, a loop to analyze, or a quantity to check: "add the rule that decides whether an oath can be sworn by proxy", never "add a proxy-oath story". On Axel's projects no recommendation proposes Narrative development, asks that an institution be justified by a story, or judges an element by its dramatic potential. The criterion for every proposed addition is whether it illuminates or exercises the structure.
+Ordered by leverage. Each is phrased as a rule to add, a scope to state, a force to declare, a loop to analyze, or a quantity to check: "add the rule that decides whether an oath can be sworn by proxy", never "add a proxy-oath story". On Structuralist projects no recommendation proposes Narrative development, asks that an institution be justified by a story, or judges an element by its dramatic potential. The criterion for every proposed addition is whether it illuminates or exercises the structure.
 
 ## What the protocol hands on
 
