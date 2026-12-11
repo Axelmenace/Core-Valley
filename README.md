@@ -21,7 +21,6 @@ archive/
   worldbuilding-framework-revision-04.md  Worldbuilding Framework Revision 04, replaced by Axiomatica (Rev 05)
 worldbuilding/               Axiomatica: A Structuralist Worldbuilding Framework, its own plugin ("worldbuilding")
   skills/worldbuilding-analysis/   Revision 05, the current skill, with conceit_graph.py
-  projects/arania/           Revision 05 Audit of Arania (Project 49) and its Conceit Graph
 site/
   index.html                 The Operative Mode website: one self-contained file (built; do not edit by hand)
   src/                       Its source: page.html, style.css, data.js, app/*.js
@@ -39,7 +38,7 @@ tools/build-astrolabe.py     Builds apps/astrolabe/index.html from apps/astrolab
 
 ## Axiomatica
 
-**A Structuralist Worldbuilding Framework** (Revision 05), in [`worldbuilding/`](worldbuilding/), installs as its own plugin (`worldbuilding`), apart from Operative Mode. It treats worldbuilding as structural engineering: separate underlying rules (System) from history (Lore) and in-world belief (Lens), distinguish undecided rules from intentional blank space, and test coherence from a quick *Glance* up to `C0`–`C4` *Certification* with a Python Conceit Graph checker (`conceit_graph.py`). The section also holds the Revision 05 Audit of Arania. See [`worldbuilding/README.md`](worldbuilding/README.md).
+**A Structuralist Worldbuilding Framework** (Revision 05), in [`worldbuilding/`](worldbuilding/), installs as its own plugin (`worldbuilding`), apart from Operative Mode. It treats worldbuilding as structural engineering: separate underlying rules (System) from history (Lore) and in-world belief (Lens), distinguish undecided rules from intentional blank space, and test coherence from a quick *Glance* up to `C0`–`C4` *Certification* with a Python Conceit Graph checker (`conceit_graph.py`). See [`worldbuilding/README.md`](worldbuilding/README.md).
 
 ```
 /plugin install worldbuilding --marketplace axelmenace/core-valley

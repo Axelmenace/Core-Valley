@@ -23,8 +23,6 @@ worldbuilding/
       assets/                  Conceit Graph template (.json), report skeleton, registers, Ledger, Completion Certificate,
                                examples/ (the Salt Marches: a toy graph and the Survey written from it)
       scripts/                 conceit_graph.py (check, strike, order, seal, dot)
-  projects/
-    arania/                    Revision 05 Audit of Arania (Worldbuilding Project 49) and its Conceit Graph
 ```
 
 Revision 04, the version Revision 05 replaces, is kept verbatim at [`../archive/worldbuilding-framework-revision-04.md`](../archive/worldbuilding-framework-revision-04.md), where the skill's own text says it lives, beside Operative Mode's Draft 0.3.
@@ -51,7 +49,7 @@ cp -r worldbuilding/skills/worldbuilding-analysis .claude/skills/        # this 
 `conceit_graph.py` needs only Python 3 and the standard library. Without code execution the framework runs its graph checks by hand.
 
 ```
-python worldbuilding/skills/worldbuilding-analysis/scripts/conceit_graph.py check worldbuilding/projects/arania/graph-v49.json
+python worldbuilding/skills/worldbuilding-analysis/scripts/conceit_graph.py check worldbuilding/skills/worldbuilding-analysis/assets/examples/salt-marches.json
 ```
 
 `check` runs every mechanical check, `strike` shows what loses its license if a Conceit is struck, `order` gives a definitional order for a codex, `seal` prints the graph's SHA-256 seal, and `dot` writes Graphviz source.
