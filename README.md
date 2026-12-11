@@ -3,7 +3,7 @@
 Home of:
 
 - the **Operative Mode Framework**: a coordination protocol for collaborative fiction (roleplay, simulation, co-authorship) in which the User fixes what they care about, the AI Operator elects the rest, and everything stays auditable over long Play;
-- **Axel's Worldbuilding Framework, Revision 05 (Structuralist Edition)**, in its own section, [`worldbuilding/`](worldbuilding/): analysis, verification and development of fictional settings as structures, System first, with a Conceit Graph checker.
+- **Axiomatica: A Structuralist Worldbuilding Framework** (Revision 05), in its own section, [`worldbuilding/`](worldbuilding/): structural engineering for fictional worlds — separate underlying rules from lore and in-world belief, respect intentional blank space, and mechanically check your setting's dependency graph.
 
 ## Layout
 
@@ -18,8 +18,8 @@ skills/
     scripts/                 draw.py (Tool Draw / Oracle), menu_draw.py (Play Menu rolls), seal.py (Hash Seals)
 archive/
   operative-mode-framework-draft-0.3.md   Deployable Working Draft 0.3, kept for reference and migration
-  worldbuilding-framework-revision-04.md  Worldbuilding Framework Revision 04, the skill Revision 05 replaces
-worldbuilding/               Axel's Worldbuilding Framework, its own plugin ("worldbuilding")
+  worldbuilding-framework-revision-04.md  Worldbuilding Framework Revision 04, replaced by Axiomatica (Rev 05)
+worldbuilding/               Axiomatica: A Structuralist Worldbuilding Framework, its own plugin ("worldbuilding")
   skills/worldbuilding-analysis/   Revision 05, the current skill, with conceit_graph.py
   projects/arania/           Revision 05 Audit of Arania (Project 49) and its Conceit Graph
 site/
@@ -37,9 +37,9 @@ tools/build-site.py          Builds site/index.html from site/src and the skill'
 tools/build-astrolabe.py     Builds apps/astrolabe/index.html from apps/astrolabe/src
 ```
 
-## Worldbuilding
+## Axiomatica
 
-[`worldbuilding/`](worldbuilding/) is the dedicated home of Axel's Worldbuilding Framework, Revision 05 (Structuralist Edition), and installs as its own plugin, apart from Operative Mode. It analyzes, verifies and develops any fictional setting as a structure: Conceits tiered by the Modal Test, a Conceit Graph with a mechanical checker, the Structural Profile, Lens and Stance, conflict typing, reconciliation and certification to C0–C4. The section also holds the Revision 05 Audit of Arania. See [`worldbuilding/README.md`](worldbuilding/README.md).
+**A Structuralist Worldbuilding Framework** (Revision 05), in [`worldbuilding/`](worldbuilding/), installs as its own plugin (`worldbuilding`), apart from Operative Mode. It treats worldbuilding as structural engineering: separate underlying rules (System) from history (Lore) and in-world belief (Lens), distinguish undecided rules from intentional blank space, and test coherence from a quick *Glance* up to `C0`–`C4` *Certification* with a Python Conceit Graph checker (`conceit_graph.py`). The section also holds the Revision 05 Audit of Arania. See [`worldbuilding/README.md`](worldbuilding/README.md).
 
 ```
 /plugin install worldbuilding --marketplace axelmenace/core-valley
@@ -97,7 +97,7 @@ cp -r skills/operative-mode .claude/skills/          # this project only
 
 **claude.ai / Claude desktop.** Run `./tools/package-skills.sh`, then upload `dist/operative-mode.zip` under Settings → Capabilities → Skills. The same run builds `dist/worldbuilding-analysis.zip` from the worldbuilding section.
 
-The Worldbuilding Framework installs on its own; see [`worldbuilding/README.md`](worldbuilding/README.md).
+Axiomatica installs on its own; see [`worldbuilding/README.md`](worldbuilding/README.md).
 
 The scripts need only Python 3 and the standard library. They are optional: without code execution the skill falls back to User Rolls and lower Commitment Levels.
 
@@ -110,7 +110,7 @@ The scripts need only Python 3 and the standard library. They are optional: with
 | 0.3 | `archive/` | Mode Sheet A.1–A.21, eleven proposition statuses, the "Open Encounter" worked example |
 | 0.4 | `skills/operative-mode/` | Baseline + Deltas, Kernel and Touchstone, Pre-Mortem, Proving Scenes, Regression family of drift, Stake/Voice Cards, Commitment Ladder, Play Menu, magic system construction (§25). See `references/12-migration-from-0-3.md` |
 
-**Worldbuilding Framework**: Revision 04 is in `archive/`, Revision 05 in `worldbuilding/skills/worldbuilding-analysis/`. See [`worldbuilding/README.md`](worldbuilding/README.md#version-history).
+**Axiomatica (Worldbuilding Framework)**: Revision 04 is in `archive/`, Revision 05 in `worldbuilding/skills/worldbuilding-analysis/`. See [`worldbuilding/README.md`](worldbuilding/README.md#version-history).
 
 ## Related
 

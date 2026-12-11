@@ -1,6 +1,14 @@
-# Worldbuilding
+# Axiomatica
 
-The home of **Axel's Worldbuilding Framework, Revision 05 (Structuralist Edition)**: analysis, verification and development of fictional settings as structures, System first, Lore as proof calculus, Narrative never the resident register, with a Conceit Graph checker. It installs as its own plugin, separate from Operative Mode.
+**A Structuralist Worldbuilding Framework** (Revision 05, by Axel) — structural engineering for fictional worlds.
+
+Axiomatica analyzes, verifies, and develops fictional settings as formal structures rather than lore encyclopaedias. It installs as its own plugin (`worldbuilding`), separate from Operative Mode.
+
+- **Separates law, history, and belief.** Distinguishes what *must* hold (**System**), what *happened* to emerge (**Lore**), and what characters merely *believe* (**Lens**), so unreliable in-world myths stop creating false contradictions with your rules.
+- **Respects intentional blank space.** Treats *undecided rules* as structural defects and *unpopulated space* as finished by design — never pressuring you to invent lore you want left open.
+- **Tests worlds like code, scaled to the question.** Runs anything from a 5-line *Glance* on a single rule to a full *Certification* (`C0`–`C4`), backed by a Python dependency-graph checker (`conceit_graph.py`) that finds circular definitions, unsupported lore, optimizer exploits, runaway feedback loops, and the blast radius if you cut an axiom.
+
+Built for systemic fantasy/sci-fi writers, TTRPG and sandbox GMs, game/narrative-systems designers, and top-down worldbuilders.
 
 ## Layout
 
