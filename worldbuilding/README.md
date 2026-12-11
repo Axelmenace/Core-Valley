@@ -42,7 +42,7 @@ cp -r worldbuilding/skills/worldbuilding-analysis ~/.claude/skills/      # all p
 cp -r worldbuilding/skills/worldbuilding-analysis .claude/skills/        # this project only
 ```
 
-**claude.ai / Claude desktop.** Run `./tools/package-skills.sh` from the repository root, then upload `dist/worldbuilding-analysis.zip` under Settings → Capabilities → Skills. If you are upgrading an earlier copy and claude.ai rejects the duplicate skill name, delete the old version first.
+**claude.ai / Claude desktop.** Download [`worldbuilding-analysis.zip`](https://github.com/Axelmenace/Core-Valley/releases/download/axiomatica-v5.0.0/worldbuilding-analysis.zip) from the [`axiomatica-v5.0.0` release](https://github.com/Axelmenace/Core-Valley/releases/tag/axiomatica-v5.0.0) (or build it from source by running `./tools/package-skills.sh` from the repository root), then upload it under Settings → Capabilities → Skills. If you are upgrading an earlier copy and claude.ai rejects the duplicate skill name, delete the old version first.
 
 ## The checker
 
