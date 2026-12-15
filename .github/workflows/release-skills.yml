@@ -33,7 +33,7 @@ jobs:
         run: |
           case "$TAG" in
             axiomatica-*)
-              assets=(dist/worldbuilding-analysis.zip)
+              assets=(dist/axiomatica.zip)
               ;;
             operative-mode-*)
               assets=(dist/operative-mode.zip)

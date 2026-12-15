@@ -1,4 +1,4 @@
-# 10 Revision 05 Notes: the Audit of Revision 04
+# Axiomatica — 10 Revision 05 Notes: the Audit of Revision 04
 
 **Contains:** the method of the audit; Part A, the internal conflicts of Revision 04 typed and reconciled under its own Verification Protocol; Part B, the gaps in the framework itself; Part C, the defects of the skill as packaged; Part D, what was kept; Part E, the migration map and how to migrate an existing analysis.
 
@@ -8,7 +8,7 @@
 
 ## Method
 
-Revision 04 of this skill (archived in the Core-Valley repository as `archive/worldbuilding-framework-revision-04.md`) was audited the way it audits settings. A framework that certifies coherence should survive its own Verification Protocol, so each internal conflict was typed (L, S or P), reconciled by the cheapest patch, and the patch held to the Retraction Test (Gate 1: the original consequences survive) and the Fecundity Criterion (Gate 2: the patch licenses something new). Things the framework needs and lacks are not conflicts; they are closure failures of the framework, and are listed separately in Part B, as a Structuralist separates undecided structure from inconsistent structure. Part C covers the skill's engineering, which is a different kind of defect again.
+Revision 04 of Axiomatica (archived as `archive/worldbuilding-framework-revision-04.md`) was audited the way it audits settings. A framework that certifies coherence should survive its own Verification Protocol, so each internal conflict was typed (L, S or P), reconciled by the cheapest patch, and the patch held to the Retraction Test (Gate 1: the original consequences survive) and the Fecundity Criterion (Gate 2: the patch licenses something new). Things the framework needs and lacks are not conflicts; they are closure failures of the framework, and are listed separately in Part B, as a Structuralist separates undecided structure from inconsistent structure. Part C covers Axiomatica's packaging and engineering, which is a different kind of defect again.
 
 No Revision 04 conflict proved to be Type L. That is itself a finding about Revision 04's quality: every collision was a scope written too broadly or a priority left implicit, which is the cheap kind.
 
@@ -49,7 +49,7 @@ Revision 04 left these questions undecided. Each now has a rule.
 | G-11 | Patch classes listed, not ranked; Explication's status under Gate 2 unstated | The patch cost order; Explication passes Gate 2 trivially | 06 V2, V3 |
 | G-12 | P severity recorded with no scale | P1, P2, P3; P3 cannot be accepted as it stands | 06 |
 | G-13 | No hygiene for classifications, though the framework's principal user writes in them | The Taxonomy Audit | 04 §4.4 |
-| G-14 | Distributional and will-dependent Systems could not be closed | Tendency Rules; Discretion Tables (from Operative Mode §25.3) | 04 §4.3.3, §4.3.4 |
+| G-14 | Distributional and will-dependent Systems could not be closed | Tendency Rules; Discretion Tables | 04 §4.3.3, §4.3.4 |
 | G-15 | The witness sweep had no adversarial classes and no order of priority | Boundary, Extremal, Optimizer, Long-run, Magnitude; sweep by critical load | 06 V6 |
 | G-16 | No declaration of corpus or canon priority for multi-source settings | Step 0 | 05 |
 | G-17 | Generative Mode had no Structuralist-native methods | Closure-Driven Generation; Transformational Variation | 07 |
@@ -59,12 +59,12 @@ Revision 04 left these questions undecided. Each now has a rule.
 
 | ID | Defect | Repair |
 |---|---|---|
-| E-01 | One 60 KB file, loaded whole for every request, from a one-line question to a certification | A SKILL.md operating core with ten references read on demand |
+| E-01 | One 60 KB file, loaded whole for every request, from a one-line question to a certification | A `SKILL.md` operating core with ten references read on demand |
 | E-02 | Detection called "mechanical" ("build the graph, find the degree-zero Nodes") with no mechanism | A JSON record format, `scripts/conceit_graph.py`, and a worked example that trips most of its findings |
 | E-03 | No ceremony scaling: the seven-part report for any request | Glance, Survey, Audit, Certification |
 | E-04 | Revision history inline in the doctrine ("successor to the Selection Principle", "what Revision 03 handled as") | Moved here; doctrine states only what holds |
 | E-05 | Core Rules without reasons, so edge cases (is describing an in-world class system a Marxist frame?) had no answer | Immanence and the Finding Discipline, with their reasons |
-| E-06 | Trigger on "any mention of worldbuilding", with no boundary against neighbouring skills | A routing section naming what this skill hands off |
+| E-06 | Trigger on "any mention of worldbuilding", with no declared scope boundaries | A scope-boundaries section defining what Axiomatica owns and what remains outside it |
 | E-07 | A Ledger "maintained across rounds and settings" with nowhere to live | File conventions for graph, Ledger, registers and certificates |
 | E-08 | No glossary; terms defined in passing across sections | `09-glossary.md` |
 | E-09 | A gap table by tier, which gives Structuralist projects a Narrative row that can only be empty | Gap table by location; the Sparsity Register beside it |

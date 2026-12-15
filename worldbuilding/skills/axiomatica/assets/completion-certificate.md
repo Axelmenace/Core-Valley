@@ -1,9 +1,9 @@
-# Completion Certificate: [Setting]
+# Axiomatica Completion Certificate: [Setting]
 
 ```
 Setting:            [Setting]
 Graph seal:         sha256:________________________________________________________________
-                    (python scripts/conceit_graph.py seal graph.json)
+                    (python3 scripts/conceit_graph.py seal graph.json)
 Level:              C0 Mapped / C1 Exercised / C2 Co-resident / C3 Adjacent / C4 Saturated
 Custom parameters:  (neighborhood depth, witness chain length, other targets; or none)
 Issued:             YYYY-MM-DD
@@ -31,4 +31,4 @@ Issued:             YYYY-MM-DD
 
 ## Statement
 
-This System is certified at the level above, for the graph whose seal is stated, as of the date of issue. The certificate is not a consistency proof; no such proof exists for a rich informal System. It states that the System has been exercised to this level without unresolved conflict. Any later derivation that mints a conflict reopens it, and the reopening is a finding, not an embarrassment.
+This System is certified under Axiomatica (Revision 05) at the level above, for the graph whose seal is stated, as of the date of issue. The certificate is not a consistency proof; no such proof exists for a rich informal System. It states that the System has been exercised to this level without unresolved conflict. Any later derivation that mints a conflict reopens it, and the reopening is a finding, not an embarrassment.

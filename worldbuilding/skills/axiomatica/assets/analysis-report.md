@@ -1,6 +1,6 @@
-# Analysis Report: [Setting]
+# Axiomatica Analysis Report: [Setting]
 
-Skeleton for an Audit (Analysis Steps 0 to 8). For a Survey keep sections 1, 2 (Stipulations and Seed only), 4, the top seven findings of 7, and the Sparsity Register. Delete the guidance in italics.
+Skeleton for an Axiomatica Audit (Analysis Steps 0 to 8). For a Survey keep sections 1, 2 (Stipulations and Seed only), 4, the top seven findings of 7, and the Sparsity Register. Delete the guidance in italics.
 
 ---
 

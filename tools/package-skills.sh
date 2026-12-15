@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Build one upload-ready zip per skill (claude.ai > Settings > Capabilities > Skills):
-# the skills in skills/ and in each section's own skills/ folder (worldbuilding/skills/).
+# Build one portable zip archive per skill:
+# the skills in skills/ and in each section's own skills/ folder (e.g. worldbuilding/skills/).
 set -euo pipefail
 root="$(cd "$(dirname "$0")/.." && pwd)"
 mkdir -p "$root/dist"

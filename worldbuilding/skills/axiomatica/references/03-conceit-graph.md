@@ -1,4 +1,4 @@
-# 03 The Conceit Graph: Doctrine, Record Format and Checker
+# Axiomatica — 03 The Conceit Graph: Doctrine, Record Format and Checker
 
 **Contains:** the Interaction–Generation distinction; the three strata; the Arity, Coverage, Acyclicity, Adaptation-commit and Decomposition Rules; scope and the Persistence gate; peer links; roots, orphans, islands and grounding; critical load; the JSON record format, field by field; the checker's commands and finding list.
 
@@ -65,7 +65,8 @@ A Conceit Graph is one JSON object. Every list is optional; an empty setting is 
 | Key | Content |
 |---|---|
 | `setting` | Name of the setting |
-| `revision`, `recorded` | Framework revision (`R05`) and date |
+| `framework` | Framework identifier (`Axiomatica`) |
+| `revision`, `recorded` | Axiomatica revision (`R05`) and date |
 | `medium` | `codex`, `narrative` or `mixed` (`08-transmission.md`) |
 | `seed` | List of Conceit ids stating the Seed (`04-structural-profile.md` §4.2) |
 | `fields` | Custom Fields beyond the characteristic profile |
@@ -124,17 +125,17 @@ A Conceit Graph is one JSON object. Every list is optional; an empty setting is 
 
 ## 3.7 The checker
 
-`scripts/conceit_graph.py` needs only Python 3.
+`scripts/conceit_graph.py` needs only Python 3 and the standard library (pass `-` as the graph path to read JSON from standard input).
 
 | Command | Does |
 |---|---|
-| `check graph.json` | Every mechanical check: inventory, root profile, Structural Profile metrics, certification level and blockers, findings |
-| `check graph.json --json` | The same as JSON, for further processing |
-| `check graph.json --strict` | Exit 1 when any VIOLATION is found |
-| `strike graph.json S4` | Perturbation: which Conceits lose every license if S4 is struck |
-| `order graph.json` | Definitional order of terms for a codex; reports what is circular |
-| `seal graph.json` | SHA-256 of the normalized graph, cited by a Completion Certificate |
-| `dot graph.json` | Graphviz source: SYS boxes, Lore ellipses, Narrative text; Elected licenses dotted, substrate dashed, Edges bold |
+| `python3 scripts/conceit_graph.py check graph.json` | Every mechanical check: inventory, root profile, Structural Profile metrics, certification level and blockers, findings |
+| `python3 scripts/conceit_graph.py check graph.json --json` | The same as JSON, for further processing |
+| `python3 scripts/conceit_graph.py check graph.json --strict` | Exit 1 when any VIOLATION is found |
+| `python3 scripts/conceit_graph.py strike graph.json S4` | Perturbation: which Conceits lose every license if S4 is struck |
+| `python3 scripts/conceit_graph.py order graph.json` | Definitional order of terms for a codex; reports what is circular |
+| `python3 scripts/conceit_graph.py seal graph.json` | SHA-256 of the normalized graph, cited by a Completion Certificate |
+| `python3 scripts/conceit_graph.py dot graph.json` | Graphviz source: SYS boxes, Lore ellipses, Narrative text; Elected licenses dotted, substrate dashed, Edges bold |
 
 **Findings.** VIOLATION breaks a framework rule and blocks certification at C0. GAP is a finding for the analysis. NOTE asks the analyst to look.
 
@@ -157,3 +158,21 @@ A Conceit Graph is one JSON object. Every list is optional; an empty setting is 
 | `wholeness`, `seed-remote`, `independence`, `inert-axiom`, `unanalyzed-cycle`, `biconditional`, `convergent-genesis`, `dual-genesis`, `field`, `root-role` | NOTE | Look and decide |
 
 The checker decides what is mechanical. It does not decide whether a license is plausible, whether a partition is truly exhaustive, or how severe a strain is. Those are the analyst's, and the report says which findings need judgment.
+
+### Running checks manually (without Python)
+
+When operating in an environment without code execution, execute the same checks by hand on your Tier Map, Registers, and Link tables in this exact order:
+
+1. **Identity and references:** every id is unique and every referenced Domain, Conceit, Relation, Edge, Loop, and Ledger id exists.
+2. **Conceit fields:** every Authorial System declares a Force (`strict`, `default`, `tendency`); Tendency Rules have Norm, Deviation, and Movers; policies have Discretion Tables.
+3. **Domains and Channels:** no circular parent chains; no self-loop Channels; every Channel has a valid capacity.
+4. **Licenses and Stance:** no upward licenses; flag tier skips (`SYS -> NAR`), unresolved peer licenses, theorems filed as axioms, and Lens-to-Authorial leaks.
+5. **Generation Edges:** at least two senders, Authorial System coverage, no self-generation, no Realized-State senders, senders contained in a Persistent Relation, acyclic.
+6. **Persistent Relations and Domain coherence:** at least two participants, no Realized-State relata, cross-Domain pairs have a Channel, each relation has an Edge or justification, and each Domain's persistent-interaction subgraph is connected.
+7. **Grounding:** identify roots (axioms, substrate, ungrounded), trace fixed-point support, list degree-zero orphans (ignoring annotations), and flag System-less components.
+8. **Economy:** compute critical load per axiom (what loses all support if struck) and the Lore Determination Ratio.
+9. **Wholeness:** check System co-reference connectivity and verify path to the Seed.
+10. **Loops and dynamics:** verify each loop follows persistent Channels, flag reinforcing loops lacking a limiter, check stability/growth/recurrence claims against loops or forcing Systems, and scan for unanalyzed Channel cycles.
+11. **Closure and taxonomies:** flag undecided modal questions, verify every Open actual question has a decided covering modal question, and check every taxonomy's partition declarations and product-space cells.
+12. **Terms and codex order:** flag undefined terms, circular definitions, and forward references against `codex_order`.
+13. **Verification coverage:** evaluate the Certification Ladder (`C0`–`C4`) and list exact blockers for the next level.

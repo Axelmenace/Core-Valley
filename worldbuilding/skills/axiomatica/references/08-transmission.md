@@ -1,4 +1,4 @@
-# 08 Transmission: Narrative-Borne and Codex-Borne
+# Axiomatica — 08 Transmission: Narrative-Borne and Codex-Borne
 
 **Contains:** why transmission is indexed to medium; base setting and delta; the Inferential regime (narrative-borne media: the Audience Asymmetry, exposition burden, buy-in, registration); the Deductive regime (codex-borne media: definitional order, derivational load, registration of Licensing); mixed media; the Registration Audit.
 
@@ -41,7 +41,7 @@ Every setting begins from a **base setting**, a recognizable historical period o
 
 In a codex the reader receives System statements and must run Licensing: derive the Lore the codex expects them to see. The costs are different, and so are the instruments.
 
-**Definitional order.** Every term should be defined before it is used. The definitional dependencies form a graph; a codex is well ordered when its presentation order is a topological order of that graph. `python scripts/conceit_graph.py order graph.json` computes one, and `check` reports **forward references** (a term used in a section before the section that defines it, given `codex_order`) and **circular definitions**. A circular definition is never an ordering problem; it is a structural one, and one of its terms must be made primitive or redefined.
+**Definitional order.** Every term should be defined before it is used. The definitional dependencies form a graph; a codex is well ordered when its presentation order is a topological order of that graph. `python3 scripts/conceit_graph.py order graph.json` computes one, and `check` reports **forward references** (a term used in a section before the section that defines it, given `codex_order`) and **circular definitions**. A circular definition is never an ordering problem; it is a structural one, and one of its terms must be made primitive or redefined.
 
 **Primitive count.** The terms deliberately left undefined (`primitives`). A codex should have few, should know which they are, and should gloss each on first use.
 

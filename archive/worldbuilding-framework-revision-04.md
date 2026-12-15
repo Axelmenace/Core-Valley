@@ -1,9 +1,9 @@
-<!-- Source: claude.ai skill "worldbuilding-analysis" (Revision 04), last updated there 2026-07-07, copied verbatim 2026-10-20. Superseded by skills/worldbuilding-analysis (Revision 05). Its frontmatter is kept as it was. -->
+<!-- Archive: Axiomatica (Revision 04), last updated 2026-07-07, archived 2026-10-20. Superseded by worldbuilding/skills/axiomatica (Revision 05). -->
 
 ---
-name: worldbuilding-analysis
+name: axiomatica
 description: >
-  Apply the Structuralist Worldbuilding Framework (Revision 04) to analyze, verify, or develop any fictional setting.
+  Apply Axiomatica (A Structuralist Worldbuilding Framework, Revision 04) to analyze, verify, or develop any fictional setting.
   Use whenever the user wants to: analyze or critique a setting (novel, game, film,
   TTRPG, wiki dump, personal project); map elements across System/Lore/Narrative
   tiers, Fields, and Domains; trace adjacency, configuration, and the two-phase
@@ -12,13 +12,13 @@ description: >
   tier skips, generation gaps, or Constraint violations; assess transmissibility,
   exposition burden, or registration; type and reconcile conflicts or contradictions,
   run witness sweeps, or certify verification depth; or generate setting content
-  consistent with the framework. Trigger on any mention of worldbuilding, lore,
+  consistent with the framework. Trigger on any mention of Axiomatica, worldbuilding, lore,
   setting analysis or development, fictional universes, world consistency,
   contradiction reconciliation, or coherence verification — even if the user does
   not name the framework.
 ---
 
-# Worldbuilding Framework Analysis
+# Axiomatica: Worldbuilding Framework Analysis (Revision 04)
 
 ## The Framework
 
@@ -218,7 +218,7 @@ The tiers are not kinds of things but resolutions of one phenomenon. Any process
 
 Purpose: use this protocol to turn supplied setting material into a structured diagnosis. It moves from intake, to tier mapping, to coherence checks, to transmissibility, registration audit, and finally gap detection.
 
-Use this protocol when given a setting to analyze. Input may be a wiki dump, prose document, outline, or a named setting Claude can draw on from general knowledge.
+Use this protocol when given a setting to analyze. Input may be a wiki dump, prose document, outline, or a named setting the analyst can draw on from general knowledge.
 
 ### Step 1 — Intake and Orientation
 - Identify the base setting (historical period, genre template, or composite)

@@ -1,4 +1,4 @@
-# 05 The Analysis Protocol
+# Axiomatica — 05 The Analysis Protocol
 
 **Contains:** Steps 0 to 8 in full: Scope and Ceremony; Intake; the Axiom Base and Substrate; Tier and Graph Mapping; the Structural Profile; the Coherence Audit; Transmission; Gap Detection; Recommendations. Reconstruction for content-first corpora. What each step hands to the Verification Protocol.
 
@@ -6,7 +6,7 @@
 
 ---
 
-The protocol turns supplied setting material into a structural diagnosis. Input may be a wiki dump, prose, an outline, a codex, a game's rules, or a named setting Claude can draw on from general knowledge. The analyst's standpoint is Structuralist whatever the author's temperament: the System is reconstructed first and the analysis resides there.
+The protocol turns supplied setting material into a structural diagnosis. Input may be a wiki dump, prose, an outline, a codex, a game's rules, or a named setting the analyst can draw on from general knowledge. The analyst's standpoint is Structuralist whatever the author's temperament: the System is reconstructed first and the analysis resides there.
 
 At **Survey** level, run Steps 0 to 4 compactly and report the top findings. At **Audit** level, run every step. The report skeleton is `assets/analysis-report.md`.
 
@@ -55,7 +55,7 @@ Assign tiers by the **Modal Test**, decomposing bundles before the **Dominance R
 - **Implicit:** Systems inferable from Lore or Narrative but never stated, including those surfaced by the Coverage Rule, the Decomposition Rule, peer-link resolution, or the Recurrent Boundary test.
 - **Stance-confused:** Lens content treated as setting fact, or setting fact attributed to a Lens.
 
-Present the map as a table or tiered list, never as prose. Where a filesystem and Python are available, record the map as JSON (`assets/conceit-graph.template.json`) and run `python scripts/conceit_graph.py check graph.json`: the mechanical findings then come from the checker, and the analyst's work goes into the judgments the checker cannot make.
+Present the map as a table or tiered list, never as prose. Where a filesystem and Python 3 are available, record the map as JSON (`assets/conceit-graph.template.json`) and run `python3 scripts/conceit_graph.py check graph.json`: the mechanical findings then come from the checker, and the analyst's work goes into the judgments the checker cannot make. Without code execution, run the same checks by hand in the order listed in `references/03-conceit-graph.md`.
 
 ## Step 4: The Structural Profile
 

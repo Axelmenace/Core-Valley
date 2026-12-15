@@ -1,6 +1,6 @@
-# Registers: [Setting]
+# Axiomatica Registers: [Setting]
 
-The standing records of a setting under Revision 05. Each register mirrors a list in the Conceit Graph (`graph.json`); when both exist, the graph is authoritative and this file is its readable face. Keep entries append-only: supersede, never erase.
+The standing records of a setting under Axiomatica (Revision 05). Each register mirrors a list in the Conceit Graph (`graph.json`); when both exist, the graph is authoritative and this file is its readable face. Keep entries append-only: supersede, never erase.
 
 ---
 

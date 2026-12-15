@@ -1,6 +1,6 @@
-# 09 Glossary
+# Axiomatica — 09 Glossary
 
-**Contains:** every framework term in one line, alphabetical, with the file that defines it.
+**Contains:** every Axiomatica term in one line, alphabetical, with the file that defines it.
 
 **Read when:** a term's exact meaning matters, or before writing framework prose, so that terms stay fixed.
 
@@ -13,6 +13,7 @@
 | **Admitted / Distributed / Prohibited** | The three verdicts a modal question can receive | 04 §4.3.1 |
 | **Arity Rule** | Every Generation Edge has at least two senders | 03 §3.3 |
 | **Asymmetry Gradient** | A Domain's ordering of its Channels by capacity, per direction | 01 §1.10 |
+| **Axiomatica** | Structuralist Worldbuilding Framework (Revision 05): structural engineering for fictional worlds | SKILL.md |
 | **Axiom Force** | Strict, Default or Tendency; decides conflict typing | 06 F1 |
 | **Base setting** | The period or genre template a setting starts from; the Substrate's Base layer | 01 §1.4, 08 §8.2 |
 | **Buy-in** | Attention-capital a narrative work accrues; sets the exposition budget | 08 §8.3 |

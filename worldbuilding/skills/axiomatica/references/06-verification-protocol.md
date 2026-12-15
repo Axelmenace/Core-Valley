@@ -1,4 +1,4 @@
-# 06 The Verification Protocol: Coherence as Hypothesis
+# Axiomatica — 06 The Verification Protocol: Coherence as Hypothesis
 
 **Contains:** Foundational Commitments F1 to F4 (defeasibility and Axiom Force, consistency as hypothesis, Lore as proof calculus, Stance discipline); the Conflict Typology (L, S, P with severities, Q); Steps V1 to V7; the patch cost order; the Certification Ladder C0 to C4; the Reconciliation Ledger; Cross-Substrate Yield; the Verification Principles.
 

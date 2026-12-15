@@ -1,4 +1,4 @@
-# 01 Ontology: Tiers, Licensure, Substrate, Stance, Fields and Domains
+# Axiomatica — 01 Ontology: Tiers, Licensure, Substrate, Stance, Fields and Domains
 
 **Contains:** the definition of Worldbuilding; the three Tiers and the Modal Test; Decomposition and the Dominance Rule; Licensure (Determined and Elected); the Substrate; Stance (Authorial and Lens); Conceits, systems and Positions; the Field profile; Domains, Realized States, the Domain and System Coherence Criteria; Adjacency, Contact and Channels; the Asymmetry Gradient; Configuration.
 
@@ -103,7 +103,7 @@ The Stance rules:
 3. **In-world error is itself a phenomenon.** A widely held false belief needs a mechanism: ignorance, interest, a misleading regularity, enforcement. The Authorial Conceit "they believe X" is checked for grounding like any other Conceit.
 4. **Lens content licenses nothing Authorial.** Belief does causal work through the fact of its being held, so the license runs from the Authorial Conceit that records the belief. The checker flags the leak (`stance-leak`).
 5. **In-world documents default to Lens.** Chronicles, scriptures and in-universe books are Lens unless the corpus marks them Authorial. Declare the default at intake.
-6. **Softness lives in Lenses.** A soft magic, an opaque politics or a mysterious cosmology is a fully specified System that its inhabitants, or the audience, have been shown little of. This is the Author Hardness Principle of Operative Mode §25.2, generalized to every Field.
+6. **Softness lives in Lenses.** A soft magic, an opaque politics or a mysterious cosmology is a fully specified System that its inhabitants, or the audience, have been shown little of. This is the Author Hardness Principle, generalized to every Field.
 
 ## 1.6 Conceits, systems and Positions
 
@@ -135,7 +135,7 @@ Within Fields are **Domains**, which are more specific and nest recursively: gra
 
 **The Domain Coherence Criterion.** A Domain is well formed iff its persistent-interaction graph is connected: every constituent unit reachable from every other through chains of Persistent Relations. Connectivity is what makes the Realized State one measurement rather than a heap of unrelated readings. An apparently single Domain whose interaction graph is disconnected is two Domains, or carries an unrecorded relation. Intra-Domain persistent contact is therefore constitutive of Domainhood, which grounds the co-resident priority of the witness sweep (V6).
 
-**The System Coherence Criterion.** The same test, one level up. A setting's System base is one System iff its co-reference graph is connected, joining two Systems when they share a Domain, a defined term, a license, or a persistent Channel between their Domains. A disconnected base is several Systems sharing a setting. That is legitimate when declared, with the Couplings that join them recorded (Operative Mode §25.5 calls the shared layer a Metaphysic). Undeclared, it is a Wholeness finding (`04-structural-profile.md`).
+**The System Coherence Criterion.** The same test, one level up. A setting's System base is one System iff its co-reference graph is connected, joining two Systems when they share a Domain, a defined term, a license, or a persistent Channel between their Domains. A disconnected base is several Systems sharing a setting. That is legitimate when declared, with the Couplings that join them recorded (often formalized as a shared Metaphysic or coupling layer). Undeclared, it is a Wholeness finding (`04-structural-profile.md`).
 
 ## 1.9 Adjacency, Contact and Channels
 

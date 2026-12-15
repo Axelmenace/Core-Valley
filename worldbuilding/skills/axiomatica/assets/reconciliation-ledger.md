@@ -1,6 +1,6 @@
-# Reconciliation Ledger: [Setting]
+# Axiomatica Reconciliation Ledger: [Setting]
 
-One entry per conflict, kept across rounds and settings (`references/06-verification-protocol.md`). Entries are append-only; a reopened entry gets a new status line, never an edit.
+One entry per conflict, kept across rounds and settings under Axiomatica (`references/06-verification-protocol.md`). Entries are append-only; a reopened entry gets a new status line, never an edit.
 
 ---
 

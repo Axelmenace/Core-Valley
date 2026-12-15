@@ -3,15 +3,16 @@
 
 Reads a Conceit Graph recorded as JSON (schema in references/03-conceit-graph.md,
 template in assets/conceit-graph.template.json) and runs every check the
-framework calls mechanical. Standard library only.
+framework calls mechanical. Standard library only. Pass '-' as the graph path
+to read JSON from standard input.
 
-  python conceit_graph.py check  graph.json            full report
-  python conceit_graph.py check  graph.json --json     findings and metrics as JSON
-  python conceit_graph.py check  graph.json --strict   exit 1 if any VIOLATION
-  python conceit_graph.py strike graph.json S4         what loses its license if S4 is struck
-  python conceit_graph.py order  graph.json            definitional order for a codex
-  python conceit_graph.py seal   graph.json            SHA-256 seal for a Completion Certificate
-  python conceit_graph.py dot    graph.json            Graphviz source on stdout
+  python3 conceit_graph.py check  graph.json            full report
+  python3 conceit_graph.py check  graph.json --json     findings and metrics as JSON
+  python3 conceit_graph.py check  graph.json --strict   exit 1 if any VIOLATION
+  python3 conceit_graph.py strike graph.json S4         what loses its license if S4 is struck
+  python3 conceit_graph.py order  graph.json            definitional order for a codex
+  python3 conceit_graph.py seal   graph.json            SHA-256 seal for a Completion Certificate
+  python3 conceit_graph.py dot    graph.json            Graphviz source on stdout
 
 Finding levels: VIOLATION breaks a framework rule; GAP is a finding for the
 analysis; NOTE is information the analyst should look at.
@@ -52,10 +53,19 @@ CYCLE_COUNT_CAP = 40
 
 # ---------------------------------------------------------------- loading
 
+def _as_list(value):
+    if value is None:
+        return []
+    return value if isinstance(value, list) else [value]
+
+
 def load(path):
     try:
-        with open(path, encoding="utf-8") as fh:
-            data = json.load(fh)
+        if path == "-":
+            data = json.load(sys.stdin)
+        else:
+            with open(path, encoding="utf-8") as fh:
+                data = json.load(fh)
     except (OSError, json.JSONDecodeError) as exc:
         print(f"conceit_graph: cannot read {path}: {exc}", file=sys.stderr)
         sys.exit(2)
@@ -63,23 +73,22 @@ def load(path):
         print(f"conceit_graph: {path} must hold one JSON object", file=sys.stderr)
         sys.exit(2)
     for key in LIST_KEYS:
-        value = data.get(key)
-        if value is None:
-            data[key] = []
-        elif not isinstance(value, list):
-            data[key] = [value]
-    data.setdefault("sweep", {})
+        data[key] = _as_list(data.get(key))
+    if not isinstance(data.get("sweep"), dict):
+        data["sweep"] = {}
     for lic in data["licenses"]:
-        if isinstance(lic.get("from"), str):
-            lic["from"] = [lic["from"]]
-        lic.setdefault("from", [])
-        lic.setdefault("substrate", [])
+        lic["from"] = _as_list(lic.get("from"))
+        lic["substrate"] = _as_list(lic.get("substrate"))
         lic.setdefault("mode", "determined")
     for gen in data["generations"]:
-        gen.setdefault("senders", [])
+        gen["senders"] = _as_list(gen.get("senders"))
+    for rel in data["relations"]:
+        rel["participants"] = _as_list(rel.get("participants"))
+    for q in data["questions"]:
+        q["by"] = _as_list(q.get("by"))
     for wit in data["witnesses"]:
-        wit.setdefault("exercises", [])
-        wit.setdefault("edges", [])
+        wit["exercises"] = _as_list(wit.get("exercises"))
+        wit["edges"] = _as_list(wit.get("edges"))
         wit.setdefault("class", "standard")
     for conceit in data["conceits"]:
         conceit.setdefault("status", "committed")
@@ -731,7 +740,8 @@ def check_terms(g, r):
     for name, uses in deps.items():
         missing = sorted(u for u in uses if u not in defined and u not in primitives)
         if missing:
-            r.add("GAP", "undefined-term", f"'{name}' uses undefined terms: {', '.join(missing)} (define them or declare them primitives)", [defined[name].get("defined_in")])
+            def_in = defined[name].get("defined_in")
+            r.add("GAP", "undefined-term", f"'{name}' uses undefined terms: {', '.join(missing)} (define them or declare them primitives)", [def_in] if def_in else [])
     adj = {n: {u for u in us if u in defined and u != n} for n, us in deps.items()}
     for cyc in directed_cycles(adj):
         r.add("GAP", "circular-definition", "definitions form a cycle: " + " -> ".join(cyc + cyc[:1]))
@@ -883,7 +893,7 @@ def run_checks(data):
 def print_report(data, r):
     m = r.metrics
     inv = m["inventory"]
-    print(f"Conceit Graph check: {data.get('setting', '(unnamed setting)')}")
+    print(f"Axiomatica Conceit Graph check: {data.get('setting', '(unnamed setting)')}")
     print(f"Seal sha256:{seal(data)}")
     print()
     tiers = ", ".join(f"{k} {v}" for k, v in sorted(inv["by_tier"].items(), key=lambda kv: TIER_RANK.get(kv[0], 9)))
@@ -924,7 +934,8 @@ def cmd_check(args):
     data = load(args.graph)
     _, r = run_checks(data)
     if args.json:
-        json.dump({"setting": data.get("setting"), "seal": seal(data), "metrics": r.metrics,
+        json.dump({"framework": "Axiomatica", "revision": data.get("revision", "R05"),
+                   "setting": data.get("setting"), "seal": seal(data), "metrics": r.metrics,
                    "findings": r.findings}, sys.stdout, indent=2, ensure_ascii=False)
         print()
     else:
@@ -997,7 +1008,7 @@ def cmd_dot(args):
             print("  { rank=same; " + " ".join(json.dumps(m) for m in members) + " }")
     for cid, c in g.conceits.items():
         style = "dashed" if c.get("status") != "committed" or g.is_lens(cid) else "solid"
-        label = f"{cid}\\n{c.get('domain', '')}"
+        label = f"{cid}\\n{c.get('domain') or ''}"
         print(f"  {json.dumps(cid)} [shape={shape.get(c.get('tier'), 'ellipse')}, style={style}, label=\"{label}\"];")
     for lic in data["licenses"]:
         style = "solid" if lic.get("mode") == "determined" else "dotted"
@@ -1017,7 +1028,7 @@ def cmd_dot(args):
 def main(argv=None):
     if hasattr(signal, "SIGPIPE"):
         signal.signal(signal.SIGPIPE, signal.SIG_DFL)
-    ap = argparse.ArgumentParser(description="Conceit Graph checker (Worldbuilding Framework, Revision 05)")
+    ap = argparse.ArgumentParser(description="Axiomatica Conceit Graph checker (A Structuralist Worldbuilding Framework, Revision 05)")
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("check", help="run every mechanical check")
     p.add_argument("graph")

@@ -1,4 +1,4 @@
-# 02 The Two-Phase Pipeline and the Genesis Classes
+# Axiomatica — 02 The Two-Phase Pipeline and the Genesis Classes
 
 **Contains:** the pipeline's compact machinery; Phase I (design) and Phase II (emergence) stage by stage; Retention and the three fates; the three genesis classes (Stipulated, Designed, Emergent); the Generation and Interaction Principles; self-similarity of the design pathway; the pipeline as a generative checklist.
 

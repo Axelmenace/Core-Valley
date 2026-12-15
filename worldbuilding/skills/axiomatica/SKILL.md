@@ -1,11 +1,11 @@
 ---
-name: worldbuilding-analysis
-description: "Axiomatica: A Structuralist Worldbuilding Framework (Revision 05, replacing Revision 04). Structural engineering for fictional worlds — analyze, verify or develop any fictional setting (novel, game, film, TTRPG, wiki dump, codex, original settings) from the Structuralist standpoint: System first, Lore as proof calculus, Narrative never the resident register. Use to tier Conceits by the Modal Test, Field and Domain; build or check a Conceit Graph with the bundled checker; run the Structural Profile (wholeness, closure, economy, grounding, self-regulation, consistency); separate authorial fact from in-world Lens belief; type conflicts L/S/P/Q, reconcile, and certify to C0-C4; audit transmission for narrative or codex media; or generate setting structure. Trigger on Axiomatica, worldbuilding, lore, setting analysis, a setting's magic, political or economic systems, world consistency, contradictions or coherence, even if the framework is not named."
+name: axiomatica
+description: "Axiomatica: A Structuralist Worldbuilding Framework (Revision 05). Structural engineering for fictional worlds — analyze, verify, or develop any fictional setting (novel, game, film, TTRPG, wiki dump, codex, or original setting) from the Structuralist standpoint: System first, Lore as proof calculus, Narrative never the resident register. Use to tier Conceits by the Modal Test, Field, and Domain; build or check a Conceit Graph with the bundled checker (or manually); run the Structural Profile (wholeness, closure, economy, grounding, self-regulation, consistency); separate authorial fact from in-world Lens belief; type conflicts L/S/P/Q, reconcile, and certify to C0-C4; audit transmission for narrative or codex media; or generate setting structure. Trigger on Axiomatica, worldbuilding, lore, setting analysis, a setting's magic, political or economic systems, world consistency, contradictions, or coherence, even if the framework is not named."
 ---
 
 # Axiomatica: A Structuralist Worldbuilding Framework (Revision 05)
 
-This skill implements **Axiomatica** (A Structuralist Worldbuilding Framework, Revision 05) to analyze, verify and develop fictional settings as structures. It is Revision 05 of `worldbuilding-analysis` and replaces Revision 04 (kept in the Core-Valley repository as `archive/worldbuilding-framework-revision-04.md`), which it audited under that revision's own Verification Protocol: eleven internal conflicts reconciled, eighteen framework gaps closed, nine packaging defects repaired. `references/10-revision-05-notes.md` is the full account, and it holds the migration map for Revision 04 analyses.
+**Axiomatica** (A Structuralist Worldbuilding Framework, Revision 05) analyzes, verifies, and develops fictional settings as formal structures. Revision 05 supersedes Revision 04 (archived as `archive/worldbuilding-framework-revision-04.md`), which it audited under that revision's own Verification Protocol: eleven internal conflicts reconciled, eighteen framework gaps closed, nine packaging defects repaired. `references/10-revision-05-notes.md` is the full account, and it holds the migration map for Revision 04 analyses.
 
 What changed, in one paragraph. Tiers are now assigned by modal force (the Modal Test), so Lore no longer collapses into System. The tier relation is Licensure, Determined or Elected, which lets the framework tell the System's work from the author's choices. Every statement has a Stance, so in-world belief stops masquerading as setting fact. The **Closure Test** gives the Structuralist doctrine on absence a criterion: a System must decide what *can* be, and need never say what *is*. A **Structural Profile** measures structure as structure, not just as consistency. Loops, quantities and in-world optimizers get their own tests. Certification has a ladder. And the mechanical checks are actually mechanical: `scripts/conceit_graph.py`.
 
@@ -127,18 +127,26 @@ lic: S3 + S4 over B1 | determined             Designed (or | elected)
 gen: {L2, L4} -> L3 | cov: S6 | via: R1       Emergent: senders, covering System, relation
 ```
 
+## Operating across environments
+
+Axiomatica is designed for any LLM or agent environment:
+
+- **With filesystem and Python 3:** read `references/` and `assets/` on demand from Axiomatica's directory; persist records under the project's own location or `axiomatica/<setting-slug>/`; run `python3 scripts/conceit_graph.py`.
+- **With attached reference files, without code execution or a filesystem:** consult the attached `references/` and `assets/` files directly, run the graph checks manually in the sequence given in `references/03-conceit-graph.md`, and emit `graph.json`, `ledger.md`, `registers.md`, and certificates as fenced blocks the user can save.
+- **Prompt-only (only `SKILL.md` loaded):** run Glance, Survey, Audit, Certification, and Generative workflows directly from this file's operating core, emit records as fenced blocks, and name the specific `references/` or `assets/` file if deeper protocol tables or templates are needed.
+
 ## Records and the checker
 
-Where a filesystem is available and the work spans more than one exchange, keep the records as files: in the project's own location if it has one, otherwise `worldbuilding/<setting-slug>/` with `graph.json`, `ledger.md`, `registers.md` and `certificates/`. Templates are in `assets/`. Without a filesystem, emit records as fenced blocks the user can save.
+Where a filesystem is available and the work spans more than one exchange, keep the records as files: in the project's own location if it has one, otherwise `axiomatica/<setting-slug>/` with `graph.json`, `ledger.md`, `registers.md` and `certificates/`. Templates are in `assets/`. Without a filesystem, emit records as fenced blocks the user can save.
 
-The checker needs only Python 3 (paths relative to this skill's directory):
+The checker needs only Python 3 and the standard library (paths relative to Axiomatica's directory; on Windows, `python` or `py` may be used, and `-` reads JSON from stdin):
 
 ```
-python scripts/conceit_graph.py check  graph.json     # every mechanical check, profile, certification level
-python scripts/conceit_graph.py strike graph.json S4  # what loses its license if S4 is struck
-python scripts/conceit_graph.py order  graph.json     # definitional order for a codex
-python scripts/conceit_graph.py seal   graph.json     # seal for a certificate
-python scripts/conceit_graph.py dot    graph.json     # Graphviz source
+python3 scripts/conceit_graph.py check  graph.json     # every mechanical check, profile, certification level
+python3 scripts/conceit_graph.py strike graph.json S4  # what loses its license if S4 is struck
+python3 scripts/conceit_graph.py order  graph.json     # definitional order for a codex
+python3 scripts/conceit_graph.py seal   graph.json     # seal for a certificate
+python3 scripts/conceit_graph.py dot    graph.json     # Graphviz source
 ```
 
 Run it whenever a graph exists, and report its findings as findings, not as tool output. It decides what is mechanical (degree, support, cycles, coverage, closure bookkeeping); plausibility, partition truth and severity stay with the analyst. The worked example `assets/examples/salt-marches.json` is a toy setting that trips most of the checker's findings while staying free of violations, so it certifies at C0; `assets/examples/salt-marches-report.md` shows a Survey written from it. Without code execution, run the same checks by hand on the tables, in the order `references/03-conceit-graph.md` lists them.
@@ -188,9 +196,9 @@ Run it whenever a graph exists, and report its findings as findings, not as tool
 | `assets/completion-certificate.md` | Issuing a certificate |
 | `assets/examples/` | The Salt Marches worked example and its Survey |
 
-## Neighbouring skills
+## Scope boundaries
 
-- **Magic and other regimes beyond a setting's mundane baseline, inside a roleplay Mode:** Operative Mode §25 (`operative-mode`, `references/13-magic-construction.md`) builds the Specification. Its Author Hardness Principle, Closure Test, Tendency Rules and Discretion Points are the same instruments this framework uses, so a §25 Specification drops into a Conceit Graph as a System with its Domain.
-- **Writing the codex prose itself:** `systematic-exposition-voice`. This skill decides the structure; that one writes it in the systematic exposition register.
-- **A novel's bible checked only for self-contradiction:** this skill's Certification level covers it, with typing; route there only if the user asks for that plugin's workflow by name.
-- **Plot, scenes, chapters and character arcs:** not this skill. On Structuralist projects, do not volunteer them.
+- **Magic and non-mundane subsystems:** Axiomatica models magic, psionics, speculative technology, and other regimes beyond a setting's mundane baseline natively as Systems within their Domains, using Axiom Force, the Closure Test, Tendency Rules, and Discretion Tables. Any external subsystem specification drops directly into a Conceit Graph as a System with its Domain.
+- **Codex prose styling:** Axiomatica governs structural architecture, definitional order, and derivational load; prose voice and stylistic register belong to the author or separate writing instructions.
+- **Setting bible consistency checks:** Axiomatica's Certification level covers consistency auditing with formal conflict typing (`L`/`S`/`P`/`Q`), bounded reconciliation, and sealed certificates.
+- **Plot, scenes, chapters, and character arcs:** outside Axiomatica's scope. On Structuralist projects, do not volunteer them.

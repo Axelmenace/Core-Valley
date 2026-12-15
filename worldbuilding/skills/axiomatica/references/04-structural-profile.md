@@ -1,4 +1,4 @@
-# 04 The Structural Profile
+# Axiomatica — 04 The Structural Profile
 
 **Contains:** what the Profile measures and why it is not a list of strengths; Wholeness (System Coherence, the Seed); Closure (the Closure Test, Closure Scope, Tendency Rules, Discretion Points, the Sparsity Register); the Taxonomy Audit; Economy (independence, generative ratio, critical load); Grounding (root profile, Determination Ratio); Self-regulation (loops, Cycle Licensing, the Optimizer Test, the Magnitude Audit); Consistency; the report format.
 
@@ -29,7 +29,7 @@ The Profile is diagnostic. Every property is reported as a measure and as locate
 
 A setting with more than one System is not thereby defective. Many settings deliberately run two regimes (a mundane physics and a magic, two cosmologies in contact). What Wholeness requires is that the plurality be **declared**, and that the **Couplings** between the Systems be recorded: the places where one System changes another's numbers, and the shared layer (a fuel, a scale, a law) they both draw on. An undeclared plurality is an aggregate: Systems that happen to share a setting. The finding is stated plainly: "the setting is two Systems sharing a map; S7 touches nothing the rest of the base touches."
 
-**The Seed.** The **Seed** is the single core concept the System grows from, stated in one line (Operative Mode §25.4 calls it the seed crystal). It is the interpretive anchor: a disputed reading is read toward the Seed. Where the author has declared one, the checker lists the Systems with no co-reference path to it (`seed-remote`). Where none is declared, the analyst proposes one from the axiom with the highest critical load and the widest co-reference, and marks it as inferred.
+**The Seed.** The **Seed** is the single core concept the System grows from, stated in one line (the setting's seed crystal). It is the interpretive anchor: a disputed reading is read toward the Seed. Where the author has declared one, the checker lists the Systems with no co-reference path to it (`seed-remote`). Where none is declared, the analyst proposes one from the axiom with the highest critical load and the widest co-reference, and marks it as inferred.
 
 ## 4.3 Closure
 
@@ -57,7 +57,7 @@ Questions about a setting are of two kinds, and only one kind must be answered.
 
 An Open verdict on an actual question over a decided modal space is **intentional sparsity**, made checkable. The System says a guild hall *could* stand there, at what cost and under what conditions, and nobody has said whether one does. That is the project existing as intended. Revision 04 asserted that sparsity and structural gaps differ; the Closure Test is the difference.
 
-The test corresponds to Operative Mode §25.3 (Determinate, Distributed, Prohibited), with one distinction §25 does not need: Play must answer actual questions at the moment of need, a codex need not.
+This separates live play from structural design: interactive play or simulation must answer actual questions at the moment of need, whereas a codex or structural specification need not.
 
 ### 4.3.2 Closure Scope
 
@@ -72,7 +72,7 @@ The checker reads the **Closure Register** (`questions` in the graph). Analysis 
 
 ### 4.3.3 Tendency Rules
 
-Some Systems govern populations, not instances. A Tendency Rule (Operative Mode §25.3.1) is written in three lines, and the checker requires all three:
+Some Systems govern populations, not instances. A Tendency Rule is written in three lines, and the checker requires all three:
 
 - **Norm:** the ordinary outcome.
 - **Deviation:** the share of cases that exceed or fall short of it, and by how much.

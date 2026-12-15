@@ -1,6 +1,6 @@
-# Survey: The Salt Marches
+# Axiomatica Survey: The Salt Marches
 
-A worked Survey written from `salt-marches.json` and the checker's report on it (`python scripts/conceit_graph.py check salt-marches.json`). The setting is a toy built to trip most checks, and it is treated here as a Structuralist project, so the Structuralist Position governs. Read it for the shape of a Survey, not for the setting.
+A worked Axiomatica Survey written from `salt-marches.json` and the checker's report on it (`python3 scripts/conceit_graph.py check assets/examples/salt-marches.json`). The setting is a toy built to trip most checks, and it is treated here as a Structuralist project, so the Structuralist Position governs. Read it for the shape of a Survey, not for the setting.
 
 ---
 

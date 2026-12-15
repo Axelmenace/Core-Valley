@@ -1,5 +1,6 @@
 {
   "setting": "Setting name",
+  "framework": "Axiomatica",
   "revision": "R05",
   "recorded": "YYYY-MM-DD",
   "medium": "codex",

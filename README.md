@@ -18,9 +18,9 @@ skills/
     scripts/                 draw.py (Tool Draw / Oracle), menu_draw.py (Play Menu rolls), seal.py (Hash Seals)
 archive/
   operative-mode-framework-draft-0.3.md   Deployable Working Draft 0.3, kept for reference and migration
-  worldbuilding-framework-revision-04.md  Worldbuilding Framework Revision 04, replaced by Axiomatica (Rev 05)
-worldbuilding/               Axiomatica: A Structuralist Worldbuilding Framework, its own plugin ("worldbuilding")
-  skills/worldbuilding-analysis/   Revision 05, the current skill, with conceit_graph.py
+  worldbuilding-framework-revision-04.md  Axiomatica Revision 04 archive, superseded by Revision 05
+worldbuilding/               Axiomatica: A Structuralist Worldbuilding Framework (standalone, LLM-agnostic)
+  skills/axiomatica/         Revision 05, the current Axiomatica skill, with conceit_graph.py
 site/
   index.html                 The Operative Mode website: one self-contained file (built; do not edit by hand)
   src/                       Its source: page.html, style.css, data.js, app/*.js
@@ -31,18 +31,14 @@ apps/
 mods/
   astrolabe-theme/           A Claude Code theme mod: Astrolabe's palette, backdrop and sound for the Claude apps
 .claude-plugin/              Plugin + marketplace manifests, so the repo installs as a Claude Code plugin
-tools/package-skills.sh      Builds dist/<skill>.zip for upload to claude.ai
+tools/package-skills.sh      Builds dist/<skill>.zip archives for portable skill distribution
 tools/build-site.py          Builds site/index.html from site/src and the skill's Play Menu
 tools/build-astrolabe.py     Builds apps/astrolabe/index.html from apps/astrolabe/src
 ```
 
 ## Axiomatica
 
-**A Structuralist Worldbuilding Framework** (Revision 05), in [`worldbuilding/`](worldbuilding/), installs as its own plugin (`worldbuilding`), apart from Operative Mode. It treats worldbuilding as structural engineering: separate underlying rules (System) from history (Lore) and in-world belief (Lens), distinguish undecided rules from intentional blank space, and test coherence from a quick *Glance* up to `C0`–`C4` *Certification* with a Python Conceit Graph checker (`conceit_graph.py`). See [`worldbuilding/README.md`](worldbuilding/README.md).
-
-```
-/plugin install worldbuilding --marketplace axelmenace/core-valley
-```
+**A Structuralist Worldbuilding Framework** (Revision 05), in [`worldbuilding/`](worldbuilding/), is a standalone, LLM-agnostic skill usable with any model or agent harness. It treats worldbuilding as structural engineering: separate underlying rules (System) from history (Lore) and in-world belief (Lens), distinguish undecided rules from intentional blank space, and test coherence from a quick *Glance* up to `C0`–`C4` *Certification* with a zero-dependency Python 3 Conceit Graph checker (`conceit_graph.py`). See [`worldbuilding/README.md`](worldbuilding/README.md).
 
 ## Astrolabe
 
@@ -94,9 +90,9 @@ cp -r skills/operative-mode ~/.claude/skills/        # all projects
 cp -r skills/operative-mode .claude/skills/          # this project only
 ```
 
-**claude.ai / Claude desktop.** Run `./tools/package-skills.sh`, then upload `dist/operative-mode.zip` under Settings → Capabilities → Skills. The same run builds `dist/worldbuilding-analysis.zip` from the worldbuilding section.
+**claude.ai / Claude desktop.** Run `./tools/package-skills.sh`, then upload `dist/operative-mode.zip` under Settings → Capabilities → Skills.
 
-Axiomatica installs on its own — download [`worldbuilding-analysis.zip`](https://github.com/Axelmenace/Core-Valley/releases/download/axiomatica-v5.0.0/worldbuilding-analysis.zip) from the [`axiomatica-v5.0.0` release](https://github.com/Axelmenace/Core-Valley/releases/tag/axiomatica-v5.0.0) or see [`worldbuilding/README.md`](worldbuilding/README.md).
+**Axiomatica (any LLM).** Axiomatica installs independently of any single LLM platform — run `./tools/package-skills.sh` to build `dist/axiomatica.zip`, download from [GitHub Releases](https://github.com/Axelmenace/Core-Valley/releases), or copy `worldbuilding/skills/axiomatica/` directly. See [`worldbuilding/README.md`](worldbuilding/README.md).
 
 The scripts need only Python 3 and the standard library. They are optional: without code execution the skill falls back to User Rolls and lower Commitment Levels.
 
@@ -109,7 +105,7 @@ The scripts need only Python 3 and the standard library. They are optional: with
 | 0.3 | `archive/` | Mode Sheet A.1–A.21, eleven proposition statuses, the "Open Encounter" worked example |
 | 0.4 | `skills/operative-mode/` | Baseline + Deltas, Kernel and Touchstone, Pre-Mortem, Proving Scenes, Regression family of drift, Stake/Voice Cards, Commitment Ladder, Play Menu, magic system construction (§25). See `references/12-migration-from-0-3.md` |
 
-**Axiomatica (Worldbuilding Framework)**: Revision 04 is in `archive/`, Revision 05 in `worldbuilding/skills/worldbuilding-analysis/`. See [`worldbuilding/README.md`](worldbuilding/README.md#version-history).
+**Axiomatica**: Revision 04 is in `archive/`, Revision 05 in `worldbuilding/skills/axiomatica/`. See [`worldbuilding/README.md`](worldbuilding/README.md#version-history).
 
 ## Related
 

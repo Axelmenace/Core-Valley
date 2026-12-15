@@ -1,5 +1,6 @@
 {
   "setting": "The Salt Marches (toy example, built to trip most checks)",
+  "framework": "Axiomatica",
   "revision": "R05",
   "recorded": "2026-10-17",
   "medium": "codex",
