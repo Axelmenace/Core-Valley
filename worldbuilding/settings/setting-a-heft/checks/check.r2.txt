@@ -1,0 +1,71 @@
+Conceit Graph check: Heft (Setting A)
+Seal sha256:1a5e9008e89d13dedfe21553349515f2264653d6a5b89297dc138c28c396c49c
+
+Inventory
+  Conceits 61 (SYS 17, LORE 44); witness 0, illustration 0, Lens 1
+  Domains 9, Channels 21, Licenses 31, Generation Edges 0, Persistent Relations 0
+  Roots: axioms 17, substrate 13, ungrounded 0
+
+Structural Profile
+  Wholeness       Systems in the axiom base: 1; graph components: 1
+  Closure         modal questions 26, closure failures 2; sparsity register: A1, A2, A3, A4, A5, A6
+  Economy         generative ratio 1.76; highest load: S4 critical 10 / downstream 10; S1 critical 9 / downstream 9; S12 critical 6 / downstream 6
+  Grounding       supported share of committed non-roots 1.0; Lore determined 27, elected 3, emergent 0 (determination ratio 0.9)
+  Self-regulation loops declared 0; regulation findings 0
+  Consistency     certification C0; coverage systems_exercised 0/17, co_resident_pairs 0/11, high_capacity_pairs 0/42, generation_edges 0/0
+                  C1 blocked by: Systems never exercised: S1, S10, S11, S12, S13, S14, S15, S16, S17, S2, S3, S4, S5, S6, S7, S8, S9; latest sweep not a fixed point (sweep.last_new_conflicts must be 0)
+
+Findings: 0 violations, 4 gaps, 49 notes
+  GAP       closure-failure        [Q24] modal question undecided: Can a Compulsion Regime persist, and for how long?
+  GAP       closure-failure        [Q25] modal question undecided: Can a Polity hold more persons than its own Tended land feeds?
+  GAP       sparsity-uncovered     [A3, Q24] covering modal question Q24 is itself undecided: this is a gap, not sparsity
+  GAP       sparsity-uncovered     [A4, Q25] covering modal question Q25 is itself undecided: this is a gap, not sparsity
+  NOTE      biconditional          [D-cul, D-pol] persistent Channel D-cul -> D-pol has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-mnd, D-cul] persistent Channel D-mnd -> D-cul has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-bio, D-eco] persistent Channel D-bio -> D-eco has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-eco, D-ecn] persistent Channel D-eco -> D-ecn has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-pol, D-eco] persistent Channel D-pol -> D-eco has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-tec, D-pol] persistent Channel D-tec -> D-pol has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-mnd, D-tec] persistent Channel D-mnd -> D-tec has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-bio, D-mnd] persistent Channel D-bio -> D-mnd has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-pol, D-mnd] persistent Channel D-pol -> D-mnd has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-bio, D-tec] persistent Channel D-bio -> D-tec has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-phy, D-ecn] persistent Channel D-phy -> D-ecn has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-ecn, D-pol] persistent Channel D-ecn -> D-pol has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-met, D-phy] persistent Channel D-met -> D-phy has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-phy, D-eco] persistent Channel D-phy -> D-eco has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-eco, D-bio] persistent Channel D-eco -> D-bio has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-mnd, D-met] persistent Channel D-mnd -> D-met has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-phy, D-cul] persistent Channel D-phy -> D-cul has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-tec, D-ecn] persistent Channel D-tec -> D-ecn has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-phy, D-bio] persistent Channel D-phy -> D-bio has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-phy, D-tec] persistent Channel D-phy -> D-tec has no recorded constituent-level Persistent Relation across it
+  NOTE      biconditional          [D-cul, D-phy] persistent Channel D-cul -> D-phy has no recorded constituent-level Persistent Relation across it
+  NOTE      closure-warrant        [Q16] prohibition rests only on defeasible Systems; a defeater would reopen it
+  NOTE      closure-warrant        [Q23] prohibition rests only on defeasible Systems; a defeater would reopen it
+  NOTE      unanalyzed-cycle       [D-bio, D-tec, D-pol, D-mnd, D-met, D-phy] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-tec, D-pol, D-mnd, D-cul, D-phy] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-tec, D-pol, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-tec, D-ecn, D-pol, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-tec, D-pol, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-tec, D-ecn, D-pol, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-met, D-phy] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-met, D-phy, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-cul, D-pol, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-cul, D-phy] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-cul, D-phy, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-pol, D-mnd] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-pol, D-mnd, D-met, D-phy] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-phy] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-phy, D-tec, D-pol, D-mnd] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-phy, D-tec, D-ecn, D-pol, D-mnd] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-phy, D-eco, D-ecn, D-pol, D-mnd] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-phy, D-ecn, D-pol, D-mnd] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-ecn, D-pol, D-mnd, D-tec] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-ecn, D-pol, D-mnd, D-met, D-phy] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-ecn, D-pol, D-mnd, D-met, D-phy, D-tec] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-ecn, D-pol, D-mnd, D-met, D-phy, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-ecn, D-pol, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-met, D-phy, D-tec, D-pol, D-mnd] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-mnd, D-tec, D-pol] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed

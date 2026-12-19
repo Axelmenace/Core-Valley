@@ -1,0 +1,2293 @@
+{
+ "setting": "Heft (Setting A)",
+ "revision": "R05",
+ "recorded": "2026-12-19",
+ "medium": "codex",
+ "seed": [
+  "S1"
+ ],
+ "fields": [],
+ "domains": [
+  {
+   "id": "D-met",
+   "name": "Heft",
+   "field": "Metaphysics",
+   "parent": null
+  },
+  {
+   "id": "D-phy",
+   "name": "Loci",
+   "field": "Physics",
+   "parent": null
+  },
+  {
+   "id": "D-bio",
+   "name": "Bodies",
+   "field": "Biology",
+   "parent": null
+  },
+  {
+   "id": "D-eco",
+   "name": "Land",
+   "field": "Ecology",
+   "parent": null
+  },
+  {
+   "id": "D-mnd",
+   "name": "Will",
+   "field": "Mind",
+   "parent": null
+  },
+  {
+   "id": "D-cul",
+   "name": "Keeping",
+   "field": "Culture",
+   "parent": null
+  },
+  {
+   "id": "D-tec",
+   "name": "Drawing",
+   "field": "Technology",
+   "parent": null
+  },
+  {
+   "id": "D-ecn",
+   "name": "Stores",
+   "field": "Economy",
+   "parent": null
+  },
+  {
+   "id": "D-pol",
+   "name": "Dominion",
+   "field": "Polity",
+   "parent": null
+  }
+ ],
+ "channels": [
+  {
+   "from": "D-met",
+   "to": "D-phy",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-phy",
+   "to": "D-bio",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-phy",
+   "to": "D-eco",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-bio",
+   "to": "D-eco",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-eco",
+   "to": "D-bio",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-bio",
+   "to": "D-mnd",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-mnd",
+   "to": "D-met",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-mnd",
+   "to": "D-cul",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-cul",
+   "to": "D-phy",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-phy",
+   "to": "D-cul",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-phy",
+   "to": "D-tec",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-mnd",
+   "to": "D-tec",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-bio",
+   "to": "D-tec",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-tec",
+   "to": "D-ecn",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-eco",
+   "to": "D-ecn",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-phy",
+   "to": "D-ecn",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-ecn",
+   "to": "D-pol",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-pol",
+   "to": "D-mnd",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-tec",
+   "to": "D-pol",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-cul",
+   "to": "D-pol",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-pol",
+   "to": "D-eco",
+   "capacity": "medium",
+   "persistent": true
+  }
+ ],
+ "conceits": [
+  {
+   "id": "S1",
+   "tier": "SYS",
+   "domain": "D-met",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "law",
+   "text": "Heft is a Substance with one source. Heft is minted only by Work: an Agent's expenditure of Vigor upon a Change toward an End, in proportion to the Vigor expended and only on that part of the Change which Retains beyond the Stint. Only the Vigor of an Agent mints: the Vigor of beasts, wind, water, engines and corpses mints nothing. One Worker-day (ten hours of full Work) at Skill 1 mints one Stint, the unit of Heft, and Skill raises the mint to at most three Stints per Worker-day. A Change is deposited in the Object that bears it, or in the Place where the Work was done if the Object is consumed. Heft leaves a Locus only by Drawing, Seepage, Binding or Dispersal. No Heft arises in any Locus by any other path.",
+   "terms": [
+    "Heft",
+    "Work",
+    "Stint",
+    "Locus"
+   ]
+  },
+  {
+   "id": "S10",
+   "tier": "SYS",
+   "domain": "D-mnd",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "gradient",
+   "text": "An Agent is a being of a Lineage; no process makes an animal an Agent, and no Lineage ceases to be one. An Agent Consents to a Work iff the Agent would continue it were every Threat directed at the Agent for ceasing removed (the Threat Test). Wage and Reward are not Threats; the withholding of what survival requires is a Threat. Consent, a state of Mind, thereby fixes the Temper of the Heft the Work mints: Mind configures Metaphysics along a declared non-standard gradient.",
+   "terms": [
+    "Consent",
+    "Agent",
+    "Temper"
+   ]
+  },
+  {
+   "id": "S2",
+   "tier": "SYS",
+   "domain": "D-met",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "law",
+   "text": "Every Stint carries a Temper, Sound if the Work that minted it was Consented, Sour if it was not (S10). Temper is fixed at minting and never altered. Seepage, Binding and Drawing preserve Temper; Dispersal removes Stints without altering the Temper of those that remain. Sour Heft is Spendable exactly as Sound Heft is.",
+   "terms": [
+    "Temper",
+    "Sound",
+    "Sour",
+    "Stint"
+   ]
+  },
+  {
+   "id": "S3",
+   "tier": "SYS",
+   "domain": "D-met",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "law",
+   "text": "Every Stint carries a Bent, the End of the Work that minted it, and there are six Bents: Making (raising, forging, shaping), Growing (tilling, herding, tending life), Cutting (dividing, felling, slaying, burning), Carrying (moving, trading, bridging), Mending (healing, repairing, restoring) and Keeping (guarding, recording, observing rite). Work toward more than one End is decomposed into component Works, one Bent each. A Drawing of Stints yields only Effects of their Bent.",
+   "terms": [
+    "Bent",
+    "Stint"
+   ]
+  },
+  {
+   "id": "S4",
+   "tier": "SYS",
+   "domain": "D-phy",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "Standing Heft in a Locus halves at a fixed Rate by Substance: Cloth, Wood and Grain every 5 years; a Tended Place (soil, water, air) every 30 years; Stone and Brick every 400 years; Iron and Bronze every 800 years; Gold every 4,000 years; a living Body at its Lineage's Tenure (S7); Scale and Bone of a Wyrm as Stone. A Place no Work reaches decays to Bare. The Rate is defeated only where a System names the exception, and the only exceptions are S6 (Corroded: three times the Rate) and S12 (a Patron's Hallow: half the Rate); where both apply S6 prevails.",
+   "terms": [
+    "Dispersal",
+    "Heft",
+    "Locus"
+   ]
+  },
+  {
+   "id": "S5",
+   "tier": "SYS",
+   "domain": "D-phy",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "Heft Seeps between Loci in persistent contact from the Locus of greater Standing to the Locus of lesser, preserving Bent and Temper. Seepage into a Body each year is the lesser of 0.2% of the Standing of the Locus touched (0.05% if that Locus is Dense: Stone, Iron, Gold) and 10 Stints per 100 kilograms of Body Mass. Between non-Body Loci Seepage is negligible.",
+   "terms": [
+    "Seepage",
+    "Locus"
+   ]
+  },
+  {
+   "id": "S6",
+   "tier": "SYS",
+   "domain": "D-phy",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "A Locus whose Standing Heft is at least one third Sour is Corroded, and remains Corroded until its Sour fraction falls below three tenths. A Corroded Locus Disperses at three times its S4 Rate; a Corroded Place loses 3% of its Yield each year, compounding, to a floor of one tenth of its Norm (a Waste), and regains 1% each year once released; a Corroded Object rots or crumbles at twice its ordinary pace. S6 defeats S4 in a Corroded Locus and S12 in a Corroded Hallow.",
+   "terms": [
+    "Corrosion",
+    "Sour",
+    "Dispersal"
+   ]
+  },
+  {
+   "id": "S7",
+   "tier": "SYS",
+   "domain": "D-bio",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "Every Body is a Locus whose Heft half-life is the Tenure of its Lineage, fixed and hereditary: Human 1 year, Dwarf 4 years, Elf 20 years, Wyrm 400 years. A Body's Standing Heft is the balance of Seepage in (S5) and Dispersal out (S4). The Heft in a living Body may be Drawn only by that Body's own Agent; in a dead Body, by any Drawer, and Flesh then Disperses as Cloth.",
+   "terms": [
+    "Tenure",
+    "Lineage",
+    "Body"
+   ]
+  },
+  {
+   "id": "S8",
+   "tier": "SYS",
+   "domain": "D-bio",
+   "role": "axiom",
+   "force": "tendency",
+   "kind": "tendency",
+   "text": "A population of Lineage resident in a Corroded Place comes to bear Sour-Tolerance, a hereditary trait by which Sour Heft in the Body, or Drawn by it, inflicts no Corrosion upon it.",
+   "terms": [
+    "Sour-Tolerant",
+    "Corrosion",
+    "Lineage"
+   ],
+   "norm": "After 20 generations of continuous residence, Sour-Tolerance is fixed in the whole population, which is then a Blighted Lineage.",
+   "deviation": "Fixation takes 8 to 40 generations; one population in twenty emigrates or dies out before fixing.",
+   "movers": "Sour fraction of the Place (higher shortens), population size (smaller shortens), continuity of residence (interruption restarts the count)."
+  },
+  {
+   "id": "S9",
+   "tier": "SYS",
+   "domain": "D-eco",
+   "role": "axiom",
+   "force": "tendency",
+   "kind": "tendency",
+   "text": "A Tended hectare feeds four persons each year; a Wild hectare feeds 0.04. Yield is the measure of this feeding.",
+   "terms": [
+    "Yield",
+    "Place"
+   ],
+   "norm": "Four persons per Tended hectare per year; 0.04 per Wild hectare.",
+   "deviation": "Weather moves a year's Yield by up to 50% either way; a Tended Place never feeds fewer than one person per hectare unless Corroded, and a Corroded Place never fewer than 0.4 (S6).",
+   "movers": "Growing-Bent Drawing (up to +50% in the season), Corrosion (S6), the continuity of Tending."
+  },
+  {
+   "id": "S11",
+   "tier": "SYS",
+   "domain": "D-mnd",
+   "role": "axiom",
+   "force": "tendency",
+   "kind": "tendency",
+   "text": "The share of a Regime's Agents who Consent is distributed about a Norm by Regime. A Consenting Agent works about 250 days in a year; a Compelled Agent can be driven to 330, and what a Compelled Agent mints is Sour (S10, S2). The share of Stints a Regime mints Sound is therefore 250c over 250c plus 330 times one less c, where c is the Consenting share.",
+   "terms": [
+    "Regime",
+    "Consent"
+   ],
+   "norm": "Consenting share by Regime: Wage 0.92, Tenure 0.80, Corvée 0.45, Conscription 0.15, Bondage 0.05; Sound share of Stints minted: 0.90, 0.75, 0.38, 0.12, 0.04.",
+   "deviation": "Plus or minus 0.15 about each Norm, narrowing as the Regime ages without change in its End.",
+   "movers": "Legitimacy of the End (a Kept Rite raises it), length of the Regime (shortens deviation), and individual Threat Tests (S10) of each Agent."
+  },
+  {
+   "id": "S12",
+   "tier": "SYS",
+   "domain": "D-cul",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "Keeping Work (Rite, Vigil, Record, Warding) deposits Keeping Stints in a Hallow, the Locus the Rite is kept at. A Hallow whose Standing Keeping Heft is at least one million Stints, and whose Rite-cycle has run unbroken for ninety years, acquires Self-Keeping and becomes a Patron. A Patron halves the S4 Rate of its Hallow, Spends at most 1% of the Hallow's Standing a year at half Loss in Keeping Effects within the Hallow's bounds, and is lost when the Standing falls below one hundred thousand Stints. S12 defeats S4 in a Patron's Hallow, except where the Hallow is Corroded (S6). A Patron Draws, within its Hallow's bounds, as an Attuned Agent does under S13.",
+   "terms": [
+    "Keeping",
+    "Hallow",
+    "Patron"
+   ]
+  },
+  {
+   "id": "S13",
+   "tier": "SYS",
+   "domain": "D-tec",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "law",
+   "text": "An Attuned Agent (Attunement is three years of training open to any Agent) in contact with a Locus Draws Stints from it and directs them into an Effect of their Bent upon a target within the Drawer's sight. The Effect equals the Work, in that Bent, of half the Stints Drawn. Drawing taxes the Drawer one Vigor-day for every 50 Stints Drawn. Each Sour Stint Drawn inflicts upon the Drawer's Body 0.2 Vigor-days of wasting unless the Body is Sour-Tolerant (S8). A Drawer may instead Bind Stints into a Dense Object at half Loss, preserving Bent and Temper. No animal is Attuned. Only an Agent, or a Patron within its Hallow's bounds (S12), Draws from a Locus.",
+   "terms": [
+    "Drawing",
+    "Binding",
+    "Agent"
+   ]
+  },
+  {
+   "id": "S14",
+   "tier": "SYS",
+   "domain": "D-ecn",
+   "role": "axiom",
+   "force": "tendency",
+   "kind": "tendency",
+   "text": "Exchange Value tends to the Stints standing in a good, and money tends to the Substance of lowest Dispersal.",
+   "terms": [
+    "Value",
+    "Stint"
+   ],
+   "norm": "A good exchanges at the Stints standing in it; the money Substance is Gold, then Silver, then Iron.",
+   "deviation": "Plus or minus 40% by scarcity and carriage; a Master's day (Skill 3) is valued at three Laborer's days.",
+   "movers": "Demand for Drawing in the good's Bent, carriage cost, and the Dispersal of the good's Substance."
+  },
+  {
+   "id": "S15",
+   "tier": "SYS",
+   "domain": "D-pol",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "A Polity holds Dominion over a Place only while the Place is Tended under it; Dominion lapses ninety years after Tending ceases. The Reserve of a Polity is the Standing Sound Heft of its Seats (Walls, Roads, Halls, Granaries, Hallows). Conquest transfers Dominion and the Objects taken, never the Standing Heft of a Place.",
+   "terms": [
+    "Dominion",
+    "Place"
+   ]
+  },
+  {
+   "id": "S16",
+   "tier": "SYS",
+   "domain": "D-pol",
+   "role": "axiom",
+   "force": "default",
+   "kind": "policy",
+   "text": "A Sovereign sets the Regime of Work for each Place by the Discretion Table over three inputs: Threat (None, Raid, Invasion, Existence, as S17 issues it), Reserve (Sufficient: the Realm's granaries and Seats feed it through a failed harvest; Short: not) and Horizon (Long: the Sovereign expects to hold Dominion beyond ninety years; Short: not). In a Place that holds a market, under Threat None or Raid and Reserve Sufficient, the Regime is Wage in place of Tenure.",
+   "terms": [
+    "Sovereign",
+    "Regime",
+    "Dominion"
+   ],
+   "table": [
+    "None/Sufficient/Long -> Tenure",
+    "None/Sufficient/Short -> Tenure",
+    "None/Short/Long -> Tenure",
+    "None/Short/Short -> Corvée",
+    "Raid/Sufficient/Long -> Tenure",
+    "Raid/Sufficient/Short -> Tenure",
+    "Raid/Short/Long -> Corvée",
+    "Raid/Short/Short -> Conscription",
+    "Invasion/Sufficient/Long -> Conscription",
+    "Invasion/Sufficient/Short -> Conscription",
+    "Invasion/Short/Long -> Conscription",
+    "Invasion/Short/Short -> Conscription",
+    "Existence/Sufficient/Long -> Conscription",
+    "Existence/Sufficient/Short -> Bondage",
+    "Existence/Short/Long -> Bondage",
+    "Existence/Short/Short -> Bondage"
+   ]
+  },
+  {
+   "id": "S17",
+   "tier": "SYS",
+   "domain": "D-pol",
+   "role": "axiom",
+   "force": "tendency",
+   "kind": "tendency",
+   "text": "A Polity poses Menace to each Polity it borders, by its Regime and Reserve, and the Menace is the Threat the neighbor enters in S16.",
+   "terms": [
+    "Menace",
+    "Regime",
+    "Dominion"
+   ],
+   "norm": "Menace by neighbor: None from Tenure or Wage with Sufficient Reserve; Raid from a Short Reserve; Invasion from Conscription; Existence from Bondage.",
+   "deviation": "A Menace is realized in a given year with probability one in four (Existence, one in two); an Invasion lasts as long as the Invader's Regime.",
+   "movers": "Walls on the border (a Seat of Making Heft lowers the grade of Menace by one), Cutting Drawers at the border (lower by one), distance."
+  },
+  {
+   "id": "B1",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "role": "substrate",
+   "text": "The Base is generic Western High Fantasy: a continent of landed, hereditary Polities (lords, vassals, a peasantry), three Lineages (Humans, Dwarves, Elves), wild Wyrms, temples and clergy, smiths and wizards, and nothing mechanized beyond the water mill and the draft animal."
+  },
+  {
+   "id": "B2",
+   "tier": "LORE",
+   "domain": "D-bio",
+   "role": "substrate",
+   "text": "Initial State: three Lineages, all Agents. Human: lifespan 65 years, generation 25, mass 70 kg. Dwarf: lifespan 250, generation 80, mass 90 kg. Elf: lifespan 700, generation 200, mass 70 kg."
+  },
+  {
+   "id": "B3",
+   "tier": "LORE",
+   "domain": "D-bio",
+   "role": "substrate",
+   "text": "Initial State: Wyrms are solitary wild reptiles of 6,000 kg and a 1,500-year life, with a Tenure of 400 years; their Scale and Bone are Dense. Wyrms are animals and not Agents."
+  },
+  {
+   "id": "B4",
+   "tier": "LORE",
+   "domain": "D-eco",
+   "role": "substrate",
+   "text": "Initial State: the Continent holds 600,000 Tended hectares (480,000 in the Human Reaches, 20,000 in the Dwarf Terraces, 100,000 in the Elf Woods) and 2,400,000 Wild hectares."
+  },
+  {
+   "id": "B5",
+   "tier": "LORE",
+   "domain": "D-cul",
+   "role": "substrate",
+   "text": "Initial State: each Lineage keeps Rite-cycles at Hallows: 400 Human Hallows (most of timber, some of stone), 12 Dwarf Hallows (stone), 30 Elf Hallows (living wood and stone). Every Elf and Dwarf Rite-cycle is older than ninety years; about a tenth of Human Rite-cycles are."
+  },
+  {
+   "id": "B6",
+   "tier": "LORE",
+   "domain": "D-tec",
+   "role": "substrate",
+   "text": "Initial State: masonry, smithing, tillage, the water mill and the draft animal are known; Attunement is taught in schools, and one adult in two hundred is Attuned."
+  },
+  {
+   "id": "B7",
+   "tier": "LORE",
+   "domain": "D-ecn",
+   "role": "substrate",
+   "text": "Initial State: gold, silver and copper are minted; iron and gold are mined; markets stand in every Human town."
+  },
+  {
+   "id": "B8",
+   "tier": "LORE",
+   "domain": "D-met",
+   "role": "substrate",
+   "text": "Boundary: none. No exogenous input of Heft, of Agents or of Work enters the run; every Stint descends from some Work within it."
+  },
+  {
+   "id": "B9",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "role": "substrate",
+   "text": "Initial State: twelve Human Realms, the largest being Calder (400,000 persons on 120,000 Tended hectares); eight Dwarf Holds, the largest holding 12,000 persons on 1,800 Tended hectares and 200 years of stone-working; three Elf Woods under Wardens, each of some 2,000 Elves. Calder levies Tenure."
+  },
+  {
+   "id": "E1",
+   "tier": "LORE",
+   "domain": "D-phy",
+   "role": "substrate",
+   "text": "Election: three unclaimed Gold Stores lie on the Continent, of 1.2 million, 400,000 and 6 million Stints, left by fallen Realms."
+  },
+  {
+   "id": "E2",
+   "tier": "LORE",
+   "domain": "D-bio",
+   "role": "substrate",
+   "text": "Election: a Wyrm that finds a Dense Store remains upon it."
+  },
+  {
+   "id": "E3",
+   "tier": "LORE",
+   "domain": "D-cul",
+   "role": "substrate",
+   "text": "Election: Keepers of every Lineage teach that a Patron's Effects are given freely out of the Patron's own substance."
+  },
+  {
+   "id": "E5",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "role": "substrate",
+   "text": "Election: the borders of every Human Realm are walled, save those of the two Northern Marches."
+  },
+  {
+   "id": "E4",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "role": "substrate",
+   "text": "Election: Calder is at Raid with its eastern neighbor, and holds Short Reserve in a bad year and Sufficient in a good."
+  },
+  {
+   "id": "L36",
+   "tier": "LORE",
+   "domain": "D-met",
+   "text": "The Standing Heft of an Age is the Stints minted by its Work less those Spent and Dispersed: an Age that works less holds less Magic, and no Age holds Magic its Work did not make."
+  },
+  {
+   "id": "L1",
+   "tier": "LORE",
+   "domain": "D-eco",
+   "text": "The Wilds hold no Heft: every Wild Place, creature and Object untouched by Work is Heft-barren, and no magic of the Wilds exists."
+  },
+  {
+   "id": "L2",
+   "tier": "LORE",
+   "domain": "D-eco",
+   "text": "Calder's 120,000 Tended hectares feed at most 480,000 persons, and Calder stands at 400,000, or 83% of its Yield."
+  },
+  {
+   "id": "L3",
+   "tier": "LORE",
+   "domain": "D-eco",
+   "text": "The Wilds feed no settled population: every settled community lies on Tended land or on trade with it."
+  },
+  {
+   "id": "L4",
+   "tier": "LORE",
+   "domain": "D-eco",
+   "text": "A Place is Corroded once one third of its Standing Heft is Sour: under Wage and Tenure the Sour share of what is minted stays at 10% and 25%, under Corvée, Conscription and Bondage it is 62%, 88% and 96%, and a Corroded Place loses 3% of its Yield each year to a floor of a tenth."
+  },
+  {
+   "id": "L5",
+   "tier": "LORE",
+   "domain": "D-phy",
+   "text": "Walls, Roads, Bridges, Granaries and Halls are Stores of Making, Carrying and Keeping Heft; a stone Seat keeps 84% of its Raising Heft after a century."
+  },
+  {
+   "id": "L6",
+   "tier": "LORE",
+   "domain": "D-phy",
+   "text": "Dwarf Holds, whose Work is stone and iron, hold the greatest Standing Heft per person of any Polity: the largest Hold, at 12,000 persons and 200 years, stands near 3 x 10^8 Stints."
+  },
+  {
+   "id": "L7",
+   "tier": "LORE",
+   "domain": "D-phy",
+   "text": "A Hallow holds Keeping Heft at the Rate of its Locus: a stone Hallow retains it with a 400-year half-life, a timber Hallow with 5."
+  },
+  {
+   "id": "L8",
+   "tier": "LORE",
+   "domain": "D-phy",
+   "text": "A Gold Store outlasts the Realm that made it: gold halves in 4,000 years, a Realm lasts from 75 to 600."
+  },
+  {
+   "id": "L9",
+   "tier": "LORE",
+   "domain": "D-phy",
+   "text": "Three Gold Stores of 1.2 million, 400,000 and 6 million Stints lie unclaimed on the Continent."
+  },
+  {
+   "id": "L10",
+   "tier": "LORE",
+   "domain": "D-bio",
+   "text": "A Body at equilibrium with a Tended Place holds about 10 Stints if Human, 52 if Dwarf, 202 if Elf; a Wyrm on a Dense Store holds up to 346,000."
+  },
+  {
+   "id": "L11",
+   "tier": "LORE",
+   "domain": "D-bio",
+   "text": "A Wyrm lingers upon a Dense Store it finds."
+  },
+  {
+   "id": "L12",
+   "tier": "LORE",
+   "domain": "D-bio",
+   "text": "A Wyrm that has lain five centuries upon a Dense Store of at least 400,000 Stints holds 55,000 Stints or more in Body, Scale and Bone and is a Dragon; after a thousand years it holds between 63,000 and 285,000, according to the Store."
+  },
+  {
+   "id": "L13",
+   "tier": "LORE",
+   "domain": "D-bio",
+   "text": "A slain Dragon's Heft is Drawable at once: the Heft in Flesh Disperses as Cloth, and that in Scale and Bone Retains as Stone."
+  },
+  {
+   "id": "L14",
+   "tier": "LORE",
+   "domain": "D-bio",
+   "text": "A Corroded Place keeps its resident Lineage population for generations: Corrosion runs at 3% a year, a Lineage generation spans 25 to 200 years."
+  },
+  {
+   "id": "L15",
+   "tier": "LORE",
+   "domain": "D-bio",
+   "text": "A Blighted Lineage is a population of Lineage whose Sour-Tolerance has fixed: it Draws and bears Sour Heft without Corrosion. Fixation takes 8 to 40 generations of continuous residence (S8). A Corroded Place held at Bondage stays Corroded from about year 26 to its release at a median year 290, some 265 years, which is about ten Human generations (25 years each), three Dwarf generations (80) and one Elven generation (200): a Human population can fix within one episode only at the low end of the range, and a Dwarf or Elven population cannot fix within one episode at all."
+  },
+  {
+   "id": "L16",
+   "tier": "LORE",
+   "domain": "D-mnd",
+   "text": "A paid Agent Consents and a bonded Agent does not: Wage and Tenure mint mostly Sound Stints, Corvée, Conscription and Bondage mostly Sour."
+  },
+  {
+   "id": "L17",
+   "tier": "LORE",
+   "domain": "D-tec",
+   "text": "Beasts and engines mint nothing: the Heft in a mill-ground meal is the miller's Vigor alone, in a plowed field the plowman's."
+  },
+  {
+   "id": "L18",
+   "tier": "LORE",
+   "domain": "D-tec",
+   "text": "An Attuned Drawer, drawing 50 Stints a day, accomplishes the Work of 25 Worker-days a day in the Bent of the Store; one adult in two hundred is Attuned."
+  },
+  {
+   "id": "L19",
+   "tier": "LORE",
+   "domain": "D-tec",
+   "text": "Realms keep Drawers at Stores of the Bent they need: Making Drawers at Walls, Growing Drawers at granaries and fields, Cutting Drawers at battlefields."
+  },
+  {
+   "id": "L20",
+   "tier": "LORE",
+   "domain": "D-tec",
+   "text": "Sour-Tolerant Drawers alone Draw Sour Stores without Rebound: Corroded Places and Battlefields hold Sour Stores that only they can Draw."
+  },
+  {
+   "id": "L21",
+   "tier": "LORE",
+   "domain": "D-cul",
+   "text": "Keeping Work (Rite, Vigil, Record, Warding) mints Keeping Stints that accrue in the Hallow where the Rite is kept."
+  },
+  {
+   "id": "L22",
+   "tier": "LORE",
+   "domain": "D-cul",
+   "text": "A Patron is a Hallow that has acquired Self-Keeping: a Rite-cycle of ninety unbroken years and a Standing of one million Keeping Stints, which a stone Hallow of a hundred Keepers meets in ninety years, one of ten Keepers in some seven centuries, and a timber Hallow only with 555 Keepers."
+  },
+  {
+   "id": "L23",
+   "tier": "LORE",
+   "domain": "D-cul",
+   "text": "A Patron's Effects are Keeping only: Wards, Sanctuaries, Preservation of the Rite and its Keepers. Temple healing is the Mending Work of Hospitallers, not the Patron's."
+  },
+  {
+   "id": "L24",
+   "tier": "LORE",
+   "domain": "D-cul",
+   "text": "A Patron is lost when its Rite-cycle lapses: its Hallow's Standing falls below one hundred thousand Stints in about 33 years in a timber Hallow and about 2,700 in a stone one, at the Patron's halved Rate."
+  },
+  {
+   "id": "L25",
+   "tier": "LORE",
+   "domain": "D-cul",
+   "text": "Keepers hold that a Patron gives out of its own substance.",
+   "stance": "lens:Keepers"
+  },
+  {
+   "id": "L26",
+   "tier": "LORE",
+   "domain": "D-cul",
+   "text": "The Keepers hold, and teach, that a Patron's Effects are given freely: they do not see the Standing, and the Effects arrive without any Drawing."
+  },
+  {
+   "id": "L27",
+   "tier": "LORE",
+   "domain": "D-ecn",
+   "text": "Gold is the money of every Realm: the Substance of lowest Dispersal is the one coined; silver and iron follow."
+  },
+  {
+   "id": "L28",
+   "tier": "LORE",
+   "domain": "D-ecn",
+   "text": "Wages track Skill: a Master, at Skill 3, commands three Laborers' wages."
+  },
+  {
+   "id": "L29",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "text": "Dominion lapses ninety years after Tending ceases: Untended Places revert to the Wilds."
+  },
+  {
+   "id": "L30",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "text": "Fealty, the Tenure Regime, is the stable Regime of Landed Polities: its Sour share of minted Stints stands at about one in four, below the one in three at which a Place Corrodes, and it holds only behind Walls."
+  },
+  {
+   "id": "L31",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "text": "Polities at Invasion conscript, and conscripted Work is mostly Sour: the Battlefield and the Conscripting Realm Corrode."
+  },
+  {
+   "id": "L32",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "text": "A Sovereign of long Horizon (an Elf Warden) does not Compel under Raid; one of short Horizon (a Human lord) does."
+  },
+  {
+   "id": "L33",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "text": "A Compulsion Realm is a Polity that has held Conscription or Bondage past one generation."
+  },
+  {
+   "id": "L34",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "text": "A Place held at Bondage Corrodes in 24 to 29 years, its Regime ends in a generation and a half, its Realm's population falls to about a fourteenth, and the Waste it leaves is released from Corrosion a median 260 years later (200 to 520) and regains nine tenths of its Yield some 280 years after that."
+  },
+  {
+   "id": "L37",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "text": "A border Wall, or Cutting Drawers on it, lowers a neighbor's Menace by a grade each: a ring of twelve walled Realms at Tenure held no Compulsion Realm in 120,000 ring-years (1.44 million Realm-years), while the same ring unwalled held about twelve per 2,000 years."
+  },
+  {
+   "id": "L38",
+   "tier": "LORE",
+   "domain": "D-ecn",
+   "text": "A Dwarf Hold exchanges iron and stone-work for Reach grain: the largest Hold, of 12,000 persons on land that feeds 7,200, lives on a trade of some 4,800 persons' food a year."
+  },
+  {
+   "id": "L39",
+   "tier": "LORE",
+   "domain": "D-ecn",
+   "text": "Towns that hold a market pay Wage: a market Place at Tenure's Threat and Sufficient Reserve mints 90% Sound Stints, and it Corrodes last."
+  },
+  {
+   "id": "L40",
+   "tier": "LORE",
+   "domain": "D-cul",
+   "text": "A Patron whose Keepers are Compelled is Corroded: its Dispersal is tripled and not halved, so a Patron cannot be kept by bondage, and a god of a Compulsion Realm dies in the span of its Hallow's decay."
+  },
+  {
+   "id": "L41",
+   "tier": "LORE",
+   "domain": "D-cul",
+   "text": "A Patron Draws Keeping Heft from its own Hallow to preserve the Objects within the Hallow's bounds: grain, records, the dead and the Hallow's stone keep against Dispersal at a Rate of 1% of Standing a year."
+  },
+  {
+   "id": "L42",
+   "tier": "LORE",
+   "domain": "D-eco",
+   "text": "A Waste feeds 0.4 persons a hectare: it is resettled first by Sour-Tolerant populations, and by the Tended Lineages only after its release."
+  },
+  {
+   "id": "L35",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "text": "Conquest never transfers a Place's Standing Heft: a conqueror takes Dominion and Objects, and holds the Heft only by Tending the Place."
+  },
+  {
+   "id": "N1",
+   "tier": "NAR",
+   "domain": "D-pol",
+   "text": "In the sixth year of a run of bad harvests, the reeve of a Calder manor tells his lord that a second day of dues in each week would put the manor's Sour Stints past one in three, and the lord's steward, who has counted, agrees and the lord does not press it.",
+   "status": "illustration"
+  },
+  {
+   "id": "N2",
+   "tier": "NAR",
+   "domain": "D-tec",
+   "text": "A Drawer at a Hold's north wall draws fifty Stints before noon from a stone that was raised four hundred years before her, and closes the breach in the lower course that six masons would have closed in four days.",
+   "status": "illustration"
+  },
+  {
+   "id": "N3",
+   "tier": "NAR",
+   "domain": "D-cul",
+   "text": "A Warden of a timber Hallow, whom the Keepers call the Patron's hand, counts the Hallow's Stints each solstice on a tally-stick, and tells no one the count.",
+   "status": "illustration"
+  }
+ ],
+ "licenses": [
+  {
+   "from": [
+    "S1",
+    "S4"
+   ],
+   "to": "L36",
+   "substrate": [
+    "B8"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S1",
+    "S4"
+   ],
+   "to": "L1",
+   "substrate": [
+    "B4"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S9"
+   ],
+   "to": "L2",
+   "substrate": [
+    "B9"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S9"
+   ],
+   "to": "L3",
+   "substrate": [
+    "B4"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S6",
+    "S11",
+    "S9",
+    "S2"
+   ],
+   "to": "L4",
+   "substrate": [
+    "B4"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S1",
+    "S3",
+    "S4"
+   ],
+   "to": "L5",
+   "substrate": [
+    "B6"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S1",
+    "S4"
+   ],
+   "to": "L6",
+   "substrate": [
+    "B9",
+    "B2"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S1",
+    "S3",
+    "S4",
+    "S12"
+   ],
+   "to": "L7",
+   "substrate": [
+    "B5"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S4"
+   ],
+   "to": "L8",
+   "substrate": [
+    "B7"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S4",
+    "S14"
+   ],
+   "to": "L9",
+   "substrate": [
+    "E1"
+   ],
+   "mode": "elected"
+  },
+  {
+   "from": [
+    "S5",
+    "S7"
+   ],
+   "to": "L10",
+   "substrate": [
+    "B2",
+    "B3"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S5"
+   ],
+   "to": "L11",
+   "substrate": [
+    "B3",
+    "E2"
+   ],
+   "mode": "elected"
+  },
+  {
+   "from": [
+    "S4",
+    "S5",
+    "S7",
+    "S13"
+   ],
+   "to": "L13",
+   "substrate": [
+    "B3"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S6",
+    "S7",
+    "S9"
+   ],
+   "to": "L14",
+   "substrate": [
+    "B2"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S10",
+    "S11",
+    "S2"
+   ],
+   "to": "L16",
+   "substrate": [
+    "B1"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S1",
+    "S10"
+   ],
+   "to": "L17",
+   "substrate": [
+    "B6"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S13"
+   ],
+   "to": "L18",
+   "substrate": [
+    "B6"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S3",
+    "S13",
+    "S14"
+   ],
+   "to": "L19",
+   "substrate": [
+    "B6"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S8",
+    "S13"
+   ],
+   "to": "L20",
+   "substrate": [
+    "B1"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S1",
+    "S3",
+    "S12"
+   ],
+   "to": "L21",
+   "substrate": [
+    "B5"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S3",
+    "S12",
+    "S13"
+   ],
+   "to": "L23",
+   "substrate": [
+    "B5"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S4",
+    "S12"
+   ],
+   "to": "L24",
+   "substrate": [
+    "B5"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "L26"
+   ],
+   "to": "L25",
+   "substrate": [],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S12"
+   ],
+   "to": "L26",
+   "substrate": [
+    "B5",
+    "E3"
+   ],
+   "mode": "elected"
+  },
+  {
+   "from": [
+    "S14",
+    "S4"
+   ],
+   "to": "L27",
+   "substrate": [
+    "B7"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S14",
+    "S1"
+   ],
+   "to": "L28",
+   "substrate": [
+    "B7"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S15",
+    "S4"
+   ],
+   "to": "L29",
+   "substrate": [
+    "B1"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S6",
+    "S11",
+    "S16"
+   ],
+   "to": "L30",
+   "substrate": [
+    "B1"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S16",
+    "S11",
+    "S6",
+    "S2",
+    "S17"
+   ],
+   "to": "L31",
+   "substrate": [
+    "B9",
+    "E4"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S16"
+   ],
+   "to": "L32",
+   "substrate": [
+    "B2",
+    "E4"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S6",
+    "S8",
+    "S11",
+    "S15",
+    "S16"
+   ],
+   "to": "L34",
+   "substrate": [
+    "B1",
+    "B9"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S17",
+    "S3",
+    "S13"
+   ],
+   "to": "L37",
+   "substrate": [
+    "B9",
+    "E5"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S16",
+    "S14",
+    "S11",
+    "S2"
+   ],
+   "to": "L39",
+   "substrate": [
+    "B7"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S6",
+    "S12",
+    "S11"
+   ],
+   "to": "L40",
+   "substrate": [
+    "B5"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S12",
+    "S13",
+    "S3",
+    "S4"
+   ],
+   "to": "L41",
+   "substrate": [
+    "B5"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S6",
+    "S8",
+    "S9"
+   ],
+   "to": "L42",
+   "substrate": [
+    "B4"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S1",
+    "S15"
+   ],
+   "to": "L35",
+   "substrate": [
+    "B1"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S6",
+    "L30"
+   ],
+   "to": "N1",
+   "substrate": [
+    "B9"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S13",
+    "L5",
+    "L18"
+   ],
+   "to": "N2",
+   "substrate": [
+    "B6"
+   ],
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S12",
+    "L22",
+    "L26"
+   ],
+   "to": "N3",
+   "substrate": [
+    "B5"
+   ],
+   "mode": "determined"
+  }
+ ],
+ "generations": [
+  {
+   "id": "G1",
+   "senders": [
+    "L11",
+    "L9"
+   ],
+   "receiver": "L12",
+   "covered_by": "S5",
+   "relation": "R1"
+  },
+  {
+   "id": "G2",
+   "senders": [
+    "L4",
+    "L14"
+   ],
+   "receiver": "L15",
+   "covered_by": "S8",
+   "relation": "R2"
+  },
+  {
+   "id": "G3",
+   "senders": [
+    "L21",
+    "L7"
+   ],
+   "receiver": "L22",
+   "covered_by": "S12",
+   "relation": "R3"
+  },
+  {
+   "id": "G4",
+   "senders": [
+    "L6",
+    "L2"
+   ],
+   "receiver": "L38",
+   "covered_by": "S14",
+   "relation": "R24"
+  },
+  {
+   "id": "G5",
+   "senders": [
+    "L31",
+    "L20"
+   ],
+   "receiver": "L33",
+   "covered_by": "S17",
+   "relation": "R4"
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "participants": [
+    "L11",
+    "L9",
+    "L10",
+    "L14"
+   ],
+   "standing": "persistent",
+   "emergence": "G1"
+  },
+  {
+   "id": "R2",
+   "participants": [
+    "L4",
+    "L14",
+    "L10"
+   ],
+   "standing": "persistent",
+   "emergence": "G2"
+  },
+  {
+   "id": "R3",
+   "participants": [
+    "L21",
+    "L7"
+   ],
+   "standing": "persistent",
+   "emergence": "G3"
+  },
+  {
+   "id": "R4",
+   "participants": [
+    "L31",
+    "L20"
+   ],
+   "standing": "persistent",
+   "emergence": "G5"
+  },
+  {
+   "id": "R5",
+   "participants": [
+    "L5",
+    "L6",
+    "L7",
+    "L8"
+   ],
+   "standing": "persistent",
+   "justification": "Stores in contact (Walls, Hold-stone, Hallows, Gold) pass Heft only at the negligible Seepage between non-Body Loci and disperse at their own Rates; the relation regulates the Reserve and issues no unit."
+  },
+  {
+   "id": "R6",
+   "participants": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "standing": "persistent",
+   "justification": "Tended and Wild land press on one another at their margins by Dominion's lapse (L29) and Yield; the relation sets the Reserve's ground and issues no unit."
+  },
+  {
+   "id": "R7",
+   "participants": [
+    "L13",
+    "L12",
+    "L10",
+    "L18",
+    "L19"
+   ],
+   "standing": "persistent",
+   "justification": "Drawers slay Dragons at the Dragon's Heft: the cull is a balancing relation, and the Heft it releases enters Stores already counted."
+  },
+  {
+   "id": "R8",
+   "participants": [
+    "L16",
+    "L30"
+   ],
+   "standing": "persistent",
+   "justification": "Consent, the Fealty dues and the Wage regulate one another (loop F3); the relation holds the Reserve level and issues no unit."
+  },
+  {
+   "id": "R9",
+   "participants": [
+    "L27",
+    "L28",
+    "L8",
+    "L9"
+   ],
+   "standing": "persistent",
+   "justification": "Gold as money and as Store: Stores of Gold are the money Substance, and the relation fixes the unit of Value without issuing a new one."
+  },
+  {
+   "id": "R10",
+   "participants": [
+    "L16",
+    "L21",
+    "L22",
+    "L23",
+    "L24",
+    "L26"
+   ],
+   "standing": "persistent",
+   "justification": "The Keepers' teaching of free Grace and the Patron's Keeping Effects reinforce one another's observed regularity; no new unit issues."
+  },
+  {
+   "id": "R11",
+   "participants": [
+    "L16",
+    "L17",
+    "L18",
+    "L19",
+    "L20"
+   ],
+   "standing": "persistent",
+   "justification": "Drawers, mills and beasts act on the same Changes: Drawing is Work-equivalent, so the relation issues no unit."
+  },
+  {
+   "id": "R12",
+   "participants": [
+    "L29",
+    "L30",
+    "L31",
+    "L32",
+    "L34",
+    "L37"
+   ],
+   "standing": "persistent",
+   "justification": "Dominion, Fealty, Conscription and Horizon regulate a Realm's Regime by the Discretion Table; the relation is its decision loop and issues no unit."
+  },
+  {
+   "id": "R13",
+   "participants": [
+    "L33",
+    "L34",
+    "L20"
+   ],
+   "standing": "persistent",
+   "justification": "Compulsion Realms and the Sour-Tolerant Drawers who serve them interact until the Realm falls; the relation is the loop F1 at unit grain and issues no unit beyond L33, already minted."
+  },
+  {
+   "id": "R15",
+   "participants": [
+    "L5",
+    "L18",
+    "L19"
+   ],
+   "standing": "persistent",
+   "justification": "A Drawer Draws Making Heft from a Wall and puts it back into the Wall's repair: the Stint leaves and returns as Work-equivalent, and no new unit issues."
+  },
+  {
+   "id": "R16",
+   "participants": [
+    "L10",
+    "L16"
+   ],
+   "standing": "persistent",
+   "justification": "The Agents whose Consent S10 tests are the Lineages whose Bodies S7 measures; the relation fixes who Consents and issues no unit."
+  },
+  {
+   "id": "R17",
+   "participants": [
+    "L27",
+    "L28",
+    "L30"
+   ],
+   "standing": "persistent",
+   "justification": "Wages, coin and dues are priced in Stints of the same Substance; the relation is the Tenure's accounting and issues no unit."
+  },
+  {
+   "id": "R18",
+   "participants": [
+    "L22",
+    "L29"
+   ],
+   "standing": "persistent",
+   "justification": "A Patron's Hallow is a Seat Tended continuously by its Keepers: it holds Dominion against the ninety-year lapse, and the relation issues no unit."
+  },
+  {
+   "id": "R19",
+   "participants": [
+    "L2",
+    "L28"
+   ],
+   "standing": "persistent",
+   "justification": "Calder's Yield feeds the wage-earning Laborers; the relation sets the Wage Norm and issues no unit."
+  },
+  {
+   "id": "R20",
+   "participants": [
+    "L18",
+    "L28"
+   ],
+   "standing": "persistent",
+   "justification": "A Drawer-day of 25 Worker-days of Effect is paid as the Skill it requires; the relation prices Drawing and issues no unit."
+  },
+  {
+   "id": "R21",
+   "participants": [
+    "L36",
+    "L16"
+   ],
+   "standing": "persistent",
+   "justification": "The Consent of the Workers who minted an Age's Heft fixes the Temper of what stands: the relation is Mind configuring Metaphysics at Domain grain, and issues no unit."
+  },
+  {
+   "id": "R23",
+   "participants": [
+    "L36",
+    "L5",
+    "L6"
+   ],
+   "standing": "persistent",
+   "justification": "The Age's Standing Heft sits in its Stores and Holds: the relation is the Law of Heft at Domain grain, and issues no unit."
+  },
+  {
+   "id": "R22",
+   "participants": [
+    "L1",
+    "L5",
+    "L6"
+   ],
+   "standing": "persistent",
+   "justification": "Tended Seats and the Wilds are the two sides of Dispersal at Place grain: what is Tended holds, what is not decays to Bare; the relation issues no unit."
+  },
+  {
+   "id": "R24",
+   "participants": [
+    "L6",
+    "L2"
+   ],
+   "standing": "persistent",
+   "emergence": "G4"
+  },
+  {
+   "id": "R14",
+   "participants": [
+    "L35",
+    "L29",
+    "L2"
+   ],
+   "standing": "persistent",
+   "justification": "Conquest, Dominion and Calder's Yield: conquest takes Dominion only, and the relation caps what a Realm gains by war; it issues no unit."
+  }
+ ],
+ "loops": [
+  {
+   "id": "F1",
+   "domains": [
+    "D-pol",
+    "D-mnd",
+    "D-met",
+    "D-phy",
+    "D-bio",
+    "D-tec"
+   ],
+   "polarity": "reinforcing",
+   "limiter": "S6",
+   "delay": "one generation",
+   "text": "Compulsion mints Sour Heft; Sour Heft Corrodes Places and breeds Sour-Tolerant Drawers who Draw it unrebounded; Sour-Tolerant Drawers win Dominion over fresh Places; fresh Places are Compelled."
+  },
+  {
+   "id": "F2",
+   "domains": [
+    "D-pol",
+    "D-mnd",
+    "D-met",
+    "D-phy",
+    "D-eco",
+    "D-ecn"
+   ],
+   "polarity": "balancing",
+   "delay": "about 25 years from onset of Compulsion to Corrosion, about 260 more from the end of Compulsion to release",
+   "text": "Corrosion lowers Yield; lower Yield lowers the Reserve; lower Reserve changes the Regime by the Table; once the Compelled share falls, the Place is released and recovers."
+  },
+  {
+   "id": "F3",
+   "domains": [
+    "D-pol",
+    "D-eco",
+    "D-ecn"
+   ],
+   "polarity": "balancing",
+   "delay": "one season",
+   "text": "Tenure's dues keep the Place Sound; a Sound Place yields; Yield fills the Reserve; a Sufficient Reserve keeps the Tenure."
+  },
+  {
+   "id": "F4",
+   "domains": [
+    "D-cul",
+    "D-phy"
+   ],
+   "polarity": "reinforcing",
+   "limiter": "S4",
+   "delay": "ninety years",
+   "text": "Keeping Work deposits Keeping Stints in the Hallow; the Standing Hallow becomes a Patron; the Patron halves its Dispersal and Keeps the Rite; the Rite goes on."
+  }
+ ],
+ "dynamics": [
+  {
+   "conceit": "L30",
+   "type": "stability",
+   "supported_by": "F3"
+  },
+  {
+   "conceit": "L33",
+   "type": "growth",
+   "supported_by": "F1"
+  },
+  {
+   "conceit": "L22",
+   "type": "growth",
+   "supported_by": "F4"
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "modal",
+   "text": "Can Heft exist in a Locus that no Work has touched?",
+   "verdict": "prohibited",
+   "by": [
+    "S1"
+   ]
+  },
+  {
+   "id": "Q2",
+   "kind": "modal",
+   "text": "Can Work mint Heft in a Change that does not Retain beyond the Stint?",
+   "verdict": "prohibited",
+   "by": [
+    "S1"
+   ]
+  },
+  {
+   "id": "Q3",
+   "kind": "modal",
+   "text": "Can a beast, wind, water, engine or corpse mint Heft?",
+   "verdict": "prohibited",
+   "by": [
+    "S1",
+    "S10"
+   ]
+  },
+  {
+   "id": "Q4",
+   "kind": "modal",
+   "text": "Can a Stint's Temper change after minting?",
+   "verdict": "prohibited",
+   "by": [
+    "S2"
+   ]
+  },
+  {
+   "id": "Q5",
+   "kind": "modal",
+   "text": "Can a Drawing yield an Effect outside the Bent of the Stints Drawn?",
+   "verdict": "prohibited",
+   "by": [
+    "S3"
+   ]
+  },
+  {
+   "id": "Q6",
+   "kind": "modal",
+   "text": "Can one Work serve more than one End?",
+   "verdict": "admitted",
+   "by": [
+    "S3"
+   ]
+  },
+  {
+   "id": "Q7",
+   "kind": "modal",
+   "text": "Can a Drawer affect a target out of sight, or Draw from a Locus not in contact?",
+   "verdict": "prohibited",
+   "by": [
+    "S13"
+   ]
+  },
+  {
+   "id": "Q8",
+   "kind": "modal",
+   "text": "Can a Drawer Draw from another Agent's living Body?",
+   "verdict": "prohibited",
+   "by": [
+    "S7",
+    "S13"
+   ]
+  },
+  {
+   "id": "Q9",
+   "kind": "modal",
+   "text": "Can an animal be Attuned or Draw?",
+   "verdict": "prohibited",
+   "by": [
+    "S10",
+    "S13"
+   ]
+  },
+  {
+   "id": "Q10",
+   "kind": "modal",
+   "text": "Can Threat produce Consent?",
+   "verdict": "prohibited",
+   "by": [
+    "S10"
+   ]
+  },
+  {
+   "id": "Q11",
+   "kind": "modal",
+   "text": "Can Sour Heft be Spent, and at what cost?",
+   "verdict": "admitted",
+   "by": [
+    "S2",
+    "S13",
+    "S6"
+   ]
+  },
+  {
+   "id": "Q12",
+   "kind": "modal",
+   "text": "Can a Corroded Locus recover?",
+   "verdict": "admitted",
+   "by": [
+    "S6"
+   ]
+  },
+  {
+   "id": "Q13",
+   "kind": "modal",
+   "text": "What share of a Regime's Stints are Sound?",
+   "verdict": "distributed",
+   "by": [
+    "S11"
+   ]
+  },
+  {
+   "id": "Q14",
+   "kind": "modal",
+   "text": "Which Regime does a Sovereign set under a given Threat, Reserve and Horizon?",
+   "verdict": "admitted",
+   "by": [
+    "S16"
+   ]
+  },
+  {
+   "id": "Q15",
+   "kind": "modal",
+   "text": "Can a population come to bear Sour-Tolerance?",
+   "verdict": "distributed",
+   "by": [
+    "S8"
+   ]
+  },
+  {
+   "id": "Q16",
+   "kind": "modal",
+   "text": "Can a Lineage's Tenure change?",
+   "verdict": "prohibited",
+   "by": [
+    "S7"
+   ]
+  },
+  {
+   "id": "Q17",
+   "kind": "modal",
+   "text": "Can a Hallow acquire Self-Keeping?",
+   "verdict": "admitted",
+   "by": [
+    "S12"
+   ]
+  },
+  {
+   "id": "Q18",
+   "kind": "modal",
+   "text": "Can a Patron mint Heft or act outside the Keeping Bent?",
+   "verdict": "prohibited",
+   "by": [
+    "S1",
+    "S3",
+    "S12"
+   ]
+  },
+  {
+   "id": "Q19",
+   "kind": "modal",
+   "text": "Can a Patron be lost?",
+   "verdict": "admitted",
+   "by": [
+    "S4",
+    "S12"
+   ]
+  },
+  {
+   "id": "Q20",
+   "kind": "modal",
+   "text": "Can a Wyrm come to hold Heft, and how much?",
+   "verdict": "admitted",
+   "by": [
+    "S5",
+    "S7"
+   ]
+  },
+  {
+   "id": "Q21",
+   "kind": "modal",
+   "text": "Can Conquest transfer a Place's Standing Heft?",
+   "verdict": "prohibited",
+   "by": [
+    "S1",
+    "S15"
+   ]
+  },
+  {
+   "id": "Q22",
+   "kind": "modal",
+   "text": "Does Exchange Value track the Stints standing in a good?",
+   "verdict": "distributed",
+   "by": [
+    "S14"
+   ]
+  },
+  {
+   "id": "Q23",
+   "kind": "modal",
+   "text": "Can Dominion outlast Tending?",
+   "verdict": "prohibited",
+   "by": [
+    "S15"
+   ]
+  },
+  {
+   "id": "Q24",
+   "kind": "modal",
+   "text": "Can a Compulsion Regime persist, and for how long?",
+   "verdict": "distributed",
+   "by": [
+    "S11",
+    "S16"
+   ]
+  },
+  {
+   "id": "Q27",
+   "kind": "modal",
+   "text": "Can a Corroded Place lose all of its Yield?",
+   "verdict": "prohibited",
+   "by": [
+    "S6",
+    "S9"
+   ]
+  },
+  {
+   "id": "Q28",
+   "kind": "modal",
+   "text": "Can a Market Place hold Wage?",
+   "verdict": "admitted",
+   "by": [
+    "S16",
+    "S11"
+   ]
+  },
+  {
+   "id": "Q26",
+   "kind": "modal",
+   "text": "Whence does a Polity's Threat come?",
+   "verdict": "distributed",
+   "by": [
+    "S17"
+   ]
+  },
+  {
+   "id": "Q25",
+   "kind": "modal",
+   "text": "Can a Polity hold more persons than its own Tended land feeds?",
+   "verdict": "admitted",
+   "by": [
+    "S9",
+    "S14"
+   ]
+  },
+  {
+   "id": "A1",
+   "kind": "actual",
+   "text": "Does a Dragon lie under the northern range?",
+   "verdict": "open",
+   "by": [],
+   "modal": "Q20"
+  },
+  {
+   "id": "A2",
+   "kind": "actual",
+   "text": "Which Hallows are Patrons at present?",
+   "verdict": "open",
+   "by": [],
+   "modal": "Q17"
+  },
+  {
+   "id": "A3",
+   "kind": "actual",
+   "text": "Does a Compulsion Realm exist at present?",
+   "verdict": "open",
+   "by": [],
+   "modal": "Q24"
+  },
+  {
+   "id": "A4",
+   "kind": "actual",
+   "text": "Is there a ninth Dwarf Hold?",
+   "verdict": "open",
+   "by": [],
+   "modal": "Q25"
+  },
+  {
+   "id": "A5",
+   "kind": "actual",
+   "text": "Is any population presently Sour-Tolerant?",
+   "verdict": "open",
+   "by": [],
+   "modal": "Q15"
+  },
+  {
+   "id": "A6",
+   "kind": "actual",
+   "text": "Who now holds the 6-million-Stint Gold Store?",
+   "verdict": "open",
+   "by": [],
+   "modal": "Q22"
+  },
+  {
+   "id": "A7",
+   "kind": "actual",
+   "text": "Does Calder levy Tenure in the year of this record?",
+   "verdict": "determined",
+   "by": [
+    "L30"
+   ]
+  }
+ ],
+ "taxonomies": [
+  {
+   "id": "T1",
+   "parent": null,
+   "axes": [
+    [
+     "Sound",
+     "Sour"
+    ],
+    [
+     "Object",
+     "Tended-Place",
+     "Body",
+     "Wild-Place"
+    ]
+   ],
+   "cells": {
+    "Sound|Object": "admitted",
+    "Sound|Tended-Place": "admitted",
+    "Sound|Body": "admitted",
+    "Sound|Wild-Place": "prohibited",
+    "Sour|Object": "admitted",
+    "Sour|Tended-Place": "admitted",
+    "Sour|Body": "admitted",
+    "Sour|Wild-Place": "prohibited"
+   },
+   "exhaustive": true,
+   "exclusive": true
+  },
+  {
+   "id": "T2",
+   "parent": null,
+   "axes": [
+    [
+     "Making",
+     "Growing",
+     "Cutting",
+     "Carrying",
+     "Mending",
+     "Keeping"
+    ]
+   ],
+   "cells": {
+    "Making": "admitted",
+    "Growing": "admitted",
+    "Cutting": "admitted",
+    "Carrying": "admitted",
+    "Mending": "admitted",
+    "Keeping": "admitted"
+   },
+   "exhaustive": true,
+   "exclusive": true
+  }
+ ],
+ "terms": [
+  {
+   "term": "Work",
+   "defined_in": "S1",
+   "uses": [
+    "Agent",
+    "Vigor",
+    "Change",
+    "End"
+   ]
+  },
+  {
+   "term": "Heft",
+   "defined_in": "S1",
+   "uses": [
+    "Work"
+   ]
+  },
+  {
+   "term": "Stint",
+   "defined_in": "S1",
+   "uses": [
+    "Heft",
+    "Work"
+   ]
+  },
+  {
+   "term": "Locus",
+   "defined_in": "S1",
+   "uses": [
+    "Object",
+    "Place",
+    "Body"
+   ]
+  },
+  {
+   "term": "Consent",
+   "defined_in": "S10",
+   "uses": [
+    "Work",
+    "Agent"
+   ]
+  },
+  {
+   "term": "Temper",
+   "defined_in": "S2",
+   "uses": [
+    "Stint",
+    "Consent"
+   ]
+  },
+  {
+   "term": "Sound",
+   "defined_in": "S2",
+   "uses": [
+    "Temper"
+   ]
+  },
+  {
+   "term": "Sour",
+   "defined_in": "S2",
+   "uses": [
+    "Temper"
+   ]
+  },
+  {
+   "term": "Bent",
+   "defined_in": "S3",
+   "uses": [
+    "Stint",
+    "End"
+   ]
+  },
+  {
+   "term": "Dispersal",
+   "defined_in": "S4",
+   "uses": [
+    "Heft",
+    "Locus"
+   ]
+  },
+  {
+   "term": "Seepage",
+   "defined_in": "S5",
+   "uses": [
+    "Heft",
+    "Locus",
+    "Body"
+   ]
+  },
+  {
+   "term": "Corrosion",
+   "defined_in": "S6",
+   "uses": [
+    "Sour",
+    "Locus",
+    "Dispersal"
+   ]
+  },
+  {
+   "term": "Tenure",
+   "defined_in": "S7",
+   "uses": [
+    "Body",
+    "Dispersal",
+    "Lineage"
+   ]
+  },
+  {
+   "term": "Sour-Tolerant",
+   "defined_in": "S8",
+   "uses": [
+    "Sour",
+    "Corrosion",
+    "Lineage"
+   ]
+  },
+  {
+   "term": "Yield",
+   "defined_in": "S9",
+   "uses": [
+    "Place",
+    "Work"
+   ]
+  },
+  {
+   "term": "Regime",
+   "defined_in": "S11",
+   "uses": [
+    "Work",
+    "Consent"
+   ]
+  },
+  {
+   "term": "Keeping",
+   "defined_in": "S12",
+   "uses": [
+    "Work",
+    "Bent"
+   ]
+  },
+  {
+   "term": "Hallow",
+   "defined_in": "S12",
+   "uses": [
+    "Locus",
+    "Keeping"
+   ]
+  },
+  {
+   "term": "Patron",
+   "defined_in": "S12",
+   "uses": [
+    "Hallow",
+    "Heft"
+   ]
+  },
+  {
+   "term": "Drawing",
+   "defined_in": "S13",
+   "uses": [
+    "Heft",
+    "Locus",
+    "Bent",
+    "Agent"
+   ]
+  },
+  {
+   "term": "Binding",
+   "defined_in": "S13",
+   "uses": [
+    "Drawing",
+    "Locus"
+   ]
+  },
+  {
+   "term": "Value",
+   "defined_in": "S14",
+   "uses": [
+    "Stint"
+   ]
+  },
+  {
+   "term": "Dominion",
+   "defined_in": "S15",
+   "uses": [
+    "Place",
+    "Work"
+   ]
+  },
+  {
+   "term": "Sovereign",
+   "defined_in": "S16",
+   "uses": [
+    "Regime",
+    "Dominion"
+   ]
+  },
+  {
+   "term": "Menace",
+   "defined_in": "S17",
+   "uses": [
+    "Regime",
+    "Dominion"
+   ]
+  }
+ ],
+ "primitives": [
+  "Agent",
+  "Vigor",
+  "Change",
+  "End",
+  "Object",
+  "Place",
+  "Body",
+  "Lineage"
+ ],
+ "codex_order": [
+  "S1",
+  "S10",
+  "S2",
+  "S3",
+  "S4",
+  "S5",
+  "S6",
+  "S7",
+  "S8",
+  "S9",
+  "S11",
+  "S12",
+  "S13",
+  "S14",
+  "S15",
+  "S17",
+  "S16"
+ ],
+ "witnesses": [],
+ "ledger": [],
+ "sweep": {
+  "last_new_conflicts": null,
+  "fixed_point_sweeps": 0
+ }
+}

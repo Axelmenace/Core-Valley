@@ -1,0 +1,153 @@
+{
+ "setting": "Heft (Setting A)",
+ "revision": "R05",
+ "recorded": "2026-12-19",
+ "medium": "codex",
+ "seed": [],
+ "fields": [],
+ "domains": [
+  {
+   "id": "D-met",
+   "name": "Heft",
+   "field": "Metaphysics",
+   "parent": null
+  },
+  {
+   "id": "D-phy",
+   "name": "Loci",
+   "field": "Physics",
+   "parent": null
+  },
+  {
+   "id": "D-bio",
+   "name": "Bodies",
+   "field": "Biology",
+   "parent": null
+  },
+  {
+   "id": "D-eco",
+   "name": "Land",
+   "field": "Ecology",
+   "parent": null
+  },
+  {
+   "id": "D-mnd",
+   "name": "Will",
+   "field": "Mind",
+   "parent": null
+  },
+  {
+   "id": "D-cul",
+   "name": "Keeping",
+   "field": "Culture",
+   "parent": null
+  },
+  {
+   "id": "D-tec",
+   "name": "Drawing",
+   "field": "Technology",
+   "parent": null
+  },
+  {
+   "id": "D-ecn",
+   "name": "Stores",
+   "field": "Economy",
+   "parent": null
+  },
+  {
+   "id": "D-pol",
+   "name": "Dominion",
+   "field": "Polity",
+   "parent": null
+  }
+ ],
+ "channels": [],
+ "conceits": [
+  {
+   "id": "X1",
+   "tier": "LORE",
+   "domain": "D-eco",
+   "text": "Magic is strongest in wild and ancient places."
+  },
+  {
+   "id": "X2",
+   "tier": "LORE",
+   "domain": "D-bio",
+   "text": "Elves are ageless and magical by nature."
+  },
+  {
+   "id": "X3",
+   "tier": "LORE",
+   "domain": "D-bio",
+   "text": "Dwarves delve in mountains and forge enchanted arms."
+  },
+  {
+   "id": "X4",
+   "tier": "LORE",
+   "domain": "D-bio",
+   "text": "Dragons breathe fire and hoard gold."
+  },
+  {
+   "id": "X5",
+   "tier": "LORE",
+   "domain": "D-tec",
+   "text": "Wizards cast spells by study and by gift."
+  },
+  {
+   "id": "X6",
+   "tier": "LORE",
+   "domain": "D-cul",
+   "text": "The gods answer the prayers of their clerics."
+  },
+  {
+   "id": "X7",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "text": "A Dark Lord rises from time to time and is overthrown."
+  },
+  {
+   "id": "X8",
+   "tier": "LORE",
+   "domain": "D-pol",
+   "text": "Kings, lords and vassals hold the land; the peasantry owes labor to its lords."
+  }
+ ],
+ "licenses": [],
+ "generations": [],
+ "relations": [],
+ "loops": [],
+ "dynamics": [],
+ "questions": [
+  {
+   "id": "Q-base1",
+   "kind": "modal",
+   "text": "Where does the magic of a wizard come from, and what limits it?",
+   "verdict": null,
+   "by": []
+  },
+  {
+   "id": "Q-base2",
+   "kind": "modal",
+   "text": "Why do Dragons hoard, and why is a Dark Lord overthrown?",
+   "verdict": null,
+   "by": []
+  },
+  {
+   "id": "Q-base3",
+   "kind": "modal",
+   "text": "What do the gods do, and what do they need?",
+   "verdict": null,
+   "by": []
+  }
+ ],
+ "taxonomies": [],
+ "terms": [],
+ "primitives": [],
+ "codex_order": [],
+ "witnesses": [],
+ "ledger": [],
+ "sweep": {
+  "last_new_conflicts": null,
+  "fixed_point_sweeps": 0
+ }
+}

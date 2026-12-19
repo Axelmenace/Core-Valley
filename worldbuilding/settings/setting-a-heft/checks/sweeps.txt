@@ -1,0 +1,2 @@
+sweep 2: walled episodes 0, walled Corroded share 0.0020, unwalled episodes/run 12.7, seeded onset median 26.0 (24-29), released 39/40 median 274, min pop ratio 0.067, new conflicts 0 []
+sweep 3: walled episodes 0, walled Corroded share 0.0036, unwalled episodes/run 14.1, seeded onset median 26.0 (24-28), released 40/40 median 287, min pop ratio 0.066, new conflicts 0 []

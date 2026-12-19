@@ -1,0 +1,37 @@
+Conceit Graph check: Heft (Setting A)
+Seal sha256:e3ae256ade785513a980d2939ba5061b6c7a4187d3d9052acd198c1f0b157273
+
+Inventory
+  Conceits 8 (LORE 8); witness 0, illustration 0, Lens 0
+  Domains 9, Channels 0, Licenses 0, Generation Edges 0, Persistent Relations 0
+  Roots: axioms 0, substrate 0, ungrounded 8
+
+Structural Profile
+  Wholeness       Systems in the axiom base: 0; graph components: 8
+  Closure         modal questions 3, closure failures 3; sparsity register: none
+  Economy         generative ratio None; highest load: none
+  Grounding       supported share of committed non-roots None; Lore determined 0, elected 0, emergent 0 (determination ratio None)
+  Self-regulation loops declared 0; regulation findings 0
+  Consistency     certification C0; coverage systems_exercised 0/0, co_resident_pairs 0/0, high_capacity_pairs 0/0, generation_edges 0/0
+                  C1 blocked by: latest sweep not a fixed point (sweep.last_new_conflicts must be 0)
+
+Findings: 0 violations, 19 gaps, 0 notes
+  GAP       closure-failure        [Q-base1] modal question undecided: Where does the magic of a wizard come from, and what limits it?
+  GAP       closure-failure        [Q-base2] modal question undecided: Why do Dragons hoard, and why is a Dark Lord overthrown?
+  GAP       closure-failure        [Q-base3] modal question undecided: What do the gods do, and what do they need?
+  GAP       orphan                 [X1] degree zero over licenses and Generation Edges (annotations confer no degree)
+  GAP       orphan                 [X2] degree zero over licenses and Generation Edges (annotations confer no degree)
+  GAP       orphan                 [X3] degree zero over licenses and Generation Edges (annotations confer no degree)
+  GAP       orphan                 [X4] degree zero over licenses and Generation Edges (annotations confer no degree)
+  GAP       orphan                 [X5] degree zero over licenses and Generation Edges (annotations confer no degree)
+  GAP       orphan                 [X6] degree zero over licenses and Generation Edges (annotations confer no degree)
+  GAP       orphan                 [X7] degree zero over licenses and Generation Edges (annotations confer no degree)
+  GAP       orphan                 [X8] degree zero over licenses and Generation Edges (annotations confer no degree)
+  GAP       ungrounded-root        [X1] LORE Conceit with no genesis that is not Stipulated: surface its System, or stipulate it as axiom or substrate
+  GAP       ungrounded-root        [X2] LORE Conceit with no genesis that is not Stipulated: surface its System, or stipulate it as axiom or substrate
+  GAP       ungrounded-root        [X3] LORE Conceit with no genesis that is not Stipulated: surface its System, or stipulate it as axiom or substrate
+  GAP       ungrounded-root        [X4] LORE Conceit with no genesis that is not Stipulated: surface its System, or stipulate it as axiom or substrate
+  GAP       ungrounded-root        [X5] LORE Conceit with no genesis that is not Stipulated: surface its System, or stipulate it as axiom or substrate
+  GAP       ungrounded-root        [X6] LORE Conceit with no genesis that is not Stipulated: surface its System, or stipulate it as axiom or substrate
+  GAP       ungrounded-root        [X7] LORE Conceit with no genesis that is not Stipulated: surface its System, or stipulate it as axiom or substrate
+  GAP       ungrounded-root        [X8] LORE Conceit with no genesis that is not Stipulated: surface its System, or stipulate it as axiom or substrate
