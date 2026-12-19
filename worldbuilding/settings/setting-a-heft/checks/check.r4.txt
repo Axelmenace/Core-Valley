@@ -1,0 +1,43 @@
+Conceit Graph check: Heft (Setting A)
+Seal sha256:17f4520b77218d0ce4dd5c8ce426079cc4d86a931cfce45a4c3af44dfe840689
+
+Inventory
+  Conceits 76 (SYS 17, LORE 56, NAR 3); witness 0, illustration 3, Lens 1
+  Domains 9, Channels 21, Licenses 40, Generation Edges 5, Persistent Relations 24
+  Roots: axioms 17, substrate 14, ungrounded 0
+
+Structural Profile
+  Wholeness       Systems in the axiom base: 1; graph components: 1
+  Closure         modal questions 28, closure failures 0; sparsity register: A1, A2, A3, A4, A5, A6
+  Economy         generative ratio 2.41; highest load: S4 critical 17 / downstream 17; S1 critical 13 / downstream 13; S11 critical 10 / downstream 10
+  Grounding       supported share of committed non-roots 1.0; Lore determined 33, elected 3, emergent 5 (determination ratio 0.917)
+  Self-regulation loops declared 4; regulation findings 0
+  Consistency     certification C0; coverage systems_exercised 0/17, co_resident_pairs 0/11, high_capacity_pairs 0/42, generation_edges 0/5
+                  C1 blocked by: Systems never exercised: S1, S10, S11, S12, S13, S14, S15, S16, S17, S2, S3, S4, S5, S6, S7, S8, S9; latest sweep not a fixed point (sweep.last_new_conflicts must be 0)
+
+Findings: 0 violations, 0 gaps, 25 notes
+  NOTE      closure-warrant        [Q16] prohibition rests only on defeasible Systems; a defeater would reopen it
+  NOTE      closure-warrant        [Q23] prohibition rests only on defeasible Systems; a defeater would reopen it
+  NOTE      closure-warrant        [Q27] prohibition rests only on defeasible Systems; a defeater would reopen it
+  NOTE      unanalyzed-cycle       [D-bio, D-tec, D-pol, D-mnd, D-cul, D-phy] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-tec, D-pol, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-tec, D-ecn, D-pol, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-tec, D-pol, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-tec, D-ecn, D-pol, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-met, D-phy] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-met, D-phy, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-cul, D-pol, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-cul, D-phy] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-mnd, D-cul, D-phy, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-bio, D-eco] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-pol, D-mnd] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-pol, D-mnd, D-met, D-phy] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-phy, D-tec, D-pol, D-mnd] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-phy, D-tec, D-ecn, D-pol, D-mnd] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-phy, D-eco, D-ecn, D-pol, D-mnd] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-cul, D-phy, D-ecn, D-pol, D-mnd] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-ecn, D-pol, D-mnd, D-tec] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-ecn, D-pol, D-mnd, D-met, D-phy] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-ecn, D-pol, D-mnd, D-met, D-phy, D-tec] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-met, D-phy, D-tec, D-pol, D-mnd] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
+  NOTE      unanalyzed-cycle       [D-mnd, D-tec, D-pol] feedback cycle over persistent Channels with no declared loop: polarity unanalyzed
