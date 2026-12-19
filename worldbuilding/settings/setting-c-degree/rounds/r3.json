@@ -1,0 +1,2911 @@
+{
+ "setting": "Degree: A Cosmos of Natural Place (Setting C)",
+ "revision": "R05",
+ "recorded": "2026-12-19",
+ "medium": "codex",
+ "seed": [
+  "S1"
+ ],
+ "fields": [],
+ "domains": [
+  {
+   "id": "D-cosmos",
+   "name": "The Ordered Cosmos: Place and Strain",
+   "field": "Metaphysics",
+   "parent": null
+  },
+  {
+   "id": "D-heavens",
+   "name": "The Spheres and their Intelligences",
+   "field": "Physics",
+   "parent": null
+  },
+  {
+   "id": "D-elements",
+   "name": "The Four Elements: Complexion and Region",
+   "field": "Physics",
+   "parent": null
+  },
+  {
+   "id": "D-kindreds",
+   "name": "Kindreds and Descent",
+   "field": "Biology",
+   "parent": null
+  },
+  {
+   "id": "D-wilds",
+   "name": "The Wilds: beasts, Discord and Relief",
+   "field": "Ecology",
+   "parent": null
+  },
+  {
+   "id": "D-temper",
+   "name": "Temper: the Humours of a person",
+   "field": "Mind",
+   "parent": null
+  },
+  {
+   "id": "D-art",
+   "name": "The Art: Workings, Entreaties and their costs",
+   "field": "Technology",
+   "parent": null
+  },
+  {
+   "id": "D-estates",
+   "name": "Rite and the Estates",
+   "field": "Culture",
+   "parent": null
+  },
+  {
+   "id": "D-fief",
+   "name": "Dignity: holding, granting, tenure",
+   "field": "Economy",
+   "parent": null
+  },
+  {
+   "id": "D-crown",
+   "name": "Seats and Realms",
+   "field": "Polity",
+   "parent": null
+  }
+ ],
+ "channels": [
+  {
+   "from": "D-cosmos",
+   "to": "D-elements",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-heavens",
+   "to": "D-elements",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-heavens",
+   "to": "D-art",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-art",
+   "to": "D-heavens",
+   "capacity": "low",
+   "persistent": false
+  },
+  {
+   "from": "D-elements",
+   "to": "D-kindreds",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-elements",
+   "to": "D-wilds",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-kindreds",
+   "to": "D-temper",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-temper",
+   "to": "D-art",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-art",
+   "to": "D-temper",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-kindreds",
+   "to": "D-fief",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-fief",
+   "to": "D-crown",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-estates",
+   "to": "D-fief",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-estates",
+   "to": "D-crown",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-crown",
+   "to": "D-estates",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-crown",
+   "to": "D-wilds",
+   "capacity": "high",
+   "persistent": true
+  },
+  {
+   "from": "D-wilds",
+   "to": "D-estates",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-wilds",
+   "to": "D-kindreds",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-kindreds",
+   "to": "D-wilds",
+   "capacity": "medium",
+   "persistent": true
+  },
+  {
+   "from": "D-fief",
+   "to": "D-art",
+   "capacity": "medium",
+   "persistent": true
+  }
+ ],
+ "conceits": [
+  {
+   "id": "S1",
+   "tier": "SYS",
+   "domain": "D-cosmos",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "law",
+   "text": "Every standing thing has a Place, fixed by its Kind. A thing held out of its Place bears Strain, in proportion to the distance between where it is held and its Place and to the time it is so held; a thing not held moves toward its Place. Strain is counted in grains.",
+   "terms": [
+    "Place",
+    "Strain",
+    "Kind",
+    "Grain"
+   ]
+  },
+  {
+   "id": "S3",
+   "tier": "SYS",
+   "domain": "D-elements",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "law",
+   "text": "Every composite body is a mixture of the four Elements, Earth, Water, Air and Fire, in fixed proportion called its Complexion. The Elements have Regions, Earth the first, Water the second, Air the third and Fire the fourth, and the Region of a body's Place is the mean of the Regions of its Elements weighted by their proportion. A body bears Discord, which is Strain, when the lesser of its Fire and Water plus the lesser of its Air and Earth is a third or more, unless its four Elements stand within a tenth of equal (Temperate), which bears none; and two bodies whose most abundant Elements are opposed (Fire to Water, Air to Earth) bear Discord of one another within a league, in proportion to their nearness.",
+   "terms": [
+    "Complexion",
+    "Element",
+    "Region",
+    "Discord",
+    "Temperate"
+   ]
+  },
+  {
+   "id": "S4",
+   "tier": "SYS",
+   "domain": "D-heavens",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "law",
+   "text": "Seven Wanderers, the Moon, Mercury, Venus, the Sun, Mars, Jupiter and Saturn, circuit the Heavens on fixed periods, incorruptibly and without exogenous cause: the Moon in twenty-eight days, Mercury, Venus and the Sun in a year, Mars in two years, Jupiter in twelve and Saturn in thirty. Each sheds on the world below an Influence of fixed Quality: Saturn's answers Earth, Jupiter's Air, Mars's Fire, the Moon's Water, the Sun's Temperance, and Venus's and Mercury's Water and Air. A Wanderer is ascendant on the one day in seven that it rules, in the order Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon, and Jupiter and Saturn are both ascendant on every day of the year in which they meet, which is every twentieth year. On a day a Wanderer is ascendant every body accrues one grain of Strain, a body whose most abundant Element answers its Quality accrues two more, and workings of that Quality cost the worker a third less.",
+   "terms": [
+    "Wanderer",
+    "Influence",
+    "Quality",
+    "Ascendant"
+   ]
+  },
+  {
+   "id": "S9",
+   "tier": "SYS",
+   "domain": "D-art",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "A working performed upon a Likeness of a thing acts upon the thing, in proportion to the Correspondence between Likeness and thing, and the worker pays for the working from the worker's own Humours.",
+   "terms": [
+    "Likeness",
+    "Correspondence",
+    "Working",
+    "Humour"
+   ]
+  },
+  {
+   "id": "S12",
+   "tier": "SYS",
+   "domain": "D-fief",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "invariant",
+   "text": "Dignity is a conserved quantity, measured in Marks, which fixes the Station of its holder. Within one Realm, while its Land stands, the sum of Dignity is constant, and Dignity passes between holders only by Grant, which lowers the grantor by what it raises the grantee.",
+   "terms": [
+    "Dignity",
+    "Mark",
+    "Station",
+    "Grant"
+   ]
+  },
+  {
+   "id": "S13",
+   "tier": "SYS",
+   "domain": "D-crown",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "invariant",
+   "text": "A Seat has at most one holder. The Seat of a Realm is the Seat of greatest Dignity within it. A Seat without a holder bears Vacancy, a Strain on its Realm that ends only when a holder takes the Seat, which a holder does by Rite alone. The Seat calls the holder who is Fit, who takes it with the Dignity that attends it and bears no Strain by it; a holder who is not Fit, whom no Call favours but whom a Rite has seated, bears Strain for as long as the Seat is held.",
+   "terms": [
+    "Seat",
+    "Realm",
+    "Vacancy",
+    "Call",
+    "Fit"
+   ]
+  },
+  {
+   "id": "S15",
+   "tier": "SYS",
+   "domain": "D-crown",
+   "role": "axiom",
+   "force": "default",
+   "kind": "gradient",
+   "text": "The Strain of a Seat's holder, and the Vacancy of a vacant Seat, is echoed in the Land within the Seat's Reach, a square league for each Mark of Dignity that attends the Seat, as distemper of weather, soil and beast, diminishing with distance from the Seat; a Seat held by the Fit echoes nothing.",
+   "terms": [
+    "Reach",
+    "Echo",
+    "Land"
+   ]
+  },
+  {
+   "id": "B1",
+   "tier": "LORE",
+   "domain": "D-estates",
+   "text": "The Base is generic Western High Fantasy: a pseudo-medieval Reach of feudal Realms, with Men, Elves and Dwarves, orcs, wyrms, wizards, clerics, a Dark Lord, ruins and wandering companies. The Delta is that the medieval cosmos (four Elements, seven Wanderers, four Humours, the Chain of Place) is physically true.",
+   "role": "substrate"
+  },
+  {
+   "id": "B2",
+   "tier": "LORE",
+   "domain": "D-kindreds",
+   "text": "Initial State. Three Kindreds hold the Reach. Men, of Temperate Complexion (Earth, Water, Air and Fire each a quarter), hold the central lowlands. Dwarves, of Complexion Earth sixty-five hundredths, Water fifteen, Air and Fire ten each, hold the eastern mountains. Elves, of Complexion Air forty-five hundredths, Fire forty, Earth ten and Water five, hold the western woods. No Elven wood lies within a league of a Dwarven Hold.",
+   "role": "substrate"
+  },
+  {
+   "id": "B3",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "Initial State. The Realm of Aldmere was Founded in Year -612 upon sixteen hundred square leagues, with Dignity of forty-eight hundred Marks. Its Seats at the Founding: the Lion Seat, five hundred Marks; six Ducal Seats, a hundred and fifty Marks each; twenty-four Counts' Seats, forty each; a hundred and twenty Barons' Seats, ten each; six hundred Knights' Seats, two each.",
+   "role": "substrate"
+  },
+  {
+   "id": "B4",
+   "tier": "LORE",
+   "domain": "D-heavens",
+   "text": "Initial State. The Opening is Year 0. Jupiter and Saturn last met in Year -3.",
+   "role": "substrate"
+  },
+  {
+   "id": "B5",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "Initial State. The Vael Line holds the Lion Seat of Aldmere, and has held it since the Founding.",
+   "role": "substrate"
+  },
+  {
+   "id": "B6",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "Initial State. Tormar, a Realm north of Aldmere, was Founded in Year -540 upon four hundred square leagues with twelve hundred Marks of Dignity, and its Seat attends a hundred and fifty. Its Seat was taken thirty years before the Opening by Maldred, who is not of the Line that held it and is not Fit.",
+   "role": "substrate"
+  },
+  {
+   "id": "L1",
+   "tier": "LORE",
+   "domain": "D-elements",
+   "text": "Dwarves are at their Place beneath the surface of the land, at Region 1.65, and bear Strain in proportion to their height above it."
+  },
+  {
+   "id": "L2",
+   "tier": "LORE",
+   "domain": "D-elements",
+   "text": "Elves are at their Place in high woods and upland, at Region 3.15, and bear Strain in proportion to their depth below it: a delve is a Strain to them, the open sky none."
+  },
+  {
+   "id": "L3",
+   "tier": "LORE",
+   "domain": "D-elements",
+   "text": "Men are at their Place upon the surface of the land, at Region 2.5, and bear Discord of neither Elves nor Dwarves."
+  },
+  {
+   "id": "L4",
+   "tier": "LORE",
+   "domain": "D-elements",
+   "text": "Elves and Dwarves bear Discord of one another within a league, and the Elven woods and Dwarven Holds of the Reach lie more than a league apart."
+  },
+  {
+   "id": "L5",
+   "tier": "LORE",
+   "domain": "D-heavens",
+   "text": "Jupiter and Saturn meet every twenty years: in Years 17, 37, 57 and every twentieth year after."
+  },
+  {
+   "id": "L6",
+   "tier": "LORE",
+   "domain": "D-heavens",
+   "text": "In the year of a Great Conjunction Dwarves, whose Earth answers Saturn, and Elves, whose Air answers Jupiter, accrue four grains a day beyond their wont over the whole year, and the old and sick of those Kindreds are carried off."
+  },
+  {
+   "id": "L7",
+   "tier": "LORE",
+   "domain": "D-art",
+   "text": "Wizards are persons who work Likenesses. A working of a Quality succeeds best while the Wanderer of that Quality is ascendant."
+  },
+  {
+   "id": "L8",
+   "tier": "LORE",
+   "domain": "D-art",
+   "text": "After a working a wizard bears a deficiency of Humour in proportion to the effect worked."
+  },
+  {
+   "id": "L9",
+   "tier": "LORE",
+   "domain": "D-fief",
+   "text": "No Realm raises a lord without lowering another by the same Dignity: the ennobling of a house is the diminishing of the Seat that ennobled it."
+  },
+  {
+   "id": "L10",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "An interregnum is a time of dearth: while a Seat is vacant, the Land within its Reach fails in harvest and breeds strays and murrain, worst nearest the Seat."
+  },
+  {
+   "id": "L11",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "A holder of a Seat who is not Fit bears Strain, and the Land within the Seat's Reach bears its echo: an unlawful king is known by the failing of his lands."
+  },
+  {
+   "id": "L12",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "A Realm whose Seats are all held by the Fit bears no echo: its dearths are those of the Wanderers alone."
+  },
+  {
+   "id": "L13",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "The Reach of a Seat is a square league for each Mark that attends it: five hundred square leagues for the Lion Seat, a hundred and fifty for a Ducal Seat, ten for a Baron's."
+  },
+  {
+   "id": "L14",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "The Vael Line has held the Lion Seat of Aldmere without lapse of the Realm for six hundred years."
+  },
+  {
+   "id": "L16",
+   "tier": "LORE",
+   "domain": "D-heavens",
+   "text": "In the year of a Great Conjunction Men, who are Temperate and answer neither Quality, accrue two grains a day beyond their wont over the whole year."
+  },
+  {
+   "id": "L17",
+   "tier": "LORE",
+   "domain": "D-estates",
+   "text": "The heralds of Aldmere teach that kings rule by the favour of Heaven."
+  },
+  {
+   "id": "L18",
+   "tier": "LORE",
+   "domain": "D-estates",
+   "text": "Kings rule by the favour of Heaven, and a king's fortune is Heaven's judgment of him.",
+   "stance": "lens:heralds of Aldmere"
+  },
+  {
+   "id": "L20",
+   "tier": "LORE",
+   "domain": "D-wilds",
+   "text": "Wyrms lie upon hoards of gold, and a wyrm robbed of its hoard sickens."
+  },
+  {
+   "id": "L21",
+   "tier": "LORE",
+   "domain": "D-wilds",
+   "text": "The Host of Tormar, the retainers bound to the Seat of Tormar by Levy, is fed by raiding the marches of Aldmere, because the Waste yields nothing."
+  },
+  {
+   "id": "L22",
+   "tier": "LORE",
+   "domain": "D-estates",
+   "text": "Clerics of the Seven Choirs entreat the Wanderers and are sometimes answered with wonders."
+  },
+  {
+   "id": "L23",
+   "tier": "LORE",
+   "domain": "D-estates",
+   "text": "Landless heirs of the greater houses gather in free companies and seek Raising by deeds upon the marches."
+  },
+  {
+   "id": "N1",
+   "tier": "NAR",
+   "domain": "D-crown",
+   "text": "In Year -31, at the death of Aldric III, the Call fell on Bran his younger son; Corin the elder had the Dukes Seat him by a Rite forced upon them, bound three hundred retainers to bear the Strain of the Seat, and for nine years the Land within twelve leagues of the Lion Seat bore dearth, until Corin died in Year -22 and the Seat passed to Bran.",
+   "status": "illustration"
+  },
+  {
+   "id": "S2",
+   "tier": "SYS",
+   "domain": "D-cosmos",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "invariant",
+   "text": "Every thing has a Tolerance, the measure of Strain it can bear, which rises with the Temperance of its Complexion and with the Dignity it holds; a thing whose Strain reaches its Tolerance is broken, and what is broken returns to its Place: a living body falls dead to the Earth.",
+   "terms": [
+    "Tolerance",
+    "Temperance"
+   ]
+  },
+  {
+   "id": "S19",
+   "tier": "SYS",
+   "domain": "D-cosmos",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "law",
+   "text": "Strain accrues and is shed at fixed rates. A thing displaced from its Place accrues one grain a day for each tenth of a Region of displacement, and at its Place sheds one grain a day. A body bearing Discord accrues one grain a day for each hundredth by which its Discord measure passes a third; two bodies bearing Discord of one another each accrue ten grains a day at touch, falling in proportion to a league. A holder who is not Fit accrues one grain a day for each hundred Marks of Dignity that attend the Seat, and a person whose Dignity falls short of the Station of their Place accrues one grain a day for each hundred Marks of the shortfall. The Tolerance of a Temperate body is three thousand grains, of any other body three thousand times its Temperance, and each Mark of Dignity held adds one grain; the Temperance of a Temperate body is one, and of any other one less its Discord measure.",
+   "terms": [
+    "Shortfall"
+   ]
+  },
+  {
+   "id": "S6",
+   "tier": "SYS",
+   "domain": "D-kindreds",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "The Complexion of a child is the mean of its parents' Complexions, each Element varied evenly by up to a seventh part either way, and a child takes the Place of its Line, which is the Station of the Seat its parent holds. A people whose Complexions, and the means of whose crosses with its own, bear no Discord breeds true and is a Kindred; any other Complexion lasts only while its Strain is relieved.",
+   "terms": [
+    "Descent",
+    "Line",
+    "Kindred"
+   ]
+  },
+  {
+   "id": "S7",
+   "tier": "SYS",
+   "domain": "D-wilds",
+   "role": "axiom",
+   "force": "tendency",
+   "kind": "tendency",
+   "text": "A being bearing Discord seeks relief by lying against Temperate matter, and failing it takes the lacking Element from other bodies.",
+   "terms": [
+    "Relief",
+    "Hoard"
+   ],
+   "norm": "Gold, the most Temperate of metals, sheds one grain a day for each twenty kilograms in contact with the being, which lies upon it: a being accruing seventeen grains a day keeps a hoard of about three hundred and thirty kilograms.",
+   "deviation": "Silver sheds at half the rate of gold, lead and tin at a tenth; about one being in five keeps no hoard but feeds instead, taking a tenth of its own mass in flesh a week.",
+   "movers": "The Sun ascendant doubles the relief of gold, Saturn ascendant halves it; exertion in the hunt doubles the accrual."
+  },
+  {
+   "id": "S8",
+   "tier": "SYS",
+   "domain": "D-temper",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "A person's Humours, Choler, Blood, Phlegm and Melancholy, answering Fire, Air, Water and Earth, hold the balance of that person's Complexion. A working draws from the worker the Humour of the Element of its Quality, as a Tithe in grains: ten for a minor working, three hundred for a great working, a thousand for a mighty working. The deficiency is Distemper, which is Strain, and is restored by Regimen of rest, diet and temperance at five grains a day in place of one.",
+   "terms": [
+    "Humour",
+    "Tithe",
+    "Distemper",
+    "Regimen"
+   ]
+  },
+  {
+   "id": "S10",
+   "tier": "SYS",
+   "domain": "D-art",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "prohibition",
+   "text": "No working compels a thing of higher Station than the worker; a thing of higher Station may only be entreated, and its answer is its own.",
+   "terms": [
+    "Entreaty"
+   ]
+  },
+  {
+   "id": "S11",
+   "tier": "SYS",
+   "domain": "D-estates",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "law",
+   "text": "A Seating, a Grant of Dignity, a Founding, a Raising and a Renunciation are made only by Rite: an act performed in fixed form before witnesses by a holder of a Seat or, in a Founding, by the Founder. A Rite binds whether it is freely given or forced, for its force is in its form. What is not made by Rite neither moves Dignity nor alters Place, and by Renunciation a person's Place is lowered to that of the Commons.",
+   "terms": [
+    "Rite",
+    "Raising",
+    "Renunciation"
+   ]
+  },
+  {
+   "id": "S14",
+   "tier": "SYS",
+   "domain": "D-crown",
+   "role": "axiom",
+   "force": "tendency",
+   "kind": "tendency",
+   "text": "The Call falls on the claimant whose Complexion is nearest the Complexion of the Seat's late holder, and that claimant is Fit.",
+   "terms": [
+    "Fit"
+   ],
+   "norm": "The Call falls on the eldest living child of the late holder, whose Complexion by Descent is nearest.",
+   "deviation": "In about one succession in six the seventh-part variation of Descent makes a younger child the nearer, and the Call falls on that child; in about one in twenty no child of the late holder lives, and the Seat stands vacant until the claimant nearest in Complexion in the Realm takes the Rite, or seven years pass.",
+   "movers": "A Rite of Designation by the late holder moves the Call to the designee in two cases of three, because the designee is raised by the holder's own Regimen; a younger child born on a day of the Wanderer of the Seat's Quality is twice as likely to be the nearer."
+  },
+  {
+   "id": "S16",
+   "tier": "SYS",
+   "domain": "D-fief",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "A Realm is Founded by Rite, and receives three Marks of Dignity for each square league its Founding Hallows. Land that bears an unbroken Echo for ten years is Unhallowed, and its Dignity leaves the Realm with it. The Seat of a Realm that stands vacant seven years is Dissolved, and the Realm's Dignity with it. A Realm may be Merged into another by the Fit holder of that other, and the Dignities sum.",
+   "terms": [
+    "Hallowing",
+    "Founding",
+    "Dissolution"
+   ]
+  },
+  {
+   "id": "S17",
+   "tier": "SYS",
+   "domain": "D-art",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "A worker may assign the Tithe of a working, and a holder the Strain of a Seat, to a being of lower Station who is bound by Rite to bear it; the being so bound bears it as its own Strain, doubled, and does not shed it while bound. A Levy ends with the death of the assignor or by his release in Rite, and the Strain then falls to the Seat or the worker.",
+   "terms": [
+    "Levy"
+   ]
+  },
+  {
+   "id": "S18",
+   "tier": "SYS",
+   "domain": "D-fief",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "restriction",
+   "text": "Dignity is held by a Seat, or by a person, or stands free. The Dignity of a Seat stays with the Seat, has its use for whoever holds the Seat, and passes with the Seat from holder to holder by the Call or the Rite, and is no Grant. Personal Dignity moves only by Grant. The personal Dignity of one who dies without Grant moves to the Seat of the Realm, which is its Place, and that Seat holds it free: free Dignity adds nothing to the Station or the Reach of the Seat that holds it, and is Granted by that Seat's holder by Rite.",
+   "terms": [
+    "Seat-Dignity",
+    "Free Dignity"
+   ]
+  },
+  {
+   "id": "S5",
+   "tier": "SYS",
+   "domain": "D-heavens",
+   "role": "axiom",
+   "force": "default",
+   "kind": "policy",
+   "text": "An Intelligence of a Wanderer answers an entreaty according to its Table.",
+   "terms": [
+    "Intelligence"
+   ],
+   "table": "Inputs: whether the Wanderer is ascendant; whether the entreaty is of the Wanderer's Quality; the petitioner's Strain against a half of the petitioner's Tolerance; whether the entreaty would raise the petitioner's Station. Outcomes: an entreaty not of the Wanderer's Quality, or seeking a rise of Station, is denied. Ascendant, of its Quality, Strain under a half of Tolerance: granted in full. Ascendant, of its Quality, Strain over a half: granted in part. Not ascendant, of its Quality: granted in part one entreaty in three, otherwise denied."
+  },
+  {
+   "id": "B7",
+   "tier": "LORE",
+   "domain": "D-wilds",
+   "text": "Initial State. Five wyrms, each of about ten tonnes, of Complexion Earth and Air forty-five hundredths each and Water and Fire five each, lair in the meres and fens of the Reach.",
+   "role": "substrate"
+  },
+  {
+   "id": "B8",
+   "tier": "LORE",
+   "domain": "D-fief",
+   "text": "Initial State. The Reach holds about sixteen tonnes of gold: four in the coin and plate of Aldmere, twelve in Dwarven vaults.",
+   "role": "substrate"
+  },
+  {
+   "id": "L30",
+   "tier": "LORE",
+   "domain": "D-cosmos",
+   "text": "No being bears Strain without end: a thing whose Strain reaches its Tolerance is broken and falls to its Place, and every Realm's Strain is bounded by the breaking of those who bear it."
+  },
+  {
+   "id": "L32",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "An Unfit holder of the Lion Seat accrues five grains a day against a Tolerance of 3,500 and breaks in about two years; of a Ducal Seat, 1.5 against 3,150 in about six years; of a County Seat, 0.4 against 3,040 in about twenty-one; the holder of a Baron's or a Knight's Seat, Unfit, lives out a lifetime."
+  },
+  {
+   "id": "L33",
+   "tier": "LORE",
+   "domain": "D-kindreds",
+   "text": "The younger children of a Seat's holder bear the Place of the Line and no Dignity: a Ducal cadet is a hundred and fifty Marks short and accrues 1.5 grains a day, and breaks in about five and a half years; a Comital cadet 0.4, in twenty; a Baronial cadet 0.1, in eighty-two; a Knight's cadet 0.02, in four hundred."
+  },
+  {
+   "id": "L34",
+   "tier": "LORE",
+   "domain": "D-estates",
+   "text": "The cadets of the greatest houses are the first to be Raised, to Renounce, or to seek a Seat abroad."
+  },
+  {
+   "id": "L35",
+   "tier": "LORE",
+   "domain": "D-heavens",
+   "text": "The Intelligences of the Wanderers answer entreaty by a fixed Table: their answers are neither mercy nor anger, are the same for king and beggar, and never raise the petitioner's Station."
+  },
+  {
+   "id": "L36",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "In the year of a Great Conjunction an Unfit holder of the Lion Seat accrues seven grains a day, and breaks in about five hundred days; Seats pass oftener in such years."
+  },
+  {
+   "id": "L37",
+   "tier": "LORE",
+   "domain": "D-kindreds",
+   "text": "Men, Dwarves and Elves are Kindreds: no cross of any with its own bears Discord. A people of Discordant Complexion lasts only while relieved."
+  },
+  {
+   "id": "L38",
+   "tier": "LORE",
+   "domain": "D-kindreds",
+   "text": "Elves and Men bear children of mean Complexion Earth 0.175, Water 0.15, Air 0.35 and Fire 0.325, at Region 2.8, bearing no Discord at the mean; by the seventh-part variation about one such child in seven bears Discord, accruing about 0.8 of a grain a day."
+  },
+  {
+   "id": "L39",
+   "tier": "LORE",
+   "domain": "D-kindreds",
+   "text": "Dwarves and Men bear children of mean Discord measure 0.35: about four in five bear Discord, accruing about 2.2 grains a day; Dwarves and Elves bear children of mean measure 0.375: nearly all bear Discord, accruing about 4.3 grains a day and breaking in two to four years unless relieved by some eighty kilograms of gold."
+  },
+  {
+   "id": "L41",
+   "tier": "LORE",
+   "domain": "D-wilds",
+   "text": "A wyrm bears Discord measure 0.5 at Region 2.1: it lairs in meres, fens and sea-caves, accrues about seventeen grains a day against a Tolerance of 1,500, and breaks in ninety days unless relieved by some three hundred and thirty kilograms of gold."
+  },
+  {
+   "id": "L42",
+   "tier": "LORE",
+   "domain": "D-wilds",
+   "text": "A wyrm robbed of its hoard breaks within a season unless it feeds, and Men have slain wyrms by taking their gold; about one wyrm in five keeps no hoard and preys instead."
+  },
+  {
+   "id": "L43",
+   "tier": "LORE",
+   "domain": "D-wilds",
+   "text": "The five wyrms of the Reach lie upon about one and two thirds tonnes of gold, a tenth of the gold of the Reach."
+  },
+  {
+   "id": "L44",
+   "tier": "LORE",
+   "domain": "D-wilds",
+   "text": "Silver relieves at half the rate of gold, lead and tin at a tenth; a wyrm kept on lead needs three tonnes."
+  },
+  {
+   "id": "L45",
+   "tier": "LORE",
+   "domain": "D-temper",
+   "text": "A Temperate wizard without Dignity bears three thousand grains of Distemper: a mighty working leaves two thirds, three great workings break him, and Regimen restores five grains a day."
+  },
+  {
+   "id": "L46",
+   "tier": "LORE",
+   "domain": "D-temper",
+   "text": "A wizard spent in one Humour is Distempered in it: choleric if of Fire, sanguine if of Air, phlegmatic if of Water, melancholic if of Earth."
+  },
+  {
+   "id": "L47",
+   "tier": "LORE",
+   "domain": "D-art",
+   "text": "Wizards of no Dignity compel only things of no Dignity, beasts, commoners, matter and Likenesses; knights, barons, counts, dukes and kings they may only entreat."
+  },
+  {
+   "id": "L48",
+   "tier": "LORE",
+   "domain": "D-art",
+   "text": "A wizard Raised to ten Marks compels knights and barons but not counts, and a wizard Raised to two Marks compels knights and not barons."
+  },
+  {
+   "id": "L49",
+   "tier": "LORE",
+   "domain": "D-art",
+   "text": "Aldmere's forty free Marks bound its Raised wizards to twenty of knightly Station or four of baronial Station, and no more."
+  },
+  {
+   "id": "L52",
+   "tier": "LORE",
+   "domain": "D-estates",
+   "text": "Cadets of Seat-holders Renounce Place by Rite to the Choirs and are relieved of the Strain of Place."
+  },
+  {
+   "id": "L53",
+   "tier": "LORE",
+   "domain": "D-estates",
+   "text": "The folk of a Realm stand in three Estates: those who entreat, in the Choirs; those who hold Seats; and those who labour, in the Commons."
+  },
+  {
+   "id": "L55",
+   "tier": "LORE",
+   "domain": "D-estates",
+   "text": "Lords of Aldmere have forced kings to Grant by force of arms, and the Grant stands; the king who grants beyond his surplus bears Strain by his shortfall."
+  },
+  {
+   "id": "L56",
+   "tier": "LORE",
+   "domain": "D-fief",
+   "text": "The Dignity of a person who dies without Grant escheats to the Lion Seat."
+  },
+  {
+   "id": "L57",
+   "tier": "LORE",
+   "domain": "D-fief",
+   "text": "A lord who would choose his heirs makes a Testament, a Grant by Rite, before he dies; lords make Testaments before battle."
+  },
+  {
+   "id": "L58",
+   "tier": "LORE",
+   "domain": "D-fief",
+   "text": "Aldmere's Dignity is forty-eight hundred Marks: three for each of its sixteen hundred Hallowed square leagues."
+  },
+  {
+   "id": "L59",
+   "tier": "LORE",
+   "domain": "D-fief",
+   "text": "The Seats of Aldmere hold 4,760 of its 4,800 Marks: forty stand free, and every Mark granted beyond those forty must come from a Seat, which leaves its holder short."
+  },
+  {
+   "id": "L60",
+   "tier": "LORE",
+   "domain": "D-fief",
+   "text": "A Seat-holder who grants Dignity beyond his surplus is short of the Station of his Seat and accrues Strain; grants are bounded by what lies above the Seat's own Dignity."
+  },
+  {
+   "id": "L61",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "The Call falls on the eldest child of the late holder in most successions, on a younger child in about one in six, and on none of the Line in about one in twenty."
+  },
+  {
+   "id": "L62",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "No Seat of a Realm stands vacant beyond seven years: it is Dissolved and the Realm with it."
+  },
+  {
+   "id": "L63",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "Land that bears an unbroken Echo for ten years is Unhallowed and leaves its Realm with three Marks to the square league."
+  },
+  {
+   "id": "L64",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "The Seats of a Realm pass whole, one holder to one holder, by the Call; only the Dignity of persons is divided among heirs, by Testament."
+  },
+  {
+   "id": "S21",
+   "tier": "SYS",
+   "domain": "D-estates",
+   "role": "axiom",
+   "force": "strict",
+   "kind": "law",
+   "text": "A Founding is made by the Rite of a Founder, who need hold no Seat, before witnesses who swear to hold the Land. By it Land is Hallowed, a square league for each witness so sworn, and the Founder holds the Seat of the Realm so Founded. Land is Hallowed in no other way, and Land that has been Unhallowed may be Hallowed again in the same way.",
+   "terms": [
+    "Founder"
+   ]
+  },
+  {
+   "id": "S22",
+   "tier": "SYS",
+   "domain": "D-fief",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "A Seat that is not the Seat of its Realm and stands vacant seven years lapses: it is no more a Seat, and its Dignity moves free to the Seat of the Realm.",
+   "terms": [
+    "Lapse"
+   ]
+  },
+  {
+   "id": "S20",
+   "tier": "SYS",
+   "domain": "D-crown",
+   "role": "axiom",
+   "force": "default",
+   "kind": "law",
+   "text": "Where the Strain of a Seat is assigned by Levy, the Echo of the Seat follows the Strain of the Seat, whoever bears it."
+  },
+  {
+   "id": "B9",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "Election. Corin, who held the Lion Seat from Year -31 by a Rite forced upon the Dukes, bound three hundred retainers by Levy to bear its Strain.",
+   "role": "substrate"
+  },
+  {
+   "id": "L65",
+   "tier": "LORE",
+   "domain": "D-fief",
+   "text": "A Seat of Aldmere that is not the Lion Seat and stands vacant seven years lapses, and its Dignity moves free to the Lion Seat: the lapse of a Ducal Seat frees a hundred and fifty Marks, of a Baron's Seat ten."
+  },
+  {
+   "id": "L66",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "A Seat's Echo follows the Strain borne in its name: an Unfit holder who assigns the Strain by Levy is no less Unfit, and the Land within his Reach bears dearth as long as the Seat is so held."
+  },
+  {
+   "id": "L67",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "Three hundred retainers bound by Levy bear an Unfit Lion holder's five grains a day, doubled, at a thirtieth of a grain each a day: some hundred and ten grains over nine years, of a Tolerance of three thousand."
+  },
+  {
+   "id": "L68",
+   "tier": "LORE",
+   "domain": "D-estates",
+   "text": "The Founder of Aldmere Hallowed sixteen hundred square leagues in Year -612 before sixteen hundred sworn witnesses, and holds the Lion Seat of its Founding."
+  },
+  {
+   "id": "L70",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "The Seat of Tormar has been held Unfit by Maldred for thirty years, and the Echo of its Strain has fallen unbroken for thirty years upon the hundred and fifty square leagues of its Reach."
+  },
+  {
+   "id": "L72",
+   "tier": "LORE",
+   "domain": "D-crown",
+   "text": "Maldred, Unfit, accrues a grain and a half a day against a Tolerance of 3,150: he would break in under six years, and has held thirty, so the Strain of the Seat is assigned by Levy to no fewer than eleven bound retainers, each bearing it doubled."
+  },
+  {
+   "id": "L73",
+   "tier": "LORE",
+   "domain": "D-fief",
+   "text": "Dignity that moves free to the Seat of a Realm, by escheat or lapse, is Granted by Rite to Raise heirs: the free Marks of a Realm are the only Raisings it makes without lowering a Seat."
+  },
+  {
+   "id": "L71",
+   "tier": "LORE",
+   "domain": "D-wilds",
+   "text": "The hundred and fifty square leagues of the Seat of Tormar's Reach are Unhallowed: the Waste of Tormar, which yields neither harvest nor increase and has lost four hundred and fifty Marks to Tormar."
+  },
+  {
+   "id": "L74",
+   "tier": "LORE",
+   "domain": "D-estates",
+   "text": "The Choirs are seven in number, one for each Wanderer, each an order of the Renounced who entreat the Wanderer at its ascendant days; the Choir of Saturn is the oldest, of the Moon the most numerous."
+  },
+  {
+   "id": "L75",
+   "tier": "LORE",
+   "domain": "D-wilds",
+   "text": "A Wyrmhold is a mere or fen with a wyrm upon its hoard: who takes the hoard breaks the wyrm in a season, and who takes the wyrm takes the hoard, so a Wyrmhold is entered as a theft or a hunt and never as a trade."
+  },
+  {
+   "id": "L76",
+   "tier": "LORE",
+   "domain": "D-art",
+   "text": "An entreaty is no working: it draws no Tithe and compels nothing, and is made on the day its Wanderer is ascendant, since only then is it granted in full; the entreater keeps his Strain under half his Tolerance by Regimen."
+  },
+  {
+   "id": "L77",
+   "tier": "LORE",
+   "domain": "D-fief",
+   "text": "A free company of a hundred and fifty sworn, Founding by Rite upon the Waste of Tormar, Hallows it afresh and raises a marcher Realm of four hundred and fifty Marks, whose Seat its Founder holds."
+  }
+ ],
+ "licenses": [
+  {
+   "from": [
+    "S1",
+    "S3"
+   ],
+   "to": "L1",
+   "mode": "determined",
+   "substrate": [
+    "B2"
+   ]
+  },
+  {
+   "from": [
+    "S1",
+    "S3"
+   ],
+   "to": "L2",
+   "mode": "determined",
+   "substrate": [
+    "B2"
+   ]
+  },
+  {
+   "from": [
+    "S1",
+    "S3"
+   ],
+   "to": "L3",
+   "mode": "determined",
+   "substrate": [
+    "B2"
+   ]
+  },
+  {
+   "from": [
+    "S3"
+   ],
+   "to": "L4",
+   "mode": "determined",
+   "substrate": [
+    "B2"
+   ]
+  },
+  {
+   "from": [
+    "S4"
+   ],
+   "to": "L5",
+   "mode": "determined",
+   "substrate": [
+    "B4"
+   ]
+  },
+  {
+   "from": [
+    "S4",
+    "S3"
+   ],
+   "to": "L6",
+   "mode": "determined",
+   "substrate": [
+    "B2",
+    "B4"
+   ]
+  },
+  {
+   "from": [
+    "S4",
+    "S9"
+   ],
+   "to": "L7",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S9"
+   ],
+   "to": "L8",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S12"
+   ],
+   "to": "L9",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S13",
+    "S15"
+   ],
+   "to": "L10",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S13",
+    "S15"
+   ],
+   "to": "L11",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S13",
+    "S15"
+   ],
+   "to": "L12",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S15"
+   ],
+   "to": "L13",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S13"
+   ],
+   "to": "L14",
+   "mode": "elected",
+   "substrate": [
+    "B5"
+   ]
+  },
+  {
+   "from": [
+    "S4",
+    "S3"
+   ],
+   "to": "L16",
+   "mode": "determined",
+   "substrate": [
+    "B2",
+    "B4"
+   ]
+  },
+  {
+   "from": [
+    "S15",
+    "S13"
+   ],
+   "to": "L17",
+   "mode": "elected",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "L17"
+   ],
+   "to": "L18",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "L11",
+    "L66",
+    "L67"
+   ],
+   "to": "N1",
+   "mode": "elected",
+   "substrate": [
+    "B5",
+    "B9"
+   ]
+  },
+  {
+   "from": [
+    "S2"
+   ],
+   "to": "L30",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S2",
+    "S13",
+    "S19"
+   ],
+   "to": "L32",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S6",
+    "S19",
+    "S2"
+   ],
+   "to": "L33",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S11",
+    "S19"
+   ],
+   "to": "L34",
+   "mode": "elected",
+   "substrate": [
+    "L33"
+   ]
+  },
+  {
+   "from": [
+    "S5"
+   ],
+   "to": "L35",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S2",
+    "S4",
+    "S13",
+    "S19"
+   ],
+   "to": "L36",
+   "mode": "determined",
+   "substrate": [
+    "B3",
+    "B4"
+   ]
+  },
+  {
+   "from": [
+    "S6",
+    "S3"
+   ],
+   "to": "L37",
+   "mode": "determined",
+   "substrate": [
+    "B2"
+   ]
+  },
+  {
+   "from": [
+    "S6",
+    "S3",
+    "S19"
+   ],
+   "to": "L38",
+   "mode": "determined",
+   "substrate": [
+    "B2"
+   ]
+  },
+  {
+   "from": [
+    "S6",
+    "S3",
+    "S19",
+    "S7"
+   ],
+   "to": "L39",
+   "mode": "determined",
+   "substrate": [
+    "B2"
+   ]
+  },
+  {
+   "from": [
+    "S3",
+    "S7",
+    "S19",
+    "S2"
+   ],
+   "to": "L41",
+   "mode": "determined",
+   "substrate": [
+    "B7"
+   ]
+  },
+  {
+   "from": [
+    "S7",
+    "S19",
+    "S2"
+   ],
+   "to": "L20",
+   "mode": "determined",
+   "substrate": [
+    "B7"
+   ]
+  },
+  {
+   "from": [
+    "S7",
+    "S19",
+    "S2"
+   ],
+   "to": "L42",
+   "mode": "determined",
+   "substrate": [
+    "B7"
+   ]
+  },
+  {
+   "from": [
+    "S7",
+    "S19"
+   ],
+   "to": "L43",
+   "mode": "determined",
+   "substrate": [
+    "B7",
+    "B8"
+   ]
+  },
+  {
+   "from": [
+    "S7"
+   ],
+   "to": "L44",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S8",
+    "S2",
+    "S19"
+   ],
+   "to": "L45",
+   "mode": "determined",
+   "substrate": [
+    "B2"
+   ]
+  },
+  {
+   "from": [
+    "S8"
+   ],
+   "to": "L46",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S10",
+    "S12"
+   ],
+   "to": "L47",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S10",
+    "S12"
+   ],
+   "to": "L48",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S10",
+    "S12",
+    "S16"
+   ],
+   "to": "L49",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S5",
+    "S10"
+   ],
+   "to": "L22",
+   "mode": "determined",
+   "substrate": [
+    "B1"
+   ]
+  },
+  {
+   "from": [
+    "S11",
+    "S19"
+   ],
+   "to": "L52",
+   "mode": "elected",
+   "substrate": [
+    "L33"
+   ]
+  },
+  {
+   "from": [
+    "S11"
+   ],
+   "to": "L53",
+   "mode": "elected"
+  },
+  {
+   "from": [
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "to": "L55",
+   "mode": "elected",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S18"
+   ],
+   "to": "L56",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S11",
+    "S18"
+   ],
+   "to": "L57",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S16"
+   ],
+   "to": "L58",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S12",
+    "S16"
+   ],
+   "to": "L59",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S12",
+    "S19",
+    "S18"
+   ],
+   "to": "L60",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S14",
+    "S13"
+   ],
+   "to": "L61",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S16",
+    "S13"
+   ],
+   "to": "L62",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S16",
+    "S15"
+   ],
+   "to": "L63",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S18",
+    "S13"
+   ],
+   "to": "L64",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S13",
+    "S14"
+   ],
+   "to": "L14",
+   "mode": "elected",
+   "substrate": [
+    "B5"
+   ]
+  },
+  {
+   "from": [
+    "S22",
+    "S16",
+    "S18"
+   ],
+   "to": "L65",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S20",
+    "S15",
+    "S17"
+   ],
+   "to": "L66",
+   "mode": "determined"
+  },
+  {
+   "from": [
+    "S17",
+    "S19",
+    "S2",
+    "S20"
+   ],
+   "to": "L67",
+   "mode": "determined",
+   "substrate": [
+    "B9",
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S21",
+    "S16"
+   ],
+   "to": "L68",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S13",
+    "S14",
+    "S15",
+    "S20",
+    "S19",
+    "S2"
+   ],
+   "to": "L70",
+   "mode": "determined",
+   "substrate": [
+    "B6"
+   ]
+  },
+  {
+   "from": [
+    "S17",
+    "S19",
+    "S2",
+    "S12"
+   ],
+   "to": "L72",
+   "mode": "determined",
+   "substrate": [
+    "B6"
+   ]
+  },
+  {
+   "from": [
+    "S18",
+    "S22",
+    "S11",
+    "S12"
+   ],
+   "to": "L73",
+   "mode": "determined",
+   "substrate": [
+    "B3"
+   ]
+  },
+  {
+   "from": [
+    "S5",
+    "S10",
+    "S4",
+    "S8"
+   ],
+   "to": "L76",
+   "mode": "determined"
+  }
+ ],
+ "generations": [
+  {
+   "id": "G1",
+   "senders": [
+    "B6",
+    "L70"
+   ],
+   "receiver": "L71",
+   "covered_by": "S16",
+   "relation": "R20"
+  },
+  {
+   "id": "G2",
+   "senders": [
+    "L72",
+    "L71"
+   ],
+   "receiver": "L21",
+   "covered_by": "S17",
+   "relation": "R21"
+  },
+  {
+   "id": "G3",
+   "senders": [
+    "L33",
+    "L73"
+   ],
+   "receiver": "L23",
+   "covered_by": "S11",
+   "relation": "R22"
+  },
+  {
+   "id": "G4",
+   "senders": [
+    "L35",
+    "L76"
+   ],
+   "receiver": "L74",
+   "covered_by": "S5",
+   "relation": "R23"
+  },
+  {
+   "id": "G5",
+   "senders": [
+    "L41",
+    "L43"
+   ],
+   "receiver": "L75",
+   "covered_by": "S7",
+   "relation": "R24"
+  },
+  {
+   "id": "G6",
+   "senders": [
+    "L23",
+    "L71"
+   ],
+   "receiver": "L77",
+   "covered_by": "S21",
+   "relation": "R25"
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "participants": [
+    "B5",
+    "B3"
+   ],
+   "standing": "persistent",
+   "justification": "The Seat and its Realm regulate each other through Concord (loops F1 and F2); the regulation is the relation's whole product."
+  },
+  {
+   "id": "R2",
+   "participants": [
+    "B2",
+    "L1"
+   ],
+   "standing": "persistent",
+   "justification": "The Kindred and its Place constrain each other by Region alone; nothing new issues."
+  },
+  {
+   "id": "R3",
+   "participants": [
+    "S1",
+    "S3"
+   ],
+   "standing": "persistent",
+   "justification": "D-cosmos to D-elements: Place configures Region; L1 to L3 are Design, not Emergence."
+  },
+  {
+   "id": "R4",
+   "participants": [
+    "S4",
+    "S3"
+   ],
+   "standing": "persistent",
+   "justification": "D-heavens to D-elements: Influence meets Quality; its yield L6 and L16 is licensed Design."
+  },
+  {
+   "id": "R5",
+   "participants": [
+    "S4",
+    "S9"
+   ],
+   "standing": "persistent",
+   "justification": "D-heavens to D-art: Influence cheapens workings; the whole product is L7."
+  },
+  {
+   "id": "R6",
+   "participants": [
+    "S3",
+    "S6"
+   ],
+   "standing": "persistent",
+   "justification": "D-elements to D-kindreds: Complexion bounds the Kindreds; the product is L37, licensed."
+  },
+  {
+   "id": "R7",
+   "participants": [
+    "S3",
+    "S7"
+   ],
+   "standing": "persistent",
+   "justification": "D-elements to D-wilds: Discord of beasts is Complexion; the product is L41, licensed."
+  },
+  {
+   "id": "R8",
+   "participants": [
+    "S6",
+    "S8"
+   ],
+   "standing": "persistent",
+   "justification": "D-kindreds to D-temper: Complexion is the Humours in balance; the product is L45, licensed."
+  },
+  {
+   "id": "R9",
+   "participants": [
+    "S8",
+    "S9"
+   ],
+   "standing": "persistent",
+   "justification": "D-temper and D-art, both directions: Humours pay for workings, workings draw Humours; F3 regulates and nothing new issues."
+  },
+  {
+   "id": "R10",
+   "participants": [
+    "S6",
+    "S18"
+   ],
+   "standing": "persistent",
+   "justification": "D-kindreds to D-fief: heirs press on Dignity; the product is L33, licensed."
+  },
+  {
+   "id": "R11",
+   "participants": [
+    "S12",
+    "S13"
+   ],
+   "standing": "persistent",
+   "justification": "D-fief to D-crown: Dignity fixes the Station of holders; the product is L32, licensed."
+  },
+  {
+   "id": "R12",
+   "participants": [
+    "S11",
+    "S12"
+   ],
+   "standing": "persistent",
+   "justification": "D-estates to D-fief: Rite moves Dignity; the product is L55 to L57, licensed."
+  },
+  {
+   "id": "R13",
+   "participants": [
+    "S11",
+    "S13"
+   ],
+   "standing": "persistent",
+   "justification": "D-estates and D-crown, both directions: Seating by Rite, Rites by holders; F5 regulates and nothing new issues."
+  },
+  {
+   "id": "R14",
+   "participants": [
+    "S15",
+    "S7"
+   ],
+   "standing": "persistent",
+   "justification": "D-crown to D-wilds: Concord, the declared non-standard gradient; the Echo on beasts is a Design consequence (L10, L11)."
+  },
+  {
+   "id": "R15",
+   "participants": [
+    "L42",
+    "L53"
+   ],
+   "standing": "persistent",
+   "justification": "D-wilds to D-estates: dearth presses on the Estates; no institution issues beyond those of G2 to G6."
+  },
+  {
+   "id": "R16",
+   "participants": [
+    "L37",
+    "L41"
+   ],
+   "standing": "persistent",
+   "justification": "D-kindreds and D-wilds, both directions: settlement and predation; F4 bounds them and nothing new issues."
+  },
+  {
+   "id": "R17",
+   "participants": [
+    "S12",
+    "S10"
+   ],
+   "standing": "persistent",
+   "justification": "D-fief to D-art: the Station of the thing worked upon bounds the worker; the product is L47 to L49, licensed."
+  },
+  {
+   "id": "R30",
+   "participants": [
+    "S13",
+    "S15"
+   ],
+   "standing": "persistent",
+   "justification": "D-crown: the Strain of a Seat and its Echo; the product is L10 to L12, licensed Design."
+  },
+  {
+   "id": "R31",
+   "participants": [
+    "S13",
+    "B3"
+   ],
+   "standing": "persistent",
+   "justification": "D-crown: a Seat and the Realm it belongs to; the product is L13 and L14, licensed Design."
+  },
+  {
+   "id": "R32",
+   "participants": [
+    "B6",
+    "S13"
+   ],
+   "standing": "persistent",
+   "justification": "D-crown: the Seat of Tormar and the law of Seats; the product is L70, licensed Design, and G1 issues from R20."
+  },
+  {
+   "id": "R33",
+   "participants": [
+    "L72",
+    "L70"
+   ],
+   "standing": "persistent",
+   "justification": "D-crown: an Unfit holding and the Levy that bears it; no product beyond G2, which issues from R21."
+  },
+  {
+   "id": "R34",
+   "participants": [
+    "S6",
+    "B2",
+    "L37",
+    "L33"
+   ],
+   "standing": "persistent",
+   "justification": "D-kindreds: Descent over the Kindreds of the Opening fixes who breeds true (L37) and who is a cadet (L33); licensed Design."
+  },
+  {
+   "id": "R35",
+   "participants": [
+    "S3",
+    "L1"
+   ],
+   "standing": "persistent",
+   "justification": "D-elements: Complexion and Place fix the Region a Kindred keeps; the product is L1 to L3, licensed."
+  },
+  {
+   "id": "R36",
+   "participants": [
+    "S4",
+    "L35"
+   ],
+   "standing": "persistent",
+   "justification": "D-heavens: the ascendant days enter the Table of the Intelligences; the product is L35, licensed."
+  },
+  {
+   "id": "R37",
+   "participants": [
+    "S9",
+    "S10",
+    "L76"
+   ],
+   "standing": "persistent",
+   "justification": "D-art: workings compel, entreaties do not, and the prohibition of S10 divides them; the product is L47, licensed."
+  },
+  {
+   "id": "R38",
+   "participants": [
+    "S7",
+    "L41",
+    "L42",
+    "L43",
+    "L71"
+   ],
+   "standing": "persistent",
+   "justification": "D-wilds: beasts of Discord, their hoards and the strays bred by Echo upon the Waste share one Land, relieved by S7; the product is L41 to L44, licensed, and G5 issues from R24."
+  },
+  {
+   "id": "R39",
+   "participants": [
+    "S12",
+    "S18",
+    "L73"
+   ],
+   "standing": "persistent",
+   "justification": "D-fief: Dignity, Seat-Dignity and free Dignity are one conserved quantity; the product is L56 to L60, licensed."
+  },
+  {
+   "id": "R40",
+   "participants": [
+    "S11",
+    "L53",
+    "L23"
+   ],
+   "standing": "persistent",
+   "justification": "D-estates: the Rite that Raises is the one free companies seek; the product is L55 and L57, licensed."
+  },
+  {
+   "id": "R20",
+   "participants": [
+    "B6",
+    "L70"
+   ],
+   "standing": "persistent",
+   "emergence": "G1"
+  },
+  {
+   "id": "R21",
+   "participants": [
+    "L72",
+    "L71"
+   ],
+   "standing": "persistent",
+   "emergence": "G2"
+  },
+  {
+   "id": "R22",
+   "participants": [
+    "L33",
+    "L73"
+   ],
+   "standing": "persistent",
+   "emergence": "G3"
+  },
+  {
+   "id": "R23",
+   "participants": [
+    "L35",
+    "L76"
+   ],
+   "standing": "persistent",
+   "emergence": "G4"
+  },
+  {
+   "id": "R24",
+   "participants": [
+    "L41",
+    "L43"
+   ],
+   "standing": "persistent",
+   "emergence": "G5"
+  },
+  {
+   "id": "R25",
+   "participants": [
+    "L23",
+    "L71"
+   ],
+   "standing": "persistent",
+   "emergence": "G6"
+  }
+ ],
+ "loops": [
+  {
+   "id": "F1",
+   "domains": [
+    "D-crown",
+    "D-wilds",
+    "D-estates"
+   ],
+   "polarity": "reinforcing",
+   "delay": "one season",
+   "text": "Echo of an Unfit Seat blights the Land (D-wilds), dearth presses on the communities (D-estates), which contest the Seat (D-crown), bringing further Unfit holders.",
+   "limiter": "S16"
+  },
+  {
+   "id": "F2",
+   "domains": [
+    "D-crown",
+    "D-estates",
+    "D-fief"
+   ],
+   "polarity": "balancing",
+   "delay": "one generation",
+   "text": "A Seat-holder grants Dignity by Rite (D-crown to D-estates to D-fief); the lowering is Strain on the holder (D-fief to D-crown), which restrains further Grants."
+  },
+  {
+   "id": "F3",
+   "domains": [
+    "D-art",
+    "D-temper"
+   ],
+   "polarity": "balancing",
+   "delay": "one day",
+   "text": "A working draws Humour (D-art to D-temper); the deficiency limits the next working (D-temper to D-art)."
+  },
+  {
+   "id": "F4",
+   "domains": [
+    "D-kindreds",
+    "D-wilds"
+   ],
+   "polarity": "balancing",
+   "delay": "ten years",
+   "text": "Folk settle and hunt (D-kindreds to D-wilds); beasts that bear Discord take flesh and herds (D-wilds to D-kindreds); each bounds the other."
+  },
+  {
+   "id": "F5",
+   "domains": [
+    "D-crown",
+    "D-estates"
+   ],
+   "polarity": "balancing",
+   "delay": "one season",
+   "text": "A vacant Seat calls; the Estates seat the Fit by Rite (D-estates to D-crown), which ends the Vacancy that moved them (D-crown to D-estates)."
+  },
+  {
+   "id": "F6",
+   "domains": [
+    "D-crown",
+    "D-wilds",
+    "D-estates",
+    "D-fief"
+   ],
+   "polarity": "reinforcing",
+   "delay": "two seasons",
+   "limiter": "S12",
+   "text": "Echo brings dearth (D-wilds); the afflicted communities press the Seat for Grants (D-estates to D-fief); grants leave the Seat short (D-fief to D-crown), raising Strain and Echo. Dignity conservation floors it."
+  },
+  {
+   "id": "F7",
+   "domains": [
+    "D-kindreds",
+    "D-fief",
+    "D-crown",
+    "D-wilds"
+   ],
+   "polarity": "balancing",
+   "delay": "one generation",
+   "text": "Births raise claimants on Dignity (D-kindreds to D-fief); shortfall raises Strain on Seats (D-fief to D-crown), whose Echo (D-crown to D-wilds) takes the Folk (D-wilds to D-kindreds)."
+  }
+ ],
+ "dynamics": [
+  {
+   "conceit": "L14",
+   "type": "stability",
+   "supported_by": "F5"
+  },
+  {
+   "conceit": "L5",
+   "type": "recurrence",
+   "forced_by": "S4"
+  },
+  {
+   "conceit": "L36",
+   "type": "recurrence",
+   "forced_by": "S4"
+  },
+  {
+   "conceit": "L11",
+   "type": "growth",
+   "supported_by": "F1"
+  },
+  {
+   "conceit": "L71",
+   "type": "growth",
+   "supported_by": "F1"
+  },
+  {
+   "conceit": "L23",
+   "type": "stability",
+   "supported_by": "F7"
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "kind": "modal",
+   "text": "Can a thing be held out of its Place?",
+   "verdict": "admitted",
+   "by": [
+    "S1"
+   ]
+  },
+  {
+   "id": "Q2",
+   "kind": "modal",
+   "text": "Can a being bearing Discord persist, and by what?",
+   "verdict": "distributed",
+   "by": [
+    "S7"
+   ]
+  },
+  {
+   "id": "Q3",
+   "kind": "modal",
+   "text": "Can a working compel a thing of higher Station than the worker?",
+   "verdict": "prohibited",
+   "by": [
+    "S10"
+   ]
+  },
+  {
+   "id": "Q4",
+   "kind": "modal",
+   "text": "Who is Fit to a Seat, and who decides?",
+   "verdict": "distributed",
+   "by": [
+    "S14"
+   ]
+  },
+  {
+   "id": "Q5",
+   "kind": "modal",
+   "text": "Can a Seat stand vacant without end?",
+   "verdict": "prohibited",
+   "by": [
+    "S16"
+   ]
+  },
+  {
+   "id": "Q6",
+   "kind": "modal",
+   "text": "Can the total Dignity of a Realm change?",
+   "verdict": "admitted",
+   "by": [
+    "S12",
+    "S16",
+    "S21"
+   ]
+  },
+  {
+   "id": "Q7",
+   "kind": "modal",
+   "text": "Is there a bound on the Strain a thing can bear?",
+   "verdict": "prohibited",
+   "by": [
+    "S2"
+   ]
+  },
+  {
+   "id": "Q8",
+   "kind": "modal",
+   "text": "Can the cost of a working, or the Strain of a Seat, fall on another?",
+   "verdict": "admitted",
+   "by": [
+    "S17"
+   ]
+  },
+  {
+   "id": "Q9",
+   "kind": "modal",
+   "text": "What does a being bearing Discord do to relieve it?",
+   "verdict": "distributed",
+   "by": [
+    "S7"
+   ]
+  },
+  {
+   "id": "Q10",
+   "kind": "modal",
+   "text": "Can a Wanderer's course be altered by any working?",
+   "verdict": "prohibited",
+   "by": [
+    "S4"
+   ]
+  },
+  {
+   "id": "Q11",
+   "kind": "modal",
+   "text": "Can a Seat have two holders at once?",
+   "verdict": "prohibited",
+   "by": [
+    "S13"
+   ]
+  },
+  {
+   "id": "Q12",
+   "kind": "modal",
+   "text": "Can Dignity pass between persons other than by Grant?",
+   "verdict": "prohibited",
+   "by": [
+    "S12"
+   ]
+  },
+  {
+   "id": "Q13",
+   "kind": "modal",
+   "text": "What do the Humours, whose deficiency a working leaves, consist of and how are they restored?",
+   "verdict": "admitted",
+   "by": [
+    "S8"
+   ]
+  },
+  {
+   "id": "Q16",
+   "kind": "modal",
+   "text": "Which Complexions can form a Kindred, bred true from generation to generation?",
+   "verdict": "admitted",
+   "by": [
+    "S6",
+    "S3"
+   ]
+  },
+  {
+   "id": "Q14",
+   "kind": "actual",
+   "text": "Does a Kindred of Water and Earth exist?",
+   "verdict": "open",
+   "by": [],
+   "modal": "Q16"
+  },
+  {
+   "id": "Q15",
+   "kind": "actual",
+   "text": "Is any Seat of Aldmere vacant at the Opening?",
+   "verdict": "determined",
+   "by": [
+    "B5"
+   ]
+  },
+  {
+   "id": "Q17",
+   "kind": "modal",
+   "text": "At what rates does Strain accrue and recede?",
+   "verdict": "admitted",
+   "by": [
+    "S19"
+   ]
+  },
+  {
+   "id": "Q18",
+   "kind": "modal",
+   "text": "Can a Rite be forced?",
+   "verdict": "admitted",
+   "by": [
+    "S11"
+   ]
+  },
+  {
+   "id": "Q19",
+   "kind": "modal",
+   "text": "Can an entreaty raise the petitioner's Station?",
+   "verdict": "prohibited",
+   "by": [
+    "S5"
+   ]
+  },
+  {
+   "id": "Q20",
+   "kind": "modal",
+   "text": "Can Place be altered other than by Rite?",
+   "verdict": "prohibited",
+   "by": [
+    "S11"
+   ]
+  },
+  {
+   "id": "Q21",
+   "kind": "modal",
+   "text": "Can a Realm be Founded upon Land that is not yet Hallowed?",
+   "verdict": "admitted",
+   "by": [
+    "S16",
+    "S21"
+   ]
+  },
+  {
+   "id": "Q22",
+   "kind": "modal",
+   "text": "Can a Seat's Dignity be divided among heirs?",
+   "verdict": "prohibited",
+   "by": [
+    "S18"
+   ]
+  },
+  {
+   "id": "Q23",
+   "kind": "modal",
+   "text": "Can a people of Discordant Complexion breed true?",
+   "verdict": "prohibited",
+   "by": [
+    "S6"
+   ]
+  },
+  {
+   "id": "Q24",
+   "kind": "modal",
+   "text": "Can a cadet be relieved of the Strain of Place?",
+   "verdict": "admitted",
+   "by": [
+    "S11"
+   ]
+  },
+  {
+   "id": "Q25",
+   "kind": "actual",
+   "text": "Is there a Realm of Men south of Aldmere?",
+   "verdict": "open",
+   "by": [],
+   "modal": "Q21"
+  },
+  {
+   "id": "Q26",
+   "kind": "actual",
+   "text": "Does a seventh Ducal Seat of Aldmere stand?",
+   "verdict": "determined",
+   "by": [
+    "B3"
+   ]
+  },
+  {
+   "id": "Q27",
+   "kind": "modal",
+   "text": "Can a minor Seat stand vacant without end?",
+   "verdict": "prohibited",
+   "by": [
+    "S22"
+   ]
+  },
+  {
+   "id": "Q28",
+   "kind": "modal",
+   "text": "Does a Levy bind beyond the assignor's life?",
+   "verdict": "prohibited",
+   "by": [
+    "S17"
+   ]
+  },
+  {
+   "id": "Q29",
+   "kind": "modal",
+   "text": "Can Land be Hallowed otherwise than by a Founding?",
+   "verdict": "prohibited",
+   "by": [
+    "S21"
+   ]
+  },
+  {
+   "id": "Q30",
+   "kind": "modal",
+   "text": "Can Unhallowed Land be Hallowed again?",
+   "verdict": "admitted",
+   "by": [
+    "S21"
+   ]
+  },
+  {
+   "id": "Q31",
+   "kind": "modal",
+   "text": "Can a holder who is not Fit, whom no Call favours, hold a Seat?",
+   "verdict": "admitted",
+   "by": [
+    "S13",
+    "S11"
+   ]
+  },
+  {
+   "id": "Q32",
+   "kind": "modal",
+   "text": "Can a Founding be made by one who holds no Seat?",
+   "verdict": "admitted",
+   "by": [
+    "S21"
+   ]
+  },
+  {
+   "id": "Q33",
+   "kind": "actual",
+   "text": "Does a marcher Realm stand upon the Waste of Tormar at the Opening?",
+   "verdict": "open",
+   "by": [],
+   "modal": "Q30"
+  }
+ ],
+ "taxonomies": [],
+ "terms": [
+  {
+   "term": "Place",
+   "defined_in": "S1",
+   "uses": [
+    "Kind"
+   ]
+  },
+  {
+   "term": "Strain",
+   "defined_in": "S1",
+   "uses": [
+    "Place"
+   ]
+  },
+  {
+   "term": "Grain",
+   "defined_in": "S1",
+   "uses": [
+    "Strain"
+   ]
+  },
+  {
+   "term": "Element",
+   "defined_in": "S3",
+   "uses": []
+  },
+  {
+   "term": "Complexion",
+   "defined_in": "S3",
+   "uses": [
+    "Element"
+   ]
+  },
+  {
+   "term": "Region",
+   "defined_in": "S3",
+   "uses": [
+    "Element",
+    "Place"
+   ]
+  },
+  {
+   "term": "Discord",
+   "defined_in": "S3",
+   "uses": [
+    "Element",
+    "Strain"
+   ]
+  },
+  {
+   "term": "Temperate",
+   "defined_in": "S3",
+   "uses": [
+    "Complexion"
+   ]
+  },
+  {
+   "term": "Wanderer",
+   "defined_in": "S4",
+   "uses": []
+  },
+  {
+   "term": "Quality",
+   "defined_in": "S4",
+   "uses": [
+    "Element"
+   ]
+  },
+  {
+   "term": "Ascendant",
+   "defined_in": "S4",
+   "uses": [
+    "Wanderer"
+   ]
+  },
+  {
+   "term": "Influence",
+   "defined_in": "S4",
+   "uses": [
+    "Wanderer",
+    "Quality",
+    "Strain",
+    "Grain"
+   ]
+  },
+  {
+   "term": "Likeness",
+   "defined_in": "S9",
+   "uses": []
+  },
+  {
+   "term": "Correspondence",
+   "defined_in": "S9",
+   "uses": [
+    "Likeness"
+   ]
+  },
+  {
+   "term": "Working",
+   "defined_in": "S9",
+   "uses": [
+    "Likeness",
+    "Humour"
+   ]
+  },
+  {
+   "term": "Mark",
+   "defined_in": "S12",
+   "uses": []
+  },
+  {
+   "term": "Dignity",
+   "defined_in": "S12",
+   "uses": [
+    "Mark"
+   ]
+  },
+  {
+   "term": "Station",
+   "defined_in": "S12",
+   "uses": [
+    "Dignity"
+   ]
+  },
+  {
+   "term": "Grant",
+   "defined_in": "S12",
+   "uses": [
+    "Dignity"
+   ]
+  },
+  {
+   "term": "Seat",
+   "defined_in": "S13",
+   "uses": [
+    "Place"
+   ]
+  },
+  {
+   "term": "Realm",
+   "defined_in": "S13",
+   "uses": [
+    "Seat"
+   ]
+  },
+  {
+   "term": "Vacancy",
+   "defined_in": "S13",
+   "uses": [
+    "Seat",
+    "Strain"
+   ]
+  },
+  {
+   "term": "Call",
+   "defined_in": "S13",
+   "uses": [
+    "Seat",
+    "Vacancy"
+   ]
+  },
+  {
+   "term": "Reach",
+   "defined_in": "S15",
+   "uses": [
+    "Seat",
+    "Mark"
+   ]
+  },
+  {
+   "term": "Echo",
+   "defined_in": "S15",
+   "uses": [
+    "Strain",
+    "Reach",
+    "Land"
+   ]
+  },
+  {
+   "term": "Tolerance",
+   "defined_in": "S2",
+   "uses": [
+    "Strain",
+    "Dignity",
+    "Temperance"
+   ]
+  },
+  {
+   "term": "Temperance",
+   "defined_in": "S2",
+   "uses": [
+    "Complexion",
+    "Temperate",
+    "Discord"
+   ]
+  },
+  {
+   "term": "Shortfall",
+   "defined_in": "S19",
+   "uses": [
+    "Dignity",
+    "Station"
+   ]
+  },
+  {
+   "term": "Line",
+   "defined_in": "S6",
+   "uses": [
+    "Seat"
+   ]
+  },
+  {
+   "term": "Descent",
+   "defined_in": "S6",
+   "uses": [
+    "Complexion",
+    "Line"
+   ]
+  },
+  {
+   "term": "Kindred",
+   "defined_in": "S6",
+   "uses": [
+    "Complexion",
+    "Discord"
+   ]
+  },
+  {
+   "term": "Relief",
+   "defined_in": "S7",
+   "uses": [
+    "Discord",
+    "Strain",
+    "Temperate"
+   ]
+  },
+  {
+   "term": "Hoard",
+   "defined_in": "S7",
+   "uses": [
+    "Relief"
+   ]
+  },
+  {
+   "term": "Humour",
+   "defined_in": "S8",
+   "uses": [
+    "Element",
+    "Complexion"
+   ]
+  },
+  {
+   "term": "Tithe",
+   "defined_in": "S8",
+   "uses": [
+    "Humour",
+    "Grain"
+   ]
+  },
+  {
+   "term": "Distemper",
+   "defined_in": "S8",
+   "uses": [
+    "Humour",
+    "Strain"
+   ]
+  },
+  {
+   "term": "Regimen",
+   "defined_in": "S8",
+   "uses": [
+    "Distemper"
+   ]
+  },
+  {
+   "term": "Entreaty",
+   "defined_in": "S10",
+   "uses": [
+    "Station"
+   ]
+  },
+  {
+   "term": "Rite",
+   "defined_in": "S11",
+   "uses": [
+    "Seat"
+   ]
+  },
+  {
+   "term": "Raising",
+   "defined_in": "S11",
+   "uses": [
+    "Rite",
+    "Dignity",
+    "Place"
+   ]
+  },
+  {
+   "term": "Renunciation",
+   "defined_in": "S11",
+   "uses": [
+    "Rite",
+    "Place"
+   ]
+  },
+  {
+   "term": "Fit",
+   "defined_in": "S14",
+   "uses": [
+    "Call",
+    "Complexion"
+   ]
+  },
+  {
+   "term": "Hallowing",
+   "defined_in": "S16",
+   "uses": [
+    "Land",
+    "Mark"
+   ]
+  },
+  {
+   "term": "Founding",
+   "defined_in": "S16",
+   "uses": [
+    "Rite",
+    "Hallowing",
+    "Realm"
+   ]
+  },
+  {
+   "term": "Dissolution",
+   "defined_in": "S16",
+   "uses": [
+    "Seat",
+    "Realm"
+   ]
+  },
+  {
+   "term": "Levy",
+   "defined_in": "S17",
+   "uses": [
+    "Rite",
+    "Station",
+    "Strain",
+    "Tithe"
+   ]
+  },
+  {
+   "term": "Seat-Dignity",
+   "defined_in": "S18",
+   "uses": [
+    "Dignity",
+    "Seat"
+   ]
+  },
+  {
+   "term": "Free Dignity",
+   "defined_in": "S18",
+   "uses": [
+    "Dignity",
+    "Seat",
+    "Grant"
+   ]
+  },
+  {
+   "term": "Intelligence",
+   "defined_in": "S5",
+   "uses": [
+    "Wanderer",
+    "Entreaty"
+   ]
+  },
+  {
+   "term": "Seat of the Realm",
+   "defined_in": "S13",
+   "uses": [
+    "Seat",
+    "Realm",
+    "Dignity"
+   ]
+  },
+  {
+   "term": "Founder",
+   "defined_in": "S21",
+   "uses": [
+    "Rite",
+    "Seat"
+   ]
+  },
+  {
+   "term": "Lapse",
+   "defined_in": "S22",
+   "uses": [
+    "Seat",
+    "Free Dignity"
+   ]
+  }
+ ],
+ "primitives": [
+  "Kind",
+  "Land"
+ ],
+ "codex_order": [],
+ "witnesses": [],
+ "ledger": [
+  {
+   "id": "C1",
+   "type": "L",
+   "status": "closed",
+   "text": "S12 (strict): Dignity passes between holders only by Grant. S13 (strict): the Fit holder takes the Seat with the Dignity that attends it, with no Grant. S1 (strict): a thing not held moves toward its Place, so the Dignity of a dead holder moves without Grant. Three strict branches, one conclusion each way.",
+   "outcome": "fecund reconciliation",
+   "context_minted": "S18",
+   "yield": [
+    "L56",
+    "L57",
+    "L64"
+   ],
+   "rationale": "Candidates: (1) Explication, read 'between holders' as between persons: closes the Seat branch, not the death branch; cost 0. (2) Scope condition S18, Seat-Dignity apart from personal Dignity, escheat to the Seat that is its Place; cost 1; Retraction Test passes (L9 survives); Fecundity yields escheat, Testament, whole succession. (3) Election that the dead hold Dignity in the grave: cost 2, retracts S12's measure. Chosen: (2)."
+  },
+  {
+   "id": "C2",
+   "type": "P",
+   "severity": "P2",
+   "status": "closed",
+   "text": "Optimizer: S9 (default) acts on a Likeness of any thing, whatever its Station. A competent wizard works the Likeness of a king and the king obeys; L14 (six centuries of undisturbed Seats) and L9 are then not equilibria.",
+   "outcome": "fecund reconciliation",
+   "context_minted": "S10",
+   "yield": [
+    "L47",
+    "L48",
+    "L49",
+    "L22"
+   ],
+   "rationale": "Candidates: (1) Scope condition S10 Precedence; cost 1; Retraction passes (workings on things of equal or lower Station survive in full); Fecundity yields the Raised magi, the bound of twenty, the Choirs. (2) Parameter: Tithe scaled by the target's Station; cost 2; fails Gate 1 for a king's Station is not priced out by grains. (3) New System of wards on thrones; cost 3. Chosen: (1)."
+  },
+  {
+   "id": "C3",
+   "type": "Q",
+   "status": "closed",
+   "text": "N1 has Corin hold the Lion Seat Unfit for fourteen years. S2 with S13 and S19 give five grains a day against 3,500: about two years (L32).",
+   "outcome": "fecund reconciliation (parameter on N1 after V4)",
+   "round": 3,
+   "context_minted": "B9",
+   "yield": [
+    "L66",
+    "L67",
+    "L70",
+    "L71"
+   ],
+   "rationale": "Candidates: (1) Explication: none, S2 and S19 are numeric. (2) Election B9: Corin bound retainers by Levy, so the Strain was borne by the bound and his two-year life is no bound; cost 2 (Substrate); Retraction Test passes; Fecundity yields L67, the Host of G2 and the Waste of G1 by S20. (3) Parameter on S19, five grains to a fortieth: cost 2, fails Gate 1 for it unprices every Seat. Chosen (2). V4 co-application with S16 (ten years' Echo Unhallows) charged conflict C7 to this patch, which a parameter on N1 closed."
+  },
+  {
+   "id": "C4",
+   "type": "P",
+   "severity": "P3",
+   "status": "closed",
+   "text": "Optimizer: S17 lets an Unfit holder assign the Strain of the Seat to bound retainers; a hundred retainers bear it for a lifetime. S2 no longer bounds tyranny, F1's declared limiter fails, and L32's two years is no equilibrium.",
+   "outcome": "fecund reconciliation (context)",
+   "round": 3,
+   "context_minted": "S20",
+   "yield": [
+    "L66",
+    "L70",
+    "L71"
+   ],
+   "rationale": "P3 cannot be accepted. Candidates: (1) Scope/priority S20, the Echo follows the Seat's Strain whoever bears it; cost 1; Retraction Test passes: struck, the Levy loophole reopens; Fecundity yields the Waste and the Host (G1, G2) and gives F1 the limiter S16. (2) Parameter S17 doubling to tenfold: cost 2, fails Gate 1 for a hundred retainers still bear it. (3) New System of wards on Seats: cost 3. Chosen (1)."
+  },
+  {
+   "id": "C5",
+   "type": "L",
+   "status": "closed",
+   "text": "S11 (strict): a Seating is made only by Rite. S13 (strict): the Fit takes the Seat; N1: Corin took it by force. Does taking a Seat without Rite seat, and who then bears Strain?",
+   "outcome": "Explication",
+   "round": 3,
+   "rationale": "S13 'takes' read as takes by Rite alone (S11); a forced Rite binds. The Fit are called, the Seated hold. Cost 0, no Fecundity needed; yield Q31 (a holder whom no Call favours)."
+  },
+  {
+   "id": "C6",
+   "type": "P",
+   "severity": "P1",
+   "status": "accepted",
+   "rationale": "Optimizer: Renunciation costs a cadet nothing but Place, yet cadets of Ducal houses in Lore keep Place for years at a grain and a half a day. A reader's charitable default resolves it: Renunciation is the common course (L52); those who keep Place do so for a Seat they believe within reach, and the Strain is a price they bear knowingly.",
+   "text": "Why do cadets of great houses not all Renounce?"
+  },
+  {
+   "id": "C7",
+   "type": "Q",
+   "status": "closed",
+   "round": 3,
+   "charged_to": "C3",
+   "text": "V4: with Election B9, N1 holds the Lion Seat Unfit with unbroken Echo for fourteen years; S16 Unhallows Land bearing unbroken Echo ten years: five hundred square leagues, fifteen hundred Marks of Aldmere's four thousand eight hundred, leaving 3,300 against Seats of 4,760.",
+   "outcome": "parameter",
+   "rationale": "Candidates: (1) Parameter N1 fourteen to nine years; cost 2; Retraction passes; Fecundity: none needed for a Narrative parameter; chosen. (2) Parameter S16 ten to twenty years: cost 2, fails Gate 1: Tormar's Waste would not form. (3) Substrate: Aldmere's Land larger: cost 2, fails: three Marks to the square league is fixed."
+  },
+  {
+   "id": "C8",
+   "type": "S",
+   "status": "closed",
+   "round": 3,
+   "outcome": "new System S22 (cost 3)",
+   "text": "S16 (default): the Seat that stands vacant seven years is Dissolved with the Realm; read of any Seat it dissolves Aldmere at the first vacant Baron's Seat.",
+   "context_minted": "S22",
+   "yield": [
+    "L65",
+    "L73",
+    "G3"
+   ],
+   "rationale": "Candidates: (1) Explication, 'a Seat' read 'the Seat of a Realm': cost 0, leaves minor Seats undecided, a Closure Failure (Q27). (2) Scope S22, minor Seats lapse and their Dignity moves free: cost 3 in its own right, but closes Q27 and Gate 2 yields L65, L73 and the supply of free Marks for G3. Chosen (1) plus (2)."
+  },
+  {
+   "id": "C9",
+   "type": "L",
+   "status": "closed",
+   "round": 3,
+   "outcome": "Explication",
+   "text": "S14: Fit is of the Line; its Deviation calls a claimant not of the Line. Two readings of Fit.",
+   "rationale": "Explication: Fit is nearness of Complexion, and the Line is its usual carrier by Descent. Cost 0. Makes Corin Unfit by Complexion though eldest."
+  },
+  {
+   "id": "C10",
+   "type": "L",
+   "status": "closed",
+   "round": 3,
+   "outcome": "New System S21 (cost 3)",
+   "context_minted": "S21",
+   "yield": [
+    "L68",
+    "L77",
+    "G6"
+   ],
+   "text": "S11 (strict): a Rite is performed by a holder of a Seat; a first Founding has no Seat and no holder.",
+   "rationale": "Candidates: (1) Explication: 'or a Founder': cost 0 but leaves Hallowing undecided (Q29). (2) S21: Founding by Rite of a Founder, Land Hallowed a league per sworn witness: cost 3, closes Q29, Q30, Q32; Fecundity: L68 and, with G6, the marcher Realm. Chosen (2)."
+  },
+  {
+   "id": "C11",
+   "type": "P",
+   "severity": "P2",
+   "status": "closed",
+   "round": 3,
+   "outcome": "Explication of S6 and rewrite of L38, L39",
+   "text": "L38 (determined) says half-elves bear no Discord. S6's variation by a seventh part, taken evenly, gives them Discord in about 15 cases in 100 (Monte Carlo, 200,000 draws); half-dwarves 79 in 100; Dwarf and Elf 98 in 100.",
+   "rationale": "Explication: S6 made explicit that the variation is even; L38 and L39 rewritten as distributions, which S6 and S3 license. Cost 0. Retraction Test: the claim 'bear no Discord' is retracted and nothing depends on it."
+  },
+  {
+   "id": "C12",
+   "type": "S",
+   "status": "closed",
+   "round": 3,
+   "outcome": "Explication",
+   "text": "S12 (strict): the Realm's sum is constant. S16 (default): Unhallowing and Founding change it.",
+   "rationale": "Explication: S12's constancy holds while the Realm's Land stands. Cost 0."
+  }
+ ],
+ "sweep": {
+  "last_new_conflicts": null,
+  "fixed_point_sweeps": 0
+ }
+}
